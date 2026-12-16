@@ -15,6 +15,7 @@ backend/data/jobs/
 backend/data/bin/
 *.wav
 *.mp3
+!frontend/public/demo/*.mp3
 *.m4a
 *.ogg
 *.flac

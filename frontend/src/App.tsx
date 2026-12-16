@@ -61,9 +61,9 @@ export const App: React.FC = () => {
   const [showNeck, setShowNeck] = useState(false);
   const [theme, setTheme] = useState<"dark" | "light">(() => {
     try {
-      return window.localStorage.getItem(THEME_STORAGE_KEY) === "light" ? "light" : "dark";
+      return window.localStorage.getItem(THEME_STORAGE_KEY) === "dark" ? "dark" : "light";
     } catch {
-      return "dark";
+      return "light";
     }
   });
 
@@ -104,10 +104,9 @@ export const App: React.FC = () => {
       setBackendOnline(online);
       if (online) {
         void refreshRecentJobs();
-      } else if (!isLocalHost) {
+      }
+      if (!isLocalHost) {
         setJob((curr) => curr ?? createDemoJobStatus());
-      } else {
-        void refreshRecentJobs();
       }
     });
     return () => {
@@ -156,10 +155,14 @@ export const App: React.FC = () => {
     setSubmitError(null);
     setSelectedNote(null);
     if (backendOnline === false) {
-      setSubmitError(
-        "Local Python backend is not running. Run .\\start.ps1 locally for full-song AI separation, or use Tab Synth demo & Live Monitor right here in the browser.",
-      );
-      return;
+      const onlineNow = await checkBackendHealth();
+      setBackendOnline(onlineNow);
+      if (!onlineNow) {
+        setSubmitError(
+          "Local Python backend is not running. Run .\\start.ps1 locally for full-song AI separation, or use the built-in demo & Live Monitor right here in the browser.",
+        );
+        return;
+      }
     }
     if (inputTab === "live") setInputTab("upload");
     try {
@@ -192,10 +195,14 @@ export const App: React.FC = () => {
     setSubmitError(null);
     setSelectedNote(null);
     if (backendOnline === false) {
-      setSubmitError(
-        "Local Python backend is not running. Run .\\start.ps1 locally for YouTube/URL separation, or use Tab Synth demo & Live Monitor right here in the browser.",
-      );
-      return;
+      const onlineNow = await checkBackendHealth();
+      setBackendOnline(onlineNow);
+      if (!onlineNow) {
+        setSubmitError(
+          "Local Python backend is not running. Run .\\start.ps1 locally for YouTube/URL separation, or use the built-in demo & Live Monitor right here in the browser.",
+        );
+        return;
+      }
     }
     try {
       const created = await submitUrlForTranscription({
@@ -465,15 +472,15 @@ export const App: React.FC = () => {
               <div className="sheet-header-right">
                 <ExportMenu
                   onCopyAscii={handleCopyAscii}
-                  musicXmlUrl={
-                    result.job_id === DEMO_JOB_ID
-                      ? null
-                      : getExportUrl(result.job_id, activeLevel, "musicxml")
-                  }
+                  musicXmlUrl={getExportUrl(result.job_id, activeLevel, "musicxml")}
                   noBassUrl={
                     result.has_no_bass_stem ? getAudioUrl(result.job_id, "no_bass") : null
                   }
-                  noBassFilename={`${result.job_id}-no-bass.wav`}
+                  noBassFilename={
+                    result.job_id === DEMO_JOB_ID
+                      ? "fretomize-track-1-no-bass.mp3"
+                      : `${result.job_id}-no-bass.wav`
+                  }
                 />
                 <LibraryMenu
                   jobs={recentJobs}
@@ -530,7 +537,6 @@ export const App: React.FC = () => {
                 currentTime={currentTime}
                 seekRequestSec={seekRequestSec}
                 onTimeUpdate={handleTimeUpdate}
-                synthOnly={result.job_id === DEMO_JOB_ID}
               />
             </div>
           </>
@@ -590,7 +596,7 @@ export const App: React.FC = () => {
                       setCurrentTime(0);
                     }}
                   >
-                    Load Interactive Demo
+                    Load Demo: 70s Studio Funk
                   </button>
                   {recentJobs.find((j) => j.status === "done") && (
                     <button

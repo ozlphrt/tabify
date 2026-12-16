@@ -92,6 +92,13 @@ app.add_middleware(
 )
 
 
+@app.middleware("http")
+async def _add_private_network_header(request, call_next):  # type: ignore[no-untyped-def]
+    response = await call_next(request)
+    response.headers["Access-Control-Allow-Private-Network"] = "true"
+    return response
+
+
 def _format_log_entry(message: str, detail: str | None) -> str:
     ts = datetime.now().strftime("%H:%M:%S")
     return f"[{ts}] {message} ({detail})" if detail else f"[{ts}] {message}"

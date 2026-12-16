@@ -2,17 +2,30 @@ export type TuningId = "standard_4" | "drop_d_4" | "half_step_down_4";
 export type SkillLevel = "beginner" | "intermediate" | "original";
 export type SeparationQuality = "turbo" | "fast" | "high" | "studio";
 
-const API_BASE = (
+const CONFIGURED_API_BASE = (
   (import.meta as unknown as { env?: Record<string, string> }).env?.VITE_API_BASE ?? ""
 ).replace(/\/$/, "");
 
+let activeApiBase = CONFIGURED_API_BASE;
+
+const RAW_BASE_URL =
+  (import.meta as unknown as { env?: Record<string, string> }).env?.BASE_URL ?? "/";
+const BASE_URL = RAW_BASE_URL.endsWith("/") ? RAW_BASE_URL : `${RAW_BASE_URL}/`;
+
 export async function checkBackendHealth(): Promise<boolean> {
+  const isLocalHost =
+    window.location.hostname === "localhost" || window.location.hostname === "127.0.0.1";
+  const targetBase = CONFIGURED_API_BASE || (isLocalHost ? "" : "http://127.0.0.1:8000");
   try {
     const controller = new AbortController();
-    const timer = window.setTimeout(() => controller.abort(), 5000);
-    const res = await fetch(`${API_BASE}/api/health`, { signal: controller.signal });
+    const timer = window.setTimeout(() => controller.abort(), isLocalHost ? 5000 : 2500);
+    const res = await fetch(`${targetBase}/api/health`, { signal: controller.signal });
     window.clearTimeout(timer);
-    return res.ok;
+    if (res.ok) {
+      activeApiBase = targetBase;
+      return true;
+    }
+    return false;
   } catch {
     return false;
   }
@@ -161,7 +174,7 @@ export async function uploadAudioForTranscription(params: {
     form.append("title", params.title);
   }
 
-  const res = await fetch(`${API_BASE}/api/transcribe/upload`, {
+  const res = await fetch(`${activeApiBase}/api/transcribe/upload`, {
     method: "POST",
     body: form,
   });
@@ -180,7 +193,7 @@ export async function submitUrlForTranscription(params: {
   skipSeparation?: boolean;
   separationQuality?: SeparationQuality;
 }): Promise<JobStatus> {
-  const res = await fetch(`${API_BASE}/api/transcribe/url`, {
+  const res = await fetch(`${activeApiBase}/api/transcribe/url`, {
     method: "POST",
     headers: { "Content-Type": "application/json" },
     body: JSON.stringify({
@@ -200,7 +213,7 @@ export async function submitUrlForTranscription(params: {
 }
 
 export async function fetchJobStatus(jobId: string): Promise<JobStatus> {
-  const res = await fetch(`${API_BASE}/api/jobs/${encodeURIComponent(jobId)}`);
+  const res = await fetch(`${activeApiBase}/api/jobs/${encodeURIComponent(jobId)}`);
   if (!res.ok) {
     throw new Error(`Failed to fetch job status (${res.status})`);
   }
@@ -219,7 +232,7 @@ export interface JobSummary {
 
 export async function listJobs(): Promise<JobSummary[]> {
   try {
-    const res = await fetch(`${API_BASE}/api/jobs`);
+    const res = await fetch(`${activeApiBase}/api/jobs`);
     if (!res.ok) return [];
     return (await res.json()) as JobSummary[];
   } catch {
@@ -229,7 +242,7 @@ export async function listJobs(): Promise<JobSummary[]> {
 
 export async function cancelJob(jobId: string): Promise<JobStatus | null> {
   try {
-    const res = await fetch(`${API_BASE}/api/jobs/${encodeURIComponent(jobId)}/cancel`, {
+    const res = await fetch(`${activeApiBase}/api/jobs/${encodeURIComponent(jobId)}/cancel`, {
       method: "POST",
     });
     if (!res.ok) return null;
@@ -243,9 +256,16 @@ export function getAudioUrl(
   jobId: string,
   stem: "original" | "bass" | "bass_raw" | "no_bass",
 ): string {
-  return `${API_BASE}/api/jobs/${encodeURIComponent(jobId)}/audio/${stem}`;
+  if (jobId === "demo-groove") {
+    const fileStem = stem === "bass_raw" ? "bass" : stem;
+    return `${BASE_URL}demo/${fileStem}.mp3`;
+  }
+  return `${activeApiBase}/api/jobs/${encodeURIComponent(jobId)}/audio/${stem}`;
 }
 
 export function getExportUrl(jobId: string, level: SkillLevel, ext: "txt" | "musicxml"): string {
-  return `${API_BASE}/api/jobs/${encodeURIComponent(jobId)}/export/${level}.${ext}`;
+  if (jobId === "demo-groove" && ext === "musicxml") {
+    return `${BASE_URL}demo/${level}.musicxml`;
+  }
+  return `${activeApiBase}/api/jobs/${encodeURIComponent(jobId)}/export/${level}.${ext}`;
 }

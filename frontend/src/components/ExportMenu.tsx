@@ -106,7 +106,7 @@ export const ExportMenu: React.FC<ExportMenuProps> = ({
             >
               <Music size={14} />
               <span className="export-item-body">
-                <strong>Download Backing WAV</strong>
+                <strong>Download Backing Track</strong>
                 <small>Mix without bass for play-along</small>
               </span>
             </a>
