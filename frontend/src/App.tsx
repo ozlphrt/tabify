@@ -478,7 +478,7 @@ export const App: React.FC = () => {
                   }
                   noBassFilename={
                     result.job_id === DEMO_JOB_ID
-                      ? "fretomize-track-1-no-bass.mp3"
+                      ? "benden-iceri-no-bass.mp3"
                       : `${result.job_id}-no-bass.wav`
                   }
                 />
@@ -596,7 +596,7 @@ export const App: React.FC = () => {
                       setCurrentTime(0);
                     }}
                   >
-                    Load Demo: 70s Studio Funk
+                    Load Demo: Benden içeri
                   </button>
                   {recentJobs.find((j) => j.status === "done") && (
                     <button

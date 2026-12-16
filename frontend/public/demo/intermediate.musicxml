@@ -1,7 +1,7 @@
 <?xml version="1.0" ?>
 <score-partwise version="3.1">
   <work>
-    <work-title>Fretomize Track 1 - 70s Studio Funk (E Minor 95 BPM) (Intermediate)</work-title>
+    <work-title>Benden içeri (Intermediate)</work-title>
   </work>
   <identification>
     <encoding>
@@ -49,129 +49,62 @@
         <direction-type>
           <metronome>
             <beat-unit>quarter</beat-unit>
-            <per-minute>123</per-minute>
+            <per-minute>99</per-minute>
           </metronome>
         </direction-type>
-        <sound tempo="123.0"/>
+        <sound tempo="99.4"/>
       </direction>
       <note>
-        <rest/>
-        <duration>2</duration>
-        <type>eighth</type>
-      </note>
-      <note>
         <pitch>
-          <step>B</step>
+          <step>F</step>
           <octave>1</octave>
         </pitch>
-        <duration>3</duration>
-        <type>eighth</type>
-        <dot/>
-        <notations>
-          <technical>
-            <string>3</string>
-            <fret>2</fret>
-          </technical>
-        </notations>
-      </note>
-      <note>
-        <rest/>
         <duration>1</duration>
         <type>16th</type>
-      </note>
-      <note>
-        <pitch>
-          <step>E</step>
-          <octave>1</octave>
-        </pitch>
-        <duration>3</duration>
-        <type>eighth</type>
-        <dot/>
         <notations>
           <technical>
             <string>4</string>
-            <fret>0</fret>
+            <fret>1</fret>
           </technical>
         </notations>
       </note>
       <note>
         <rest/>
-        <duration>6</duration>
-        <type>quarter</type>
-        <dot/>
+        <duration>1</duration>
+        <type>16th</type>
+      </note>
+      <note>
+        <pitch>
+          <step>F</step>
+          <octave>1</octave>
+        </pitch>
+        <duration>2</duration>
+        <type>eighth</type>
+        <notations>
+          <technical>
+            <string>4</string>
+            <fret>1</fret>
+          </technical>
+        </notations>
       </note>
       <note>
         <rest/>
-        <duration>1</duration>
-        <type>16th</type>
+        <duration>12</duration>
+        <type>half</type>
+        <dot/>
       </note>
     </measure>
     <measure number="2">
       <note>
-        <pitch>
-          <step>G</step>
-          <octave>1</octave>
-        </pitch>
-        <duration>1</duration>
-        <type>16th</type>
-        <notations>
-          <technical>
-            <string>4</string>
-            <fret>3</fret>
-          </technical>
-        </notations>
-      </note>
-      <note>
         <rest/>
-        <duration>6</duration>
-        <type>quarter</type>
-        <dot/>
-      </note>
-      <note>
-        <rest/>
-        <duration>1</duration>
-        <type>16th</type>
-      </note>
-      <note>
-        <pitch>
-          <step>G</step>
-          <octave>1</octave>
-        </pitch>
-        <duration>1</duration>
-        <type>16th</type>
-        <notations>
-          <technical>
-            <string>4</string>
-            <fret>3</fret>
-          </technical>
-        </notations>
-      </note>
-      <note>
-        <rest/>
-        <duration>1</duration>
-        <type>16th</type>
-      </note>
-      <note>
-        <pitch>
-          <step>A</step>
-          <octave>1</octave>
-        </pitch>
-        <duration>6</duration>
-        <type>quarter</type>
-        <dot/>
-        <notations>
-          <technical>
-            <string>3</string>
-            <fret>0</fret>
-          </technical>
-        </notations>
+        <duration>16</duration>
+        <type>whole</type>
       </note>
     </measure>
     <measure number="3">
       <note>
         <pitch>
-          <step>G</step>
-          <alter>1</alter>
+          <step>F</step>
           <octave>1</octave>
         </pitch>
         <duration>1</duration>
@@ -179,15 +112,28 @@
         <notations>
           <technical>
             <string>4</string>
-            <fret>4</fret>
+            <fret>1</fret>
           </technical>
         </notations>
       </note>
       <note>
         <rest/>
-        <duration>3</duration>
+        <duration>1</duration>
+        <type>16th</type>
+      </note>
+      <note>
+        <pitch>
+          <step>F</step>
+          <octave>1</octave>
+        </pitch>
+        <duration>2</duration>
         <type>eighth</type>
-        <dot/>
+        <notations>
+          <technical>
+            <string>4</string>
+            <fret>1</fret>
+          </technical>
+        </notations>
       </note>
       <note>
         <pitch>
@@ -206,63 +152,55 @@
       </note>
       <note>
         <rest/>
-        <duration>3</duration>
-        <type>eighth</type>
-        <dot/>
-      </note>
-      <note>
-        <pitch>
-          <step>B</step>
-          <octave>1</octave>
-        </pitch>
-        <duration>2</duration>
-        <type>eighth</type>
-        <notations>
-          <technical>
-            <string>3</string>
-            <fret>2</fret>
-          </technical>
-        </notations>
+        <duration>8</duration>
+        <type>half</type>
       </note>
       <note>
         <rest/>
-        <duration>2</duration>
-        <type>eighth</type>
-      </note>
-      <note>
-        <pitch>
-          <step>B</step>
-          <octave>1</octave>
-        </pitch>
         <duration>3</duration>
         <type>eighth</type>
         <dot/>
-        <notations>
-          <technical>
-            <string>3</string>
-            <fret>2</fret>
-          </technical>
-        </notations>
-      </note>
-      <note>
-        <rest/>
-        <duration>1</duration>
-        <type>16th</type>
       </note>
     </measure>
     <measure number="4">
       <note>
+        <rest/>
+        <duration>16</duration>
+        <type>whole</type>
+      </note>
+    </measure>
+    <measure number="5">
+      <note>
         <pitch>
-          <step>E</step>
+          <step>F</step>
           <octave>1</octave>
         </pitch>
-        <duration>3</duration>
-        <type>eighth</type>
-        <dot/>
+        <duration>4</duration>
+        <type>quarter</type>
         <notations>
           <technical>
             <string>4</string>
-            <fret>0</fret>
+            <fret>1</fret>
+          </technical>
+        </notations>
+      </note>
+      <note>
+        <rest/>
+        <duration>2</duration>
+        <type>eighth</type>
+      </note>
+      <note>
+        <pitch>
+          <step>C</step>
+          <alter>1</alter>
+          <octave>2</octave>
+        </pitch>
+        <duration>2</duration>
+        <type>eighth</type>
+        <notations>
+          <technical>
+            <string>3</string>
+            <fret>4</fret>
           </technical>
         </notations>
       </note>
@@ -271,37 +209,18 @@
         <duration>8</duration>
         <type>half</type>
       </note>
-      <note>
-        <rest/>
-        <duration>1</duration>
-        <type>16th</type>
-      </note>
+    </measure>
+    <measure number="6">
       <note>
         <pitch>
-          <step>G</step>
-          <octave>1</octave>
+          <step>C</step>
+          <octave>2</octave>
         </pitch>
         <duration>4</duration>
         <type>quarter</type>
         <notations>
           <technical>
-            <string>4</string>
-            <fret>3</fret>
-          </technical>
-        </notations>
-      </note>
-    </measure>
-    <measure number="5">
-      <note>
-        <pitch>
-          <step>G</step>
-          <octave>1</octave>
-        </pitch>
-        <duration>2</duration>
-        <type>eighth</type>
-        <notations>
-          <technical>
-            <string>4</string>
+            <string>3</string>
             <fret>3</fret>
           </technical>
         </notations>
@@ -314,48 +233,146 @@
       <note>
         <pitch>
           <step>A</step>
+          <alter>1</alter>
           <octave>1</octave>
         </pitch>
+        <duration>2</duration>
+        <type>eighth</type>
+        <notations>
+          <technical>
+            <string>3</string>
+            <fret>1</fret>
+          </technical>
+        </notations>
+      </note>
+      <note>
+        <rest/>
+        <duration>8</duration>
+        <type>half</type>
+      </note>
+    </measure>
+    <measure number="7">
+      <note>
+        <pitch>
+          <step>F</step>
+          <octave>1</octave>
+        </pitch>
+        <duration>4</duration>
+        <type>quarter</type>
+        <notations>
+          <technical>
+            <string>4</string>
+            <fret>1</fret>
+          </technical>
+        </notations>
+      </note>
+      <note>
+        <rest/>
+        <duration>2</duration>
+        <type>eighth</type>
+      </note>
+      <note>
+        <pitch>
+          <step>C</step>
+          <alter>1</alter>
+          <octave>2</octave>
+        </pitch>
+        <duration>2</duration>
+        <type>eighth</type>
+        <notations>
+          <technical>
+            <string>3</string>
+            <fret>4</fret>
+          </technical>
+        </notations>
+      </note>
+      <note>
+        <rest/>
+        <duration>8</duration>
+        <type>half</type>
+      </note>
+    </measure>
+    <measure number="8">
+      <note>
+        <pitch>
+          <step>C</step>
+          <octave>2</octave>
+        </pitch>
+        <duration>4</duration>
+        <type>quarter</type>
+        <notations>
+          <technical>
+            <string>3</string>
+            <fret>3</fret>
+          </technical>
+        </notations>
+      </note>
+      <note>
+        <rest/>
+        <duration>2</duration>
+        <type>eighth</type>
+      </note>
+      <note>
+        <pitch>
+          <step>C</step>
+          <octave>2</octave>
+        </pitch>
+        <duration>2</duration>
+        <type>eighth</type>
+        <notations>
+          <technical>
+            <string>3</string>
+            <fret>3</fret>
+          </technical>
+        </notations>
+      </note>
+      <note>
+        <rest/>
+        <duration>8</duration>
+        <type>half</type>
+      </note>
+    </measure>
+    <measure number="9">
+      <note>
+        <pitch>
+          <step>F</step>
+          <octave>1</octave>
+        </pitch>
+        <duration>4</duration>
+        <type>quarter</type>
+        <notations>
+          <technical>
+            <string>4</string>
+            <fret>1</fret>
+          </technical>
+        </notations>
+      </note>
+      <note>
+        <rest/>
+        <duration>2</duration>
+        <type>eighth</type>
+      </note>
+      <note>
+        <pitch>
+          <step>C</step>
+          <alter>1</alter>
+          <octave>2</octave>
+        </pitch>
         <duration>6</duration>
-        <tie type="start"/>
         <type>quarter</type>
         <dot/>
         <notations>
           <technical>
             <string>3</string>
-            <fret>0</fret>
+            <fret>4</fret>
           </technical>
-          <tied type="start"/>
-        </notations>
-      </note>
-      <note>
-        <pitch>
-          <step>A</step>
-          <octave>1</octave>
-        </pitch>
-        <duration>1</duration>
-        <tie type="stop"/>
-        <type>16th</type>
-        <notations>
-          <technical>
-            <string>3</string>
-            <fret>0</fret>
-          </technical>
-          <tied type="stop"/>
         </notations>
       </note>
       <note>
         <rest/>
-        <duration>4</duration>
-        <type>quarter</type>
+        <duration>2</duration>
+        <type>eighth</type>
       </note>
-      <note>
-        <rest/>
-        <duration>1</duration>
-        <type>16th</type>
-      </note>
-    </measure>
-    <measure number="6">
       <note>
         <pitch>
           <step>A</step>
@@ -373,219 +390,6 @@
       </note>
       <note>
         <rest/>
-        <duration>4</duration>
-        <type>quarter</type>
-      </note>
-      <note>
-        <rest/>
-        <duration>1</duration>
-        <type>16th</type>
-      </note>
-      <note>
-        <pitch>
-          <step>B</step>
-          <octave>1</octave>
-        </pitch>
-        <duration>1</duration>
-        <type>16th</type>
-        <notations>
-          <technical>
-            <string>3</string>
-            <fret>2</fret>
-          </technical>
-        </notations>
-      </note>
-      <note>
-        <rest/>
-        <duration>4</duration>
-        <type>quarter</type>
-      </note>
-      <note>
-        <rest/>
-        <duration>1</duration>
-        <type>16th</type>
-      </note>
-      <note>
-        <pitch>
-          <step>E</step>
-          <octave>1</octave>
-        </pitch>
-        <duration>2</duration>
-        <type>eighth</type>
-        <notations>
-          <technical>
-            <string>4</string>
-            <fret>0</fret>
-          </technical>
-        </notations>
-      </note>
-      <note>
-        <rest/>
-        <duration>2</duration>
-        <type>eighth</type>
-      </note>
-    </measure>
-    <measure number="7">
-      <note>
-        <rest/>
-        <duration>4</duration>
-        <type>quarter</type>
-      </note>
-      <note>
-        <pitch>
-          <step>G</step>
-          <octave>1</octave>
-        </pitch>
-        <duration>4</duration>
-        <type>quarter</type>
-        <notations>
-          <technical>
-            <string>4</string>
-            <fret>3</fret>
-          </technical>
-        </notations>
-      </note>
-      <note>
-        <rest/>
-        <duration>4</duration>
-        <type>quarter</type>
-      </note>
-      <note>
-        <pitch>
-          <step>G</step>
-          <octave>1</octave>
-        </pitch>
-        <duration>2</duration>
-        <type>eighth</type>
-        <notations>
-          <technical>
-            <string>4</string>
-            <fret>3</fret>
-          </technical>
-        </notations>
-      </note>
-      <note>
-        <pitch>
-          <step>A</step>
-          <octave>1</octave>
-        </pitch>
-        <duration>2</duration>
-        <type>eighth</type>
-        <notations>
-          <technical>
-            <string>3</string>
-            <fret>0</fret>
-          </technical>
-        </notations>
-      </note>
-    </measure>
-    <measure number="8">
-      <note>
-        <rest/>
-        <duration>8</duration>
-        <type>half</type>
-      </note>
-      <note>
-        <rest/>
-        <duration>2</duration>
-        <type>eighth</type>
-      </note>
-      <note>
-        <pitch>
-          <step>D</step>
-          <octave>2</octave>
-        </pitch>
-        <duration>1</duration>
-        <type>16th</type>
-        <notations>
-          <technical>
-            <string>2</string>
-            <fret>0</fret>
-          </technical>
-        </notations>
-      </note>
-      <note>
-        <rest/>
-        <duration>1</duration>
-        <type>16th</type>
-      </note>
-      <note>
-        <pitch>
-          <step>G</step>
-          <octave>1</octave>
-        </pitch>
-        <duration>4</duration>
-        <type>quarter</type>
-        <notations>
-          <technical>
-            <string>4</string>
-            <fret>3</fret>
-          </technical>
-        </notations>
-      </note>
-    </measure>
-    <measure number="9">
-      <note>
-        <rest/>
-        <duration>8</duration>
-        <type>half</type>
-      </note>
-      <note>
-        <pitch>
-          <step>C</step>
-          <octave>2</octave>
-        </pitch>
-        <duration>3</duration>
-        <type>eighth</type>
-        <dot/>
-        <notations>
-          <technical>
-            <string>3</string>
-            <fret>3</fret>
-          </technical>
-        </notations>
-      </note>
-      <note>
-        <rest/>
-        <duration>1</duration>
-        <type>16th</type>
-      </note>
-      <note>
-        <pitch>
-          <step>G</step>
-          <octave>2</octave>
-        </pitch>
-        <duration>1</duration>
-        <type>16th</type>
-        <notations>
-          <technical>
-            <string>1</string>
-            <fret>0</fret>
-          </technical>
-        </notations>
-      </note>
-      <note>
-        <rest/>
-        <duration>1</duration>
-        <type>16th</type>
-      </note>
-      <note>
-        <pitch>
-          <step>C</step>
-          <alter>1</alter>
-          <octave>3</octave>
-        </pitch>
-        <duration>1</duration>
-        <type>16th</type>
-        <notations>
-          <technical>
-            <string>1</string>
-            <fret>6</fret>
-          </technical>
-        </notations>
-      </note>
-      <note>
-        <rest/>
         <duration>1</duration>
         <type>16th</type>
       </note>
@@ -593,46 +397,6 @@
     <measure number="10">
       <note>
         <pitch>
-          <step>D</step>
-          <octave>3</octave>
-        </pitch>
-        <duration>1</duration>
-        <type>16th</type>
-        <notations>
-          <technical>
-            <string>1</string>
-            <fret>7</fret>
-          </technical>
-        </notations>
-      </note>
-      <note>
-        <rest/>
-        <duration>3</duration>
-        <type>eighth</type>
-        <dot/>
-      </note>
-      <note>
-        <pitch>
-          <step>C</step>
-          <octave>3</octave>
-        </pitch>
-        <duration>1</duration>
-        <type>16th</type>
-        <notations>
-          <technical>
-            <string>1</string>
-            <fret>5</fret>
-          </technical>
-        </notations>
-      </note>
-      <note>
-        <rest/>
-        <duration>3</duration>
-        <type>eighth</type>
-        <dot/>
-      </note>
-      <note>
-        <pitch>
           <step>C</step>
           <octave>2</octave>
         </pitch>
@@ -646,13 +410,31 @@
         </notations>
       </note>
       <note>
+        <rest/>
+        <duration>2</duration>
+        <type>eighth</type>
+      </note>
+      <note>
+        <pitch>
+          <step>C</step>
+          <octave>2</octave>
+        </pitch>
+        <duration>8</duration>
+        <type>half</type>
+        <notations>
+          <technical>
+            <string>3</string>
+            <fret>3</fret>
+          </technical>
+        </notations>
+      </note>
+      <note>
         <pitch>
           <step>B</step>
           <octave>1</octave>
         </pitch>
-        <duration>3</duration>
-        <type>eighth</type>
-        <dot/>
+        <duration>1</duration>
+        <type>16th</type>
         <notations>
           <technical>
             <string>3</string>
@@ -669,34 +451,7 @@
     <measure number="11">
       <note>
         <pitch>
-          <step>B</step>
-          <octave>1</octave>
-        </pitch>
-        <duration>6</duration>
-        <type>quarter</type>
-        <dot/>
-        <notations>
-          <technical>
-            <string>3</string>
-            <fret>2</fret>
-          </technical>
-        </notations>
-      </note>
-      <note>
-        <rest/>
-        <duration>8</duration>
-        <type>half</type>
-      </note>
-      <note>
-        <rest/>
-        <duration>2</duration>
-        <type>eighth</type>
-      </note>
-    </measure>
-    <measure number="12">
-      <note>
-        <pitch>
-          <step>E</step>
+          <step>F</step>
           <octave>1</octave>
         </pitch>
         <duration>4</duration>
@@ -704,27 +459,48 @@
         <notations>
           <technical>
             <string>4</string>
-            <fret>0</fret>
+            <fret>1</fret>
           </technical>
         </notations>
       </note>
       <note>
         <rest/>
-        <duration>8</duration>
-        <type>half</type>
+        <duration>2</duration>
+        <type>eighth</type>
       </note>
       <note>
         <pitch>
-          <step>G</step>
-          <octave>1</octave>
+          <step>C</step>
+          <alter>1</alter>
+          <octave>2</octave>
         </pitch>
-        <duration>3</duration>
-        <type>eighth</type>
+        <duration>6</duration>
+        <type>quarter</type>
         <dot/>
         <notations>
           <technical>
+            <string>3</string>
+            <fret>4</fret>
+          </technical>
+        </notations>
+      </note>
+      <note>
+        <rest/>
+        <duration>2</duration>
+        <type>eighth</type>
+      </note>
+      <note>
+        <pitch>
+          <step>A</step>
+          <alter>1</alter>
+          <octave>1</octave>
+        </pitch>
+        <duration>1</duration>
+        <type>16th</type>
+        <notations>
+          <technical>
             <string>4</string>
-            <fret>3</fret>
+            <fret>6</fret>
           </technical>
         </notations>
       </note>
@@ -734,23 +510,94 @@
         <type>16th</type>
       </note>
     </measure>
-    <measure number="13">
+    <measure number="12">
+      <note>
+        <pitch>
+          <step>C</step>
+          <alter>1</alter>
+          <octave>2</octave>
+        </pitch>
+        <duration>1</duration>
+        <type>16th</type>
+        <notations>
+          <technical>
+            <string>3</string>
+            <fret>4</fret>
+          </technical>
+        </notations>
+      </note>
       <note>
         <rest/>
-        <duration>4</duration>
-        <type>quarter</type>
+        <duration>1</duration>
+        <type>16th</type>
       </note>
       <note>
         <pitch>
-          <step>A</step>
+          <step>C</step>
+          <octave>2</octave>
+        </pitch>
+        <duration>6</duration>
+        <type>quarter</type>
+        <dot/>
+        <notations>
+          <technical>
+            <string>3</string>
+            <fret>3</fret>
+          </technical>
+        </notations>
+      </note>
+      <note>
+        <pitch>
+          <step>C</step>
+          <octave>2</octave>
+        </pitch>
+        <duration>2</duration>
+        <type>eighth</type>
+        <notations>
+          <technical>
+            <string>3</string>
+            <fret>3</fret>
+          </technical>
+        </notations>
+      </note>
+      <note>
+        <rest/>
+        <duration>6</duration>
+        <type>quarter</type>
+        <dot/>
+      </note>
+    </measure>
+    <measure number="13">
+      <note>
+        <pitch>
+          <step>F</step>
           <octave>1</octave>
         </pitch>
         <duration>4</duration>
         <type>quarter</type>
         <notations>
           <technical>
-            <string>3</string>
-            <fret>0</fret>
+            <string>4</string>
+            <fret>1</fret>
+          </technical>
+        </notations>
+      </note>
+      <note>
+        <rest/>
+        <duration>2</duration>
+        <type>eighth</type>
+      </note>
+      <note>
+        <pitch>
+          <step>F</step>
+          <octave>1</octave>
+        </pitch>
+        <duration>2</duration>
+        <type>eighth</type>
+        <notations>
+          <technical>
+            <string>4</string>
+            <fret>1</fret>
           </technical>
         </notations>
       </note>
@@ -763,7 +610,94 @@
     <measure number="14">
       <note>
         <pitch>
-          <step>B</step>
+          <step>C</step>
+          <octave>2</octave>
+        </pitch>
+        <duration>4</duration>
+        <type>quarter</type>
+        <notations>
+          <technical>
+            <string>3</string>
+            <fret>3</fret>
+          </technical>
+        </notations>
+      </note>
+      <note>
+        <rest/>
+        <duration>2</duration>
+        <type>eighth</type>
+      </note>
+      <note>
+        <pitch>
+          <step>C</step>
+          <octave>2</octave>
+        </pitch>
+        <duration>3</duration>
+        <type>eighth</type>
+        <dot/>
+        <notations>
+          <technical>
+            <string>3</string>
+            <fret>3</fret>
+          </technical>
+        </notations>
+      </note>
+      <note>
+        <rest/>
+        <duration>6</duration>
+        <type>quarter</type>
+        <dot/>
+      </note>
+      <note>
+        <rest/>
+        <duration>1</duration>
+        <type>16th</type>
+      </note>
+    </measure>
+    <measure number="15">
+      <note>
+        <pitch>
+          <step>C</step>
+          <octave>2</octave>
+        </pitch>
+        <duration>4</duration>
+        <type>quarter</type>
+        <notations>
+          <technical>
+            <string>3</string>
+            <fret>3</fret>
+          </technical>
+        </notations>
+      </note>
+      <note>
+        <rest/>
+        <duration>2</duration>
+        <type>eighth</type>
+      </note>
+      <note>
+        <pitch>
+          <step>C</step>
+          <octave>2</octave>
+        </pitch>
+        <duration>2</duration>
+        <type>eighth</type>
+        <notations>
+          <technical>
+            <string>3</string>
+            <fret>3</fret>
+          </technical>
+        </notations>
+      </note>
+      <note>
+        <rest/>
+        <duration>8</duration>
+        <type>half</type>
+      </note>
+    </measure>
+    <measure number="16">
+      <note>
+        <pitch>
+          <step>F</step>
           <octave>1</octave>
         </pitch>
         <duration>4</duration>
@@ -771,14 +705,259 @@
         <notations>
           <technical>
             <string>4</string>
-            <fret>7</fret>
+            <fret>1</fret>
           </technical>
         </notations>
       </note>
       <note>
         <rest/>
+        <duration>2</duration>
+        <type>eighth</type>
+      </note>
+      <note>
+        <pitch>
+          <step>F</step>
+          <octave>1</octave>
+        </pitch>
+        <duration>2</duration>
+        <type>eighth</type>
+        <notations>
+          <technical>
+            <string>4</string>
+            <fret>1</fret>
+          </technical>
+        </notations>
+      </note>
+      <note>
+        <pitch>
+          <step>F</step>
+          <octave>1</octave>
+        </pitch>
+        <duration>1</duration>
+        <type>16th</type>
+        <notations>
+          <technical>
+            <string>4</string>
+            <fret>1</fret>
+          </technical>
+        </notations>
+      </note>
+      <note>
+        <rest/>
+        <duration>6</duration>
+        <type>quarter</type>
+        <dot/>
+      </note>
+      <note>
+        <rest/>
+        <duration>1</duration>
+        <type>16th</type>
+      </note>
+    </measure>
+    <measure number="17">
+      <note>
+        <pitch>
+          <step>F</step>
+          <octave>1</octave>
+        </pitch>
         <duration>4</duration>
         <type>quarter</type>
+        <notations>
+          <technical>
+            <string>4</string>
+            <fret>1</fret>
+          </technical>
+        </notations>
+      </note>
+      <note>
+        <rest/>
+        <duration>2</duration>
+        <type>eighth</type>
+      </note>
+      <note>
+        <pitch>
+          <step>F</step>
+          <octave>1</octave>
+        </pitch>
+        <duration>2</duration>
+        <type>eighth</type>
+        <notations>
+          <technical>
+            <string>4</string>
+            <fret>1</fret>
+          </technical>
+        </notations>
+      </note>
+      <note>
+        <rest/>
+        <duration>8</duration>
+        <type>half</type>
+      </note>
+    </measure>
+    <measure number="18">
+      <note>
+        <pitch>
+          <step>A</step>
+          <alter>1</alter>
+          <octave>1</octave>
+        </pitch>
+        <duration>4</duration>
+        <tie type="start"/>
+        <type>quarter</type>
+        <notations>
+          <technical>
+            <string>3</string>
+            <fret>1</fret>
+          </technical>
+          <tied type="start"/>
+        </notations>
+      </note>
+      <note>
+        <pitch>
+          <step>A</step>
+          <alter>1</alter>
+          <octave>1</octave>
+        </pitch>
+        <duration>1</duration>
+        <tie type="stop"/>
+        <type>16th</type>
+        <notations>
+          <technical>
+            <string>3</string>
+            <fret>1</fret>
+          </technical>
+          <tied type="stop"/>
+        </notations>
+      </note>
+      <note>
+        <rest/>
+        <duration>1</duration>
+        <type>16th</type>
+      </note>
+      <note>
+        <pitch>
+          <step>A</step>
+          <alter>1</alter>
+          <octave>1</octave>
+        </pitch>
+        <duration>3</duration>
+        <type>eighth</type>
+        <dot/>
+        <notations>
+          <technical>
+            <string>3</string>
+            <fret>1</fret>
+          </technical>
+        </notations>
+      </note>
+      <note>
+        <rest/>
+        <duration>6</duration>
+        <type>quarter</type>
+        <dot/>
+      </note>
+      <note>
+        <rest/>
+        <duration>1</duration>
+        <type>16th</type>
+      </note>
+    </measure>
+    <measure number="19">
+      <note>
+        <pitch>
+          <step>C</step>
+          <octave>2</octave>
+        </pitch>
+        <duration>4</duration>
+        <tie type="start"/>
+        <type>quarter</type>
+        <notations>
+          <technical>
+            <string>3</string>
+            <fret>3</fret>
+          </technical>
+          <tied type="start"/>
+        </notations>
+      </note>
+      <note>
+        <pitch>
+          <step>C</step>
+          <octave>2</octave>
+        </pitch>
+        <duration>1</duration>
+        <tie type="stop"/>
+        <type>16th</type>
+        <notations>
+          <technical>
+            <string>3</string>
+            <fret>3</fret>
+          </technical>
+          <tied type="stop"/>
+        </notations>
+      </note>
+      <note>
+        <rest/>
+        <duration>1</duration>
+        <type>16th</type>
+      </note>
+      <note>
+        <pitch>
+          <step>C</step>
+          <octave>2</octave>
+        </pitch>
+        <duration>2</duration>
+        <type>eighth</type>
+        <notations>
+          <technical>
+            <string>3</string>
+            <fret>3</fret>
+          </technical>
+        </notations>
+      </note>
+      <note>
+        <rest/>
+        <duration>8</duration>
+        <type>half</type>
+      </note>
+    </measure>
+    <measure number="20">
+      <note>
+        <pitch>
+          <step>F</step>
+          <octave>1</octave>
+        </pitch>
+        <duration>4</duration>
+        <type>quarter</type>
+        <notations>
+          <technical>
+            <string>4</string>
+            <fret>1</fret>
+          </technical>
+        </notations>
+      </note>
+      <note>
+        <rest/>
+        <duration>2</duration>
+        <type>eighth</type>
+      </note>
+      <note>
+        <pitch>
+          <step>F</step>
+          <octave>1</octave>
+        </pitch>
+        <duration>1</duration>
+        <type>16th</type>
+        <notations>
+          <technical>
+            <string>4</string>
+            <fret>1</fret>
+          </technical>
+        </notations>
+      </note>
+      <note>
+        <rest/>
+        <duration>1</duration>
+        <type>16th</type>
       </note>
       <note>
         <pitch>
@@ -786,132 +965,33 @@
           <alter>1</alter>
           <octave>2</octave>
         </pitch>
+        <duration>1</duration>
+        <type>16th</type>
+        <notations>
+          <technical>
+            <string>2</string>
+            <fret>1</fret>
+          </technical>
+        </notations>
+      </note>
+      <note>
+        <rest/>
         <duration>3</duration>
         <type>eighth</type>
         <dot/>
-        <notations>
-          <technical>
-            <string>3</string>
-            <fret>6</fret>
-          </technical>
-        </notations>
-      </note>
-      <note>
-        <rest/>
-        <duration>1</duration>
-        <type>16th</type>
-      </note>
-      <note>
-        <pitch>
-          <step>E</step>
-          <octave>1</octave>
-        </pitch>
-        <duration>2</duration>
-        <type>eighth</type>
-        <notations>
-          <technical>
-            <string>4</string>
-            <fret>0</fret>
-          </technical>
-        </notations>
-      </note>
-      <note>
-        <rest/>
-        <duration>2</duration>
-        <type>eighth</type>
-      </note>
-    </measure>
-    <measure number="15">
-      <note>
-        <rest/>
-        <duration>4</duration>
-        <type>quarter</type>
-      </note>
-      <note>
-        <pitch>
-          <step>G</step>
-          <octave>1</octave>
-        </pitch>
-        <duration>3</duration>
-        <type>eighth</type>
-        <dot/>
-        <notations>
-          <technical>
-            <string>4</string>
-            <fret>3</fret>
-          </technical>
-        </notations>
-      </note>
-      <note>
-        <rest/>
-        <duration>6</duration>
-        <type>quarter</type>
-        <dot/>
-      </note>
-      <note>
-        <rest/>
-        <duration>1</duration>
-        <type>16th</type>
-      </note>
-      <note>
-        <pitch>
-          <step>A</step>
-          <octave>1</octave>
-        </pitch>
-        <duration>2</duration>
-        <type>eighth</type>
-        <notations>
-          <technical>
-            <string>3</string>
-            <fret>0</fret>
-          </technical>
-        </notations>
-      </note>
-    </measure>
-    <measure number="16">
-      <note>
-        <rest/>
-        <duration>8</duration>
-        <type>half</type>
-      </note>
-      <note>
-        <rest/>
-        <duration>2</duration>
-        <type>eighth</type>
       </note>
       <note>
         <pitch>
           <step>D</step>
+          <alter>1</alter>
           <octave>2</octave>
-        </pitch>
-        <duration>6</duration>
-        <type>quarter</type>
-        <dot/>
-        <notations>
-          <technical>
-            <string>2</string>
-            <fret>0</fret>
-          </technical>
-        </notations>
-      </note>
-    </measure>
-    <measure number="17">
-      <note>
-        <rest/>
-        <duration>4</duration>
-        <type>quarter</type>
-      </note>
-      <note>
-        <pitch>
-          <step>B</step>
-          <octave>1</octave>
         </pitch>
         <duration>2</duration>
         <type>eighth</type>
         <notations>
           <technical>
-            <string>3</string>
-            <fret>2</fret>
+            <string>2</string>
+            <fret>1</fret>
           </technical>
         </notations>
       </note>
@@ -920,9 +1000,8 @@
           <step>C</step>
           <octave>2</octave>
         </pitch>
-        <duration>6</duration>
-        <type>quarter</type>
-        <dot/>
+        <duration>1</duration>
+        <type>16th</type>
         <notations>
           <technical>
             <string>3</string>
@@ -932,243 +1011,98 @@
       </note>
       <note>
         <rest/>
-        <duration>4</duration>
-        <type>quarter</type>
-      </note>
-    </measure>
-    <measure number="18">
-      <note>
-        <rest/>
-        <duration>4</duration>
-        <type>quarter</type>
-      </note>
-      <note>
-        <pitch>
-          <step>C</step>
-          <octave>2</octave>
-        </pitch>
-        <duration>4</duration>
-        <tie type="start"/>
-        <type>quarter</type>
-        <notations>
-          <technical>
-            <string>3</string>
-            <fret>3</fret>
-          </technical>
-          <tied type="start"/>
-        </notations>
-      </note>
-      <note>
-        <pitch>
-          <step>C</step>
-          <octave>2</octave>
-        </pitch>
-        <duration>1</duration>
-        <tie type="stop"/>
-        <type>16th</type>
-        <notations>
-          <technical>
-            <string>3</string>
-            <fret>3</fret>
-          </technical>
-          <tied type="stop"/>
-        </notations>
-      </note>
-      <note>
-        <rest/>
-        <duration>3</duration>
-        <type>eighth</type>
-        <dot/>
-      </note>
-      <note>
-        <pitch>
-          <step>B</step>
-          <octave>1</octave>
-        </pitch>
-        <duration>4</duration>
-        <type>quarter</type>
-        <notations>
-          <technical>
-            <string>3</string>
-            <fret>2</fret>
-          </technical>
-        </notations>
-      </note>
-    </measure>
-    <measure number="19">
-      <note>
-        <pitch>
-          <step>B</step>
-          <octave>1</octave>
-        </pitch>
-        <duration>2</duration>
-        <type>eighth</type>
-        <notations>
-          <technical>
-            <string>3</string>
-            <fret>2</fret>
-          </technical>
-        </notations>
-      </note>
-      <note>
-        <rest/>
-        <duration>2</duration>
-        <type>eighth</type>
-      </note>
-      <note>
-        <pitch>
-          <step>E</step>
-          <octave>2</octave>
-        </pitch>
-        <duration>2</duration>
-        <type>eighth</type>
-        <notations>
-          <technical>
-            <string>2</string>
-            <fret>2</fret>
-          </technical>
-        </notations>
-      </note>
-      <note>
-        <pitch>
-          <step>E</step>
-          <octave>2</octave>
-        </pitch>
         <duration>1</duration>
         <type>16th</type>
-        <notations>
-          <technical>
-            <string>2</string>
-            <fret>2</fret>
-          </technical>
-        </notations>
-      </note>
-      <note>
-        <rest/>
-        <duration>3</duration>
-        <type>eighth</type>
-        <dot/>
-      </note>
-      <note>
-        <pitch>
-          <step>E</step>
-          <octave>1</octave>
-        </pitch>
-        <duration>2</duration>
-        <type>eighth</type>
-        <notations>
-          <technical>
-            <string>4</string>
-            <fret>0</fret>
-          </technical>
-        </notations>
-      </note>
-      <note>
-        <pitch>
-          <step>G</step>
-          <octave>1</octave>
-        </pitch>
-        <duration>3</duration>
-        <type>eighth</type>
-        <dot/>
-        <notations>
-          <technical>
-            <string>4</string>
-            <fret>3</fret>
-          </technical>
-        </notations>
-      </note>
-      <note>
-        <rest/>
-        <duration>1</duration>
-        <type>16th</type>
-      </note>
-    </measure>
-    <measure number="20">
-      <note>
-        <pitch>
-          <step>A</step>
-          <octave>1</octave>
-        </pitch>
-        <duration>4</duration>
-        <tie type="start"/>
-        <type>quarter</type>
-        <notations>
-          <technical>
-            <string>3</string>
-            <fret>0</fret>
-          </technical>
-          <tied type="start"/>
-        </notations>
-      </note>
-      <note>
-        <pitch>
-          <step>A</step>
-          <octave>1</octave>
-        </pitch>
-        <duration>1</duration>
-        <tie type="stop"/>
-        <type>16th</type>
-        <notations>
-          <technical>
-            <string>3</string>
-            <fret>0</fret>
-          </technical>
-          <tied type="stop"/>
-        </notations>
-      </note>
-      <note>
-        <rest/>
-        <duration>4</duration>
-        <type>quarter</type>
-      </note>
-      <note>
-        <rest/>
-        <duration>1</duration>
-        <type>16th</type>
-      </note>
-      <note>
-        <pitch>
-          <step>A</step>
-          <octave>1</octave>
-        </pitch>
-        <duration>4</duration>
-        <type>quarter</type>
-        <notations>
-          <technical>
-            <string>3</string>
-            <fret>0</fret>
-          </technical>
-        </notations>
-      </note>
-      <note>
-        <pitch>
-          <step>B</step>
-          <octave>1</octave>
-        </pitch>
-        <duration>2</duration>
-        <type>eighth</type>
-        <notations>
-          <technical>
-            <string>3</string>
-            <fret>2</fret>
-          </technical>
-        </notations>
       </note>
     </measure>
     <measure number="21">
       <note>
-        <rest/>
+        <pitch>
+          <step>F</step>
+          <octave>1</octave>
+        </pitch>
         <duration>4</duration>
         <type>quarter</type>
+        <notations>
+          <technical>
+            <string>4</string>
+            <fret>1</fret>
+          </technical>
+        </notations>
+      </note>
+      <note>
+        <rest/>
+        <duration>2</duration>
+        <type>eighth</type>
+      </note>
+      <note>
+        <pitch>
+          <step>F</step>
+          <octave>1</octave>
+        </pitch>
+        <duration>2</duration>
+        <type>eighth</type>
+        <notations>
+          <technical>
+            <string>4</string>
+            <fret>1</fret>
+          </technical>
+        </notations>
+      </note>
+      <note>
+        <rest/>
+        <duration>6</duration>
+        <type>quarter</type>
+        <dot/>
+      </note>
+      <note>
+        <pitch>
+          <step>A</step>
+          <alter>1</alter>
+          <octave>1</octave>
+        </pitch>
+        <duration>1</duration>
+        <type>16th</type>
+        <notations>
+          <technical>
+            <string>3</string>
+            <fret>1</fret>
+          </technical>
+        </notations>
+      </note>
+      <note>
+        <rest/>
+        <duration>1</duration>
+        <type>16th</type>
+      </note>
+    </measure>
+    <measure number="22">
+      <note>
+        <pitch>
+          <step>C</step>
+          <octave>2</octave>
+        </pitch>
+        <duration>4</duration>
+        <type>quarter</type>
+        <notations>
+          <technical>
+            <string>3</string>
+            <fret>3</fret>
+          </technical>
+        </notations>
+      </note>
+      <note>
+        <rest/>
+        <duration>2</duration>
+        <type>eighth</type>
       </note>
       <note>
         <pitch>
           <step>C</step>
           <octave>2</octave>
         </pitch>
-        <duration>8</duration>
-        <type>half</type>
+        <duration>2</duration>
+        <type>eighth</type>
         <notations>
           <technical>
             <string>3</string>
@@ -1178,28 +1112,21 @@
       </note>
       <note>
         <rest/>
-        <duration>4</duration>
+        <duration>6</duration>
         <type>quarter</type>
-      </note>
-    </measure>
-    <measure number="22">
-      <note>
-        <rest/>
-        <duration>4</duration>
-        <type>quarter</type>
+        <dot/>
       </note>
       <note>
         <pitch>
-          <step>B</step>
+          <step>A</step>
           <octave>1</octave>
         </pitch>
-        <duration>3</duration>
-        <type>eighth</type>
-        <dot/>
+        <duration>1</duration>
+        <type>16th</type>
         <notations>
           <technical>
             <string>3</string>
-            <fret>2</fret>
+            <fret>0</fret>
           </technical>
         </notations>
       </note>
@@ -1207,97 +1134,78 @@
         <rest/>
         <duration>1</duration>
         <type>16th</type>
-      </note>
-      <note>
-        <pitch>
-          <step>B</step>
-          <octave>1</octave>
-        </pitch>
-        <duration>2</duration>
-        <type>eighth</type>
-        <notations>
-          <technical>
-            <string>3</string>
-            <fret>2</fret>
-          </technical>
-        </notations>
-      </note>
-      <note>
-        <rest/>
-        <duration>2</duration>
-        <type>eighth</type>
-      </note>
-      <note>
-        <pitch>
-          <step>E</step>
-          <octave>1</octave>
-        </pitch>
-        <duration>4</duration>
-        <type>quarter</type>
-        <notations>
-          <technical>
-            <string>4</string>
-            <fret>0</fret>
-          </technical>
-        </notations>
       </note>
     </measure>
     <measure number="23">
       <note>
-        <rest/>
+        <pitch>
+          <step>C</step>
+          <octave>2</octave>
+        </pitch>
         <duration>4</duration>
+        <tie type="start"/>
         <type>quarter</type>
+        <notations>
+          <technical>
+            <string>3</string>
+            <fret>3</fret>
+          </technical>
+          <tied type="start"/>
+        </notations>
       </note>
       <note>
         <pitch>
-          <step>E</step>
-          <octave>1</octave>
+          <step>C</step>
+          <octave>2</octave>
         </pitch>
         <duration>1</duration>
+        <tie type="stop"/>
         <type>16th</type>
         <notations>
           <technical>
-            <string>4</string>
-            <fret>0</fret>
+            <string>3</string>
+            <fret>3</fret>
           </technical>
+          <tied type="stop"/>
         </notations>
       </note>
       <note>
         <rest/>
-        <duration>3</duration>
-        <type>eighth</type>
-        <dot/>
+        <duration>1</duration>
+        <type>16th</type>
       </note>
       <note>
         <pitch>
-          <step>G</step>
-          <octave>1</octave>
+          <step>C</step>
+          <octave>2</octave>
         </pitch>
         <duration>2</duration>
         <type>eighth</type>
         <notations>
           <technical>
-            <string>4</string>
+            <string>3</string>
             <fret>3</fret>
           </technical>
         </notations>
       </note>
       <note>
         <rest/>
-        <duration>4</duration>
+        <duration>6</duration>
         <type>quarter</type>
+        <dot/>
       </note>
       <note>
         <pitch>
-          <step>G</step>
-          <octave>1</octave>
+          <step>D</step>
+          <alter>1</alter>
+          <octave>2</octave>
         </pitch>
         <duration>1</duration>
         <type>16th</type>
         <notations>
           <technical>
-            <string>4</string>
-            <fret>3</fret>
+            <string>2</string>
+            <fret>1</fret>
           </technical>
         </notations>
       </note>
@@ -1310,74 +1218,26 @@
     <measure number="24">
       <note>
         <pitch>
-          <step>A</step>
+          <step>F</step>
           <octave>1</octave>
         </pitch>
         <duration>4</duration>
         <type>quarter</type>
         <notations>
           <technical>
-            <string>3</string>
-            <fret>0</fret>
+            <string>4</string>
+            <fret>1</fret>
           </technical>
         </notations>
       </note>
       <note>
         <rest/>
-        <duration>8</duration>
-        <type>half</type>
-      </note>
-      <note>
-        <pitch>
-          <step>A</step>
-          <octave>1</octave>
-        </pitch>
-        <duration>1</duration>
-        <type>16th</type>
-        <notations>
-          <technical>
-            <string>3</string>
-            <fret>0</fret>
-          </technical>
-        </notations>
-      </note>
-      <note>
-        <rest/>
-        <duration>3</duration>
+        <duration>2</duration>
         <type>eighth</type>
-        <dot/>
-      </note>
-    </measure>
-    <measure number="25">
-      <note>
-        <rest/>
-        <duration>4</duration>
-        <type>quarter</type>
       </note>
       <note>
         <pitch>
-          <step>D</step>
-          <alter>1</alter>
-          <octave>2</octave>
-        </pitch>
-        <duration>3</duration>
-        <type>eighth</type>
-        <dot/>
-        <notations>
-          <technical>
-            <string>3</string>
-            <fret>6</fret>
-          </technical>
-        </notations>
-      </note>
-      <note>
-        <rest/>
-        <duration>1</duration>
-        <type>16th</type>
-      </note>
-      <note>
-        <pitch>
-          <step>E</step>
+          <step>F</step>
           <octave>1</octave>
         </pitch>
         <duration>2</duration>
@@ -1385,7 +1245,7 @@
         <notations>
           <technical>
             <string>4</string>
-            <fret>0</fret>
+            <fret>1</fret>
           </technical>
         </notations>
       </note>
@@ -1394,190 +1254,164 @@
         <duration>6</duration>
         <type>quarter</type>
         <dot/>
+      </note>
+      <note>
+        <pitch>
+          <step>C</step>
+          <octave>2</octave>
+        </pitch>
+        <duration>1</duration>
+        <type>16th</type>
+        <notations>
+          <technical>
+            <string>3</string>
+            <fret>3</fret>
+          </technical>
+        </notations>
+      </note>
+      <note>
+        <rest/>
+        <duration>1</duration>
+        <type>16th</type>
+      </note>
+    </measure>
+    <measure number="25">
+      <note>
+        <pitch>
+          <step>F</step>
+          <octave>1</octave>
+        </pitch>
+        <duration>4</duration>
+        <type>quarter</type>
+        <notations>
+          <technical>
+            <string>4</string>
+            <fret>1</fret>
+          </technical>
+        </notations>
+      </note>
+      <note>
+        <rest/>
+        <duration>2</duration>
+        <type>eighth</type>
+      </note>
+      <note>
+        <pitch>
+          <step>F</step>
+          <octave>1</octave>
+        </pitch>
+        <duration>2</duration>
+        <type>eighth</type>
+        <notations>
+          <technical>
+            <string>4</string>
+            <fret>1</fret>
+          </technical>
+        </notations>
+      </note>
+      <note>
+        <rest/>
+        <duration>6</duration>
+        <type>quarter</type>
+        <dot/>
+      </note>
+      <note>
+        <pitch>
+          <step>G</step>
+          <alter>1</alter>
+          <octave>1</octave>
+        </pitch>
+        <duration>1</duration>
+        <type>16th</type>
+        <notations>
+          <technical>
+            <string>4</string>
+            <fret>4</fret>
+          </technical>
+        </notations>
+      </note>
+      <note>
+        <rest/>
+        <duration>1</duration>
+        <type>16th</type>
       </note>
     </measure>
     <measure number="26">
       <note>
         <pitch>
-          <step>F</step>
+          <step>A</step>
           <alter>1</alter>
-          <octave>1</octave>
-        </pitch>
-        <duration>1</duration>
-        <type>16th</type>
-        <notations>
-          <technical>
-            <string>4</string>
-            <fret>2</fret>
-          </technical>
-        </notations>
-      </note>
-      <note>
-        <rest/>
-        <duration>1</duration>
-        <type>16th</type>
-      </note>
-      <note>
-        <pitch>
-          <step>F</step>
-          <alter>1</alter>
-          <octave>1</octave>
-        </pitch>
-        <duration>1</duration>
-        <type>16th</type>
-        <notations>
-          <technical>
-            <string>4</string>
-            <fret>2</fret>
-          </technical>
-        </notations>
-      </note>
-      <note>
-        <rest/>
-        <duration>1</duration>
-        <type>16th</type>
-      </note>
-      <note>
-        <pitch>
-          <step>G</step>
           <octave>1</octave>
         </pitch>
         <duration>4</duration>
         <type>quarter</type>
         <notations>
           <technical>
-            <string>4</string>
-            <fret>3</fret>
-          </technical>
-        </notations>
-      </note>
-      <note>
-        <pitch>
-          <step>D</step>
-          <octave>2</octave>
-        </pitch>
-        <duration>1</duration>
-        <type>16th</type>
-        <notations>
-          <technical>
-            <string>2</string>
-            <fret>0</fret>
+            <string>3</string>
+            <fret>1</fret>
           </technical>
         </notations>
       </note>
       <note>
         <rest/>
-        <duration>3</duration>
+        <duration>2</duration>
         <type>eighth</type>
+      </note>
+      <note>
+        <pitch>
+          <step>A</step>
+          <alter>1</alter>
+          <octave>1</octave>
+        </pitch>
+        <duration>1</duration>
+        <type>16th</type>
+        <notations>
+          <technical>
+            <string>3</string>
+            <fret>1</fret>
+          </technical>
+        </notations>
+      </note>
+      <note>
+        <rest/>
+        <duration>6</duration>
+        <type>quarter</type>
         <dot/>
       </note>
       <note>
+        <rest/>
+        <duration>1</duration>
+        <type>16th</type>
+      </note>
+      <note>
         <pitch>
-          <step>D</step>
-          <octave>2</octave>
+          <step>A</step>
+          <alter>1</alter>
+          <octave>1</octave>
         </pitch>
-        <duration>4</duration>
-        <type>quarter</type>
+        <duration>1</duration>
+        <type>16th</type>
         <notations>
           <technical>
-            <string>2</string>
-            <fret>0</fret>
+            <string>3</string>
+            <fret>1</fret>
           </technical>
         </notations>
+      </note>
+      <note>
+        <rest/>
+        <duration>1</duration>
+        <type>16th</type>
       </note>
     </measure>
     <measure number="27">
-      <note>
-        <rest/>
-        <duration>4</duration>
-        <type>quarter</type>
-      </note>
-      <note>
-        <pitch>
-          <step>D</step>
-          <octave>2</octave>
-        </pitch>
-        <duration>1</duration>
-        <type>16th</type>
-        <notations>
-          <technical>
-            <string>2</string>
-            <fret>0</fret>
-          </technical>
-        </notations>
-      </note>
-      <note>
-        <rest/>
-        <duration>3</duration>
-        <type>eighth</type>
-        <dot/>
-      </note>
-      <note>
-        <pitch>
-          <step>G</step>
-          <octave>2</octave>
-        </pitch>
-        <duration>4</duration>
-        <tie type="start"/>
-        <type>quarter</type>
-        <notations>
-          <technical>
-            <string>1</string>
-            <fret>0</fret>
-          </technical>
-          <tied type="start"/>
-        </notations>
-      </note>
-      <note>
-        <pitch>
-          <step>G</step>
-          <octave>2</octave>
-        </pitch>
-        <duration>1</duration>
-        <tie type="stop"/>
-        <type>16th</type>
-        <notations>
-          <technical>
-            <string>1</string>
-            <fret>0</fret>
-          </technical>
-          <tied type="stop"/>
-        </notations>
-      </note>
-      <note>
-        <rest/>
-        <duration>1</duration>
-        <type>16th</type>
-      </note>
-      <note>
-        <pitch>
-          <step>G</step>
-          <octave>1</octave>
-        </pitch>
-        <duration>2</duration>
-        <type>eighth</type>
-        <notations>
-          <technical>
-            <string>4</string>
-            <fret>3</fret>
-          </technical>
-        </notations>
-      </note>
-    </measure>
-    <measure number="28">
-      <note>
-        <rest/>
-        <duration>2</duration>
-        <type>eighth</type>
-      </note>
       <note>
         <pitch>
           <step>C</step>
           <octave>2</octave>
         </pitch>
-        <duration>6</duration>
+        <duration>4</duration>
         <type>quarter</type>
-        <dot/>
         <notations>
           <technical>
             <string>3</string>
@@ -1587,20 +1421,62 @@
       </note>
       <note>
         <rest/>
-        <duration>4</duration>
-        <type>quarter</type>
+        <duration>2</duration>
+        <type>eighth</type>
       </note>
       <note>
         <pitch>
           <step>C</step>
-          <octave>3</octave>
+          <octave>2</octave>
         </pitch>
         <duration>2</duration>
         <type>eighth</type>
         <notations>
           <technical>
-            <string>1</string>
-            <fret>5</fret>
+            <string>3</string>
+            <fret>3</fret>
+          </technical>
+        </notations>
+      </note>
+      <note>
+        <rest/>
+        <duration>6</duration>
+        <type>quarter</type>
+        <dot/>
+      </note>
+      <note>
+        <pitch>
+          <step>D</step>
+          <alter>1</alter>
+          <octave>2</octave>
+        </pitch>
+        <duration>1</duration>
+        <type>16th</type>
+        <notations>
+          <technical>
+            <string>2</string>
+            <fret>1</fret>
+          </technical>
+        </notations>
+      </note>
+      <note>
+        <rest/>
+        <duration>1</duration>
+        <type>16th</type>
+      </note>
+    </measure>
+    <measure number="28">
+      <note>
+        <pitch>
+          <step>F</step>
+          <octave>1</octave>
+        </pitch>
+        <duration>4</duration>
+        <type>quarter</type>
+        <notations>
+          <technical>
+            <string>4</string>
+            <fret>1</fret>
           </technical>
         </notations>
       </note>
@@ -1608,80 +1484,125 @@
         <rest/>
         <duration>2</duration>
         <type>eighth</type>
+      </note>
+      <note>
+        <pitch>
+          <step>F</step>
+          <octave>1</octave>
+        </pitch>
+        <duration>2</duration>
+        <type>eighth</type>
+        <notations>
+          <technical>
+            <string>4</string>
+            <fret>1</fret>
+          </technical>
+        </notations>
+      </note>
+      <note>
+        <rest/>
+        <duration>2</duration>
+        <type>eighth</type>
+      </note>
+      <note>
+        <pitch>
+          <step>G</step>
+          <octave>1</octave>
+        </pitch>
+        <duration>2</duration>
+        <type>eighth</type>
+        <notations>
+          <technical>
+            <string>4</string>
+            <fret>3</fret>
+          </technical>
+        </notations>
+      </note>
+      <note>
+        <pitch>
+          <step>G</step>
+          <alter>1</alter>
+          <octave>1</octave>
+        </pitch>
+        <duration>2</duration>
+        <type>eighth</type>
+        <notations>
+          <technical>
+            <string>4</string>
+            <fret>4</fret>
+          </technical>
+        </notations>
+      </note>
+      <note>
+        <pitch>
+          <step>C</step>
+          <octave>2</octave>
+        </pitch>
+        <duration>2</duration>
+        <type>eighth</type>
+        <notations>
+          <technical>
+            <string>3</string>
+            <fret>3</fret>
+          </technical>
+        </notations>
       </note>
     </measure>
     <measure number="29">
       <note>
         <pitch>
-          <step>C</step>
-          <octave>2</octave>
-        </pitch>
-        <duration>3</duration>
-        <type>eighth</type>
-        <dot/>
-        <notations>
-          <technical>
-            <string>3</string>
-            <fret>3</fret>
-          </technical>
-        </notations>
-      </note>
-      <note>
-        <rest/>
-        <duration>1</duration>
-        <type>16th</type>
-      </note>
-      <note>
-        <pitch>
-          <step>B</step>
+          <step>A</step>
+          <alter>1</alter>
           <octave>1</octave>
         </pitch>
-        <duration>1</duration>
-        <type>16th</type>
+        <duration>2</duration>
+        <type>eighth</type>
         <notations>
           <technical>
             <string>3</string>
-            <fret>2</fret>
+            <fret>1</fret>
           </technical>
         </notations>
       </note>
       <note>
         <rest/>
-        <duration>3</duration>
-        <type>eighth</type>
-        <dot/>
+        <duration>4</duration>
+        <type>quarter</type>
       </note>
       <note>
         <pitch>
           <step>A</step>
+          <alter>1</alter>
           <octave>1</octave>
         </pitch>
+        <duration>2</duration>
+        <type>eighth</type>
+        <notations>
+          <technical>
+            <string>3</string>
+            <fret>1</fret>
+          </technical>
+        </notations>
+      </note>
+      <note>
+        <rest/>
         <duration>6</duration>
-        <tie type="start"/>
         <type>quarter</type>
         <dot/>
-        <notations>
-          <technical>
-            <string>3</string>
-            <fret>0</fret>
-          </technical>
-          <tied type="start"/>
-        </notations>
       </note>
       <note>
         <pitch>
           <step>A</step>
+          <alter>1</alter>
           <octave>1</octave>
         </pitch>
         <duration>1</duration>
-        <tie type="stop"/>
         <type>16th</type>
         <notations>
           <technical>
             <string>3</string>
-            <fret>0</fret>
+            <fret>1</fret>
           </technical>
-          <tied type="stop"/>
         </notations>
       </note>
       <note>
@@ -1693,90 +1614,171 @@
     <measure number="30">
       <note>
         <pitch>
-          <step>G</step>
-          <alter>1</alter>
-          <octave>1</octave>
-        </pitch>
-        <duration>8</duration>
-        <tie type="start"/>
-        <type>half</type>
-        <notations>
-          <technical>
-            <string>4</string>
-            <fret>4</fret>
-          </technical>
-          <tied type="start"/>
-        </notations>
-      </note>
-      <note>
-        <pitch>
-          <step>G</step>
-          <alter>1</alter>
-          <octave>1</octave>
-        </pitch>
-        <duration>1</duration>
-        <tie type="stop"/>
-        <type>16th</type>
-        <notations>
-          <technical>
-            <string>4</string>
-            <fret>4</fret>
-          </technical>
-          <tied type="stop"/>
-        </notations>
-      </note>
-      <note>
-        <rest/>
-        <duration>1</duration>
-        <type>16th</type>
-      </note>
-      <note>
-        <pitch>
-          <step>B</step>
+          <step>F</step>
           <octave>1</octave>
         </pitch>
         <duration>2</duration>
         <type>eighth</type>
         <notations>
           <technical>
-            <string>3</string>
-            <fret>2</fret>
+            <string>4</string>
+            <fret>1</fret>
           </technical>
         </notations>
       </note>
       <note>
-        <pitch>
-          <step>A</step>
-          <octave>1</octave>
-        </pitch>
+        <rest/>
         <duration>4</duration>
         <type>quarter</type>
+      </note>
+      <note>
+        <pitch>
+          <step>F</step>
+          <octave>1</octave>
+        </pitch>
+        <duration>2</duration>
+        <type>eighth</type>
         <notations>
           <technical>
-            <string>3</string>
-            <fret>0</fret>
+            <string>4</string>
+            <fret>1</fret>
           </technical>
         </notations>
+      </note>
+      <note>
+        <rest/>
+        <duration>6</duration>
+        <type>quarter</type>
+        <dot/>
+      </note>
+      <note>
+        <pitch>
+          <step>F</step>
+          <octave>1</octave>
+        </pitch>
+        <duration>1</duration>
+        <type>16th</type>
+        <notations>
+          <technical>
+            <string>4</string>
+            <fret>1</fret>
+          </technical>
+        </notations>
+      </note>
+      <note>
+        <rest/>
+        <duration>1</duration>
+        <type>16th</type>
       </note>
     </measure>
     <measure number="31">
       <note>
+        <pitch>
+          <step>A</step>
+          <alter>1</alter>
+          <octave>1</octave>
+        </pitch>
+        <duration>2</duration>
+        <type>eighth</type>
+        <notations>
+          <technical>
+            <string>3</string>
+            <fret>1</fret>
+          </technical>
+        </notations>
+      </note>
+      <note>
+        <rest/>
+        <duration>4</duration>
+        <type>quarter</type>
+      </note>
+      <note>
+        <pitch>
+          <step>A</step>
+          <alter>1</alter>
+          <octave>1</octave>
+        </pitch>
+        <duration>2</duration>
+        <type>eighth</type>
+        <notations>
+          <technical>
+            <string>3</string>
+            <fret>1</fret>
+          </technical>
+        </notations>
+      </note>
+      <note>
+        <rest/>
+        <duration>6</duration>
+        <type>quarter</type>
+        <dot/>
+      </note>
+      <note>
+        <pitch>
+          <step>A</step>
+          <alter>1</alter>
+          <octave>1</octave>
+        </pitch>
+        <duration>1</duration>
+        <type>16th</type>
+        <notations>
+          <technical>
+            <string>3</string>
+            <fret>1</fret>
+          </technical>
+        </notations>
+      </note>
+      <note>
+        <rest/>
+        <duration>1</duration>
+        <type>16th</type>
+      </note>
+    </measure>
+    <measure number="32">
+      <note>
         <rest/>
         <duration>2</duration>
         <type>eighth</type>
       </note>
       <note>
         <pitch>
-          <step>B</step>
-          <octave>1</octave>
+          <step>C</step>
+          <octave>2</octave>
         </pitch>
-        <duration>6</duration>
-        <type>quarter</type>
-        <dot/>
+        <duration>2</duration>
+        <type>eighth</type>
         <notations>
           <technical>
             <string>3</string>
-            <fret>2</fret>
+            <fret>3</fret>
+          </technical>
+        </notations>
+      </note>
+      <note>
+        <pitch>
+          <step>C</step>
+          <octave>2</octave>
+        </pitch>
+        <duration>2</duration>
+        <type>eighth</type>
+        <notations>
+          <technical>
+            <string>3</string>
+            <fret>3</fret>
+          </technical>
+        </notations>
+      </note>
+      <note>
+        <pitch>
+          <step>C</step>
+          <octave>2</octave>
+        </pitch>
+        <duration>2</duration>
+        <type>eighth</type>
+        <notations>
+          <technical>
+            <string>3</string>
+            <fret>3</fret>
           </technical>
         </notations>
       </note>
@@ -1796,59 +1798,7 @@
       </note>
       <note>
         <pitch>
-          <step>C</step>
-          <alter>1</alter>
-          <octave>2</octave>
-        </pitch>
-        <duration>4</duration>
-        <type>quarter</type>
-        <notations>
-          <technical>
-            <string>3</string>
-            <fret>4</fret>
-          </technical>
-        </notations>
-      </note>
-    </measure>
-    <measure number="32">
-      <note>
-        <pitch>
-          <step>B</step>
-          <octave>1</octave>
-        </pitch>
-        <duration>8</duration>
-        <type>half</type>
-        <notations>
-          <technical>
-            <string>3</string>
-            <fret>2</fret>
-          </technical>
-        </notations>
-      </note>
-      <note>
-        <pitch>
-          <step>B</step>
-          <octave>1</octave>
-        </pitch>
-        <duration>8</duration>
-        <type>half</type>
-        <notations>
-          <technical>
-            <string>3</string>
-            <fret>2</fret>
-          </technical>
-        </notations>
-      </note>
-    </measure>
-    <measure number="33">
-      <note>
-        <rest/>
-        <duration>2</duration>
-        <type>eighth</type>
-      </note>
-      <note>
-        <pitch>
-          <step>D</step>
+          <step>E</step>
           <octave>2</octave>
         </pitch>
         <duration>1</duration>
@@ -1856,14 +1806,9 @@
         <notations>
           <technical>
             <string>2</string>
-            <fret>0</fret>
+            <fret>2</fret>
           </technical>
         </notations>
-      </note>
-      <note>
-        <rest/>
-        <duration>4</duration>
-        <type>quarter</type>
       </note>
       <note>
         <rest/>
@@ -1872,7 +1817,28 @@
       </note>
       <note>
         <pitch>
-          <step>E</step>
+          <step>A</step>
+          <octave>1</octave>
+        </pitch>
+        <duration>1</duration>
+        <type>16th</type>
+        <notations>
+          <technical>
+            <string>3</string>
+            <fret>0</fret>
+          </technical>
+        </notations>
+      </note>
+      <note>
+        <rest/>
+        <duration>1</duration>
+        <type>16th</type>
+      </note>
+    </measure>
+    <measure number="33">
+      <note>
+        <pitch>
+          <step>F</step>
           <octave>1</octave>
         </pitch>
         <duration>4</duration>
@@ -1880,89 +1846,88 @@
         <notations>
           <technical>
             <string>4</string>
+            <fret>1</fret>
+          </technical>
+        </notations>
+      </note>
+      <note>
+        <rest/>
+        <duration>2</duration>
+        <type>eighth</type>
+      </note>
+      <note>
+        <pitch>
+          <step>F</step>
+          <octave>1</octave>
+        </pitch>
+        <duration>2</duration>
+        <type>eighth</type>
+        <notations>
+          <technical>
+            <string>4</string>
+            <fret>1</fret>
+          </technical>
+        </notations>
+      </note>
+      <note>
+        <rest/>
+        <duration>6</duration>
+        <type>quarter</type>
+        <dot/>
+      </note>
+      <note>
+        <pitch>
+          <step>A</step>
+          <octave>1</octave>
+        </pitch>
+        <duration>1</duration>
+        <type>16th</type>
+        <notations>
+          <technical>
+            <string>3</string>
             <fret>0</fret>
           </technical>
         </notations>
       </note>
       <note>
         <rest/>
-        <duration>4</duration>
-        <type>quarter</type>
+        <duration>1</duration>
+        <type>16th</type>
       </note>
     </measure>
     <measure number="34">
       <note>
         <pitch>
-          <step>G</step>
-          <octave>1</octave>
-        </pitch>
-        <duration>4</duration>
-        <type>quarter</type>
-        <notations>
-          <technical>
-            <string>4</string>
-            <fret>3</fret>
-          </technical>
-        </notations>
-      </note>
-      <note>
-        <rest/>
-        <duration>4</duration>
-        <type>quarter</type>
-      </note>
-      <note>
-        <pitch>
-          <step>G</step>
-          <octave>1</octave>
-        </pitch>
-        <duration>1</duration>
-        <type>16th</type>
-        <notations>
-          <technical>
-            <string>4</string>
-            <fret>3</fret>
-          </technical>
-        </notations>
-      </note>
-      <note>
-        <rest/>
-        <duration>3</duration>
-        <type>eighth</type>
-        <dot/>
-      </note>
-      <note>
-        <pitch>
           <step>A</step>
+          <alter>1</alter>
           <octave>1</octave>
         </pitch>
-        <duration>3</duration>
-        <type>eighth</type>
-        <dot/>
+        <duration>4</duration>
+        <type>quarter</type>
         <notations>
           <technical>
             <string>3</string>
-            <fret>0</fret>
+            <fret>1</fret>
           </technical>
         </notations>
       </note>
       <note>
         <rest/>
-        <duration>1</duration>
-        <type>16th</type>
+        <duration>2</duration>
+        <type>eighth</type>
       </note>
-    </measure>
-    <measure number="35">
       <note>
         <pitch>
           <step>A</step>
-          <octave>2</octave>
+          <alter>1</alter>
+          <octave>1</octave>
         </pitch>
         <duration>2</duration>
         <type>eighth</type>
         <notations>
           <technical>
-            <string>2</string>
-            <fret>7</fret>
+            <string>3</string>
+            <fret>1</fret>
           </technical>
         </notations>
       </note>
@@ -1981,29 +1946,8 @@
         <type>16th</type>
         <notations>
           <technical>
-            <string>4</string>
-            <fret>6</fret>
-          </technical>
-        </notations>
-      </note>
-      <note>
-        <rest/>
-        <duration>3</duration>
-        <type>eighth</type>
-        <dot/>
-      </note>
-      <note>
-        <pitch>
-          <step>B</step>
-          <octave>1</octave>
-        </pitch>
-        <duration>3</duration>
-        <type>eighth</type>
-        <dot/>
-        <notations>
-          <technical>
-            <string>4</string>
-            <fret>7</fret>
+            <string>3</string>
+            <fret>1</fret>
           </technical>
         </notations>
       </note>
@@ -2014,17 +1958,79 @@
       </note>
       <note>
         <pitch>
-          <step>B</step>
+          <step>A</step>
+          <alter>1</alter>
           <octave>1</octave>
+        </pitch>
+        <duration>1</duration>
+        <type>16th</type>
+        <notations>
+          <technical>
+            <string>3</string>
+            <fret>1</fret>
+          </technical>
+        </notations>
+      </note>
+      <note>
+        <rest/>
+        <duration>1</duration>
+        <type>16th</type>
+      </note>
+      <note>
+        <pitch>
+          <step>D</step>
+          <alter>1</alter>
+          <octave>2</octave>
         </pitch>
         <duration>2</duration>
         <type>eighth</type>
         <notations>
           <technical>
-            <string>4</string>
-            <fret>7</fret>
+            <string>2</string>
+            <fret>1</fret>
           </technical>
         </notations>
+      </note>
+    </measure>
+    <measure number="35">
+      <note>
+        <pitch>
+          <step>C</step>
+          <octave>2</octave>
+        </pitch>
+        <duration>4</duration>
+        <type>quarter</type>
+        <notations>
+          <technical>
+            <string>3</string>
+            <fret>3</fret>
+          </technical>
+        </notations>
+      </note>
+      <note>
+        <rest/>
+        <duration>2</duration>
+        <type>eighth</type>
+      </note>
+      <note>
+        <pitch>
+          <step>C</step>
+          <octave>2</octave>
+        </pitch>
+        <duration>2</duration>
+        <type>eighth</type>
+        <notations>
+          <technical>
+            <string>3</string>
+            <fret>3</fret>
+          </technical>
+        </notations>
+      </note>
+      <note>
+        <rest/>
+        <duration>6</duration>
+        <type>quarter</type>
+        <dot/>
       </note>
       <note>
         <pitch>
@@ -2036,8 +2042,8 @@
         <type>16th</type>
         <notations>
           <technical>
-            <string>3</string>
-            <fret>6</fret>
+            <string>2</string>
+            <fret>1</fret>
           </technical>
         </notations>
       </note>
@@ -2050,15 +2056,15 @@
     <measure number="36">
       <note>
         <pitch>
-          <step>E</step>
-          <octave>2</octave>
+          <step>F</step>
+          <octave>1</octave>
         </pitch>
-        <duration>2</duration>
-        <type>eighth</type>
+        <duration>4</duration>
+        <type>quarter</type>
         <notations>
           <technical>
-            <string>3</string>
-            <fret>7</fret>
+            <string>4</string>
+            <fret>1</fret>
           </technical>
         </notations>
       </note>
@@ -2069,23 +2075,36 @@
       </note>
       <note>
         <pitch>
-          <step>E</step>
+          <step>F</step>
           <octave>1</octave>
         </pitch>
-        <duration>3</duration>
+        <duration>2</duration>
         <type>eighth</type>
-        <dot/>
         <notations>
           <technical>
             <string>4</string>
-            <fret>0</fret>
+            <fret>1</fret>
           </technical>
         </notations>
       </note>
       <note>
         <rest/>
-        <duration>4</duration>
-        <type>quarter</type>
+        <duration>2</duration>
+        <type>eighth</type>
+      </note>
+      <note>
+        <pitch>
+          <step>F</step>
+          <octave>1</octave>
+        </pitch>
+        <duration>1</duration>
+        <type>16th</type>
+        <notations>
+          <technical>
+            <string>4</string>
+            <fret>1</fret>
+          </technical>
+        </notations>
       </note>
       <note>
         <rest/>
@@ -2094,23 +2113,63 @@
       </note>
       <note>
         <pitch>
-          <step>G</step>
-          <octave>1</octave>
+          <step>D</step>
+          <alter>1</alter>
+          <octave>2</octave>
         </pitch>
-        <duration>4</duration>
-        <type>quarter</type>
+        <duration>2</duration>
+        <type>eighth</type>
         <notations>
           <technical>
-            <string>4</string>
-            <fret>3</fret>
+            <string>2</string>
+            <fret>1</fret>
           </technical>
         </notations>
+      </note>
+      <note>
+        <pitch>
+          <step>C</step>
+          <alter>1</alter>
+          <octave>2</octave>
+        </pitch>
+        <duration>1</duration>
+        <type>16th</type>
+        <notations>
+          <technical>
+            <string>3</string>
+            <fret>4</fret>
+          </technical>
+        </notations>
+      </note>
+      <note>
+        <rest/>
+        <duration>1</duration>
+        <type>16th</type>
       </note>
     </measure>
     <measure number="37">
       <note>
         <pitch>
-          <step>G</step>
+          <step>F</step>
+          <octave>1</octave>
+        </pitch>
+        <duration>4</duration>
+        <type>quarter</type>
+        <notations>
+          <technical>
+            <string>4</string>
+            <fret>1</fret>
+          </technical>
+        </notations>
+      </note>
+      <note>
+        <rest/>
+        <duration>2</duration>
+        <type>eighth</type>
+      </note>
+      <note>
+        <pitch>
+          <step>F</step>
           <octave>1</octave>
         </pitch>
         <duration>2</duration>
@@ -2118,61 +2177,7 @@
         <notations>
           <technical>
             <string>4</string>
-            <fret>3</fret>
-          </technical>
-        </notations>
-      </note>
-      <note>
-        <rest/>
-        <duration>2</duration>
-        <type>eighth</type>
-      </note>
-      <note>
-        <pitch>
-          <step>C</step>
-          <octave>2</octave>
-        </pitch>
-        <duration>4</duration>
-        <type>quarter</type>
-        <notations>
-          <technical>
-            <string>3</string>
-            <fret>3</fret>
-          </technical>
-        </notations>
-      </note>
-      <note>
-        <pitch>
-          <step>C</step>
-          <octave>2</octave>
-        </pitch>
-        <duration>4</duration>
-        <type>quarter</type>
-        <notations>
-          <technical>
-            <string>3</string>
-            <fret>3</fret>
-          </technical>
-        </notations>
-      </note>
-      <note>
-        <rest/>
-        <duration>4</duration>
-        <type>quarter</type>
-      </note>
-    </measure>
-    <measure number="38">
-      <note>
-        <pitch>
-          <step>C</step>
-          <octave>2</octave>
-        </pitch>
-        <duration>1</duration>
-        <type>16th</type>
-        <notations>
-          <technical>
-            <string>3</string>
-            <fret>3</fret>
+            <fret>1</fret>
           </technical>
         </notations>
       </note>
@@ -2183,18 +2188,13 @@
         <dot/>
       </note>
       <note>
-        <rest/>
-        <duration>1</duration>
-        <type>16th</type>
-      </note>
-      <note>
         <pitch>
           <step>G</step>
           <alter>1</alter>
           <octave>1</octave>
         </pitch>
-        <duration>4</duration>
-        <type>quarter</type>
+        <duration>1</duration>
+        <type>16th</type>
         <notations>
           <technical>
             <string>4</string>
@@ -2203,152 +2203,215 @@
         </notations>
       </note>
       <note>
-        <pitch>
-          <step>A</step>
-          <octave>1</octave>
-        </pitch>
-        <duration>3</duration>
-        <type>eighth</type>
-        <dot/>
-        <notations>
-          <technical>
-            <string>3</string>
-            <fret>0</fret>
-          </technical>
-        </notations>
-      </note>
-      <note>
         <rest/>
         <duration>1</duration>
         <type>16th</type>
       </note>
     </measure>
-    <measure number="39">
+    <measure number="38">
       <note>
         <pitch>
-          <step>B</step>
-          <octave>2</octave>
+          <step>A</step>
+          <alter>1</alter>
+          <octave>1</octave>
         </pitch>
-        <duration>1</duration>
-        <type>16th</type>
+        <duration>4</duration>
+        <type>quarter</type>
         <notations>
           <technical>
-            <string>2</string>
-            <fret>9</fret>
+            <string>3</string>
+            <fret>1</fret>
           </technical>
         </notations>
       </note>
       <note>
         <rest/>
-        <duration>3</duration>
+        <duration>2</duration>
         <type>eighth</type>
-        <dot/>
       </note>
       <note>
         <pitch>
           <step>A</step>
-          <octave>1</octave>
-        </pitch>
-        <duration>1</duration>
-        <type>16th</type>
-        <notations>
-          <technical>
-            <string>3</string>
-            <fret>0</fret>
-          </technical>
-        </notations>
-      </note>
-      <note>
-        <rest/>
-        <duration>3</duration>
-        <type>eighth</type>
-        <dot/>
-      </note>
-      <note>
-        <pitch>
-          <step>B</step>
-          <octave>1</octave>
-        </pitch>
-        <duration>3</duration>
-        <type>eighth</type>
-        <dot/>
-        <notations>
-          <technical>
-            <string>3</string>
-            <fret>2</fret>
-          </technical>
-        </notations>
-      </note>
-      <note>
-        <rest/>
-        <duration>4</duration>
-        <type>quarter</type>
-      </note>
-      <note>
-        <rest/>
-        <duration>1</duration>
-        <type>16th</type>
-      </note>
-    </measure>
-    <measure number="40">
-      <note>
-        <pitch>
-          <step>E</step>
-          <octave>2</octave>
-        </pitch>
-        <duration>8</duration>
-        <type>half</type>
-        <notations>
-          <technical>
-            <string>2</string>
-            <fret>2</fret>
-          </technical>
-        </notations>
-      </note>
-      <note>
-        <rest/>
-        <duration>4</duration>
-        <type>quarter</type>
-      </note>
-      <note>
-        <pitch>
-          <step>G</step>
+          <alter>1</alter>
           <octave>1</octave>
         </pitch>
         <duration>2</duration>
         <type>eighth</type>
         <notations>
           <technical>
+            <string>3</string>
+            <fret>1</fret>
+          </technical>
+        </notations>
+      </note>
+      <note>
+        <rest/>
+        <duration>2</duration>
+        <type>eighth</type>
+      </note>
+      <note>
+        <pitch>
+          <step>A</step>
+          <alter>1</alter>
+          <octave>1</octave>
+        </pitch>
+        <duration>3</duration>
+        <type>eighth</type>
+        <dot/>
+        <notations>
+          <technical>
+            <string>3</string>
+            <fret>1</fret>
+          </technical>
+        </notations>
+      </note>
+      <note>
+        <rest/>
+        <duration>1</duration>
+        <type>16th</type>
+      </note>
+      <note>
+        <pitch>
+          <step>C</step>
+          <alter>1</alter>
+          <octave>2</octave>
+        </pitch>
+        <duration>2</duration>
+        <type>eighth</type>
+        <notations>
+          <technical>
+            <string>3</string>
+            <fret>4</fret>
+          </technical>
+        </notations>
+      </note>
+    </measure>
+    <measure number="39">
+      <note>
+        <pitch>
+          <step>C</step>
+          <octave>2</octave>
+        </pitch>
+        <duration>2</duration>
+        <type>eighth</type>
+        <notations>
+          <technical>
+            <string>3</string>
+            <fret>3</fret>
+          </technical>
+        </notations>
+      </note>
+      <note>
+        <rest/>
+        <duration>12</duration>
+        <type>half</type>
+        <dot/>
+      </note>
+      <note>
+        <rest/>
+        <duration>2</duration>
+        <type>eighth</type>
+      </note>
+    </measure>
+    <measure number="40">
+      <note>
+        <pitch>
+          <step>F</step>
+          <octave>1</octave>
+        </pitch>
+        <duration>4</duration>
+        <type>quarter</type>
+        <notations>
+          <technical>
             <string>4</string>
+            <fret>1</fret>
+          </technical>
+        </notations>
+      </note>
+      <note>
+        <rest/>
+        <duration>2</duration>
+        <type>eighth</type>
+      </note>
+      <note>
+        <pitch>
+          <step>C</step>
+          <alter>1</alter>
+          <octave>2</octave>
+        </pitch>
+        <duration>6</duration>
+        <type>quarter</type>
+        <dot/>
+        <notations>
+          <technical>
+            <string>3</string>
+            <fret>4</fret>
+          </technical>
+        </notations>
+      </note>
+      <note>
+        <rest/>
+        <duration>2</duration>
+        <type>eighth</type>
+      </note>
+      <note>
+        <pitch>
+          <step>C</step>
+          <alter>1</alter>
+          <octave>2</octave>
+        </pitch>
+        <duration>1</duration>
+        <type>16th</type>
+        <notations>
+          <technical>
+            <string>3</string>
+            <fret>4</fret>
+          </technical>
+        </notations>
+      </note>
+      <note>
+        <rest/>
+        <duration>1</duration>
+        <type>16th</type>
+      </note>
+    </measure>
+    <measure number="41">
+      <note>
+        <pitch>
+          <step>C</step>
+          <octave>2</octave>
+        </pitch>
+        <duration>4</duration>
+        <type>quarter</type>
+        <notations>
+          <technical>
+            <string>3</string>
+            <fret>3</fret>
+          </technical>
+        </notations>
+      </note>
+      <note>
+        <rest/>
+        <duration>2</duration>
+        <type>eighth</type>
+      </note>
+      <note>
+        <pitch>
+          <step>C</step>
+          <octave>2</octave>
+        </pitch>
+        <duration>8</duration>
+        <type>half</type>
+        <notations>
+          <technical>
+            <string>3</string>
             <fret>3</fret>
           </technical>
         </notations>
       </note>
       <note>
         <pitch>
-          <step>A</step>
-          <octave>1</octave>
-        </pitch>
-        <duration>2</duration>
-        <type>eighth</type>
-        <notations>
-          <technical>
-            <string>3</string>
-            <fret>0</fret>
-          </technical>
-        </notations>
-      </note>
-    </measure>
-    <measure number="41">
-      <note>
-        <rest/>
-        <duration>6</duration>
-        <type>quarter</type>
-        <dot/>
-      </note>
-      <note>
-        <pitch>
-          <step>A</step>
+          <step>B</step>
           <octave>1</octave>
         </pitch>
         <duration>1</duration>
@@ -2356,125 +2419,69 @@
         <notations>
           <technical>
             <string>3</string>
-            <fret>0</fret>
-          </technical>
-        </notations>
-      </note>
-      <note>
-        <rest/>
-        <duration>1</duration>
-        <type>16th</type>
-      </note>
-      <note>
-        <pitch>
-          <step>F</step>
-          <alter>1</alter>
-          <octave>1</octave>
-        </pitch>
-        <duration>8</duration>
-        <type>half</type>
-        <notations>
-          <technical>
-            <string>4</string>
             <fret>2</fret>
           </technical>
         </notations>
+      </note>
+      <note>
+        <rest/>
+        <duration>1</duration>
+        <type>16th</type>
       </note>
     </measure>
     <measure number="42">
       <note>
         <pitch>
           <step>F</step>
-          <alter>1</alter>
           <octave>1</octave>
         </pitch>
-        <duration>3</duration>
+        <duration>4</duration>
+        <type>quarter</type>
+        <notations>
+          <technical>
+            <string>4</string>
+            <fret>1</fret>
+          </technical>
+        </notations>
+      </note>
+      <note>
+        <rest/>
+        <duration>2</duration>
         <type>eighth</type>
+      </note>
+      <note>
+        <pitch>
+          <step>C</step>
+          <alter>1</alter>
+          <octave>2</octave>
+        </pitch>
+        <duration>6</duration>
+        <type>quarter</type>
         <dot/>
         <notations>
           <technical>
-            <string>4</string>
-            <fret>2</fret>
+            <string>3</string>
+            <fret>4</fret>
           </technical>
         </notations>
       </note>
       <note>
         <rest/>
-        <duration>1</duration>
-        <type>16th</type>
-      </note>
-      <note>
-        <pitch>
-          <step>F</step>
-          <alter>1</alter>
-          <octave>1</octave>
-        </pitch>
-        <duration>3</duration>
+        <duration>2</duration>
         <type>eighth</type>
-        <dot/>
-        <notations>
-          <technical>
-            <string>4</string>
-            <fret>2</fret>
-          </technical>
-        </notations>
-      </note>
-      <note>
-        <rest/>
-        <duration>1</duration>
-        <type>16th</type>
       </note>
       <note>
         <pitch>
-          <step>F</step>
+          <step>C</step>
           <alter>1</alter>
-          <octave>1</octave>
-        </pitch>
-        <duration>1</duration>
-        <type>16th</type>
-        <notations>
-          <technical>
-            <string>4</string>
-            <fret>2</fret>
-          </technical>
-        </notations>
-      </note>
-      <note>
-        <rest/>
-        <duration>1</duration>
-        <type>16th</type>
-      </note>
-      <note>
-        <pitch>
-          <step>A</step>
-          <octave>1</octave>
+          <octave>2</octave>
         </pitch>
         <duration>1</duration>
         <type>16th</type>
         <notations>
           <technical>
             <string>3</string>
-            <fret>0</fret>
-          </technical>
-        </notations>
-      </note>
-      <note>
-        <rest/>
-        <duration>1</duration>
-        <type>16th</type>
-      </note>
-      <note>
-        <pitch>
-          <step>B</step>
-          <octave>1</octave>
-        </pitch>
-        <duration>3</duration>
-        <type>eighth</type>
-        <dot/>
-        <notations>
-          <technical>
-            <string>3</string>
-            <fret>2</fret>
+            <fret>4</fret>
           </technical>
         </notations>
       </note>
@@ -2487,16 +2494,15 @@
     <measure number="43">
       <note>
         <pitch>
-          <step>B</step>
-          <octave>1</octave>
+          <step>C</step>
+          <octave>2</octave>
         </pitch>
-        <duration>3</duration>
+        <duration>2</duration>
         <type>eighth</type>
-        <dot/>
         <notations>
           <technical>
             <string>3</string>
-            <fret>2</fret>
+            <fret>3</fret>
           </technical>
         </notations>
       </note>
@@ -2508,42 +2514,22 @@
       </note>
       <note>
         <rest/>
-        <duration>1</duration>
-        <type>16th</type>
+        <duration>2</duration>
+        <type>eighth</type>
       </note>
     </measure>
     <measure number="44">
       <note>
         <pitch>
-          <step>E</step>
+          <step>F</step>
           <octave>1</octave>
         </pitch>
-        <duration>2</duration>
-        <type>eighth</type>
-        <notations>
-          <technical>
-            <string>4</string>
-            <fret>0</fret>
-          </technical>
-        </notations>
-      </note>
-      <note>
-        <rest/>
-        <duration>6</duration>
+        <duration>4</duration>
         <type>quarter</type>
-        <dot/>
-      </note>
-      <note>
-        <pitch>
-          <step>E</step>
-          <octave>1</octave>
-        </pitch>
-        <duration>2</duration>
-        <type>eighth</type>
         <notations>
           <technical>
             <string>4</string>
-            <fret>0</fret>
+            <fret>1</fret>
           </technical>
         </notations>
       </note>
@@ -2554,84 +2540,267 @@
       </note>
       <note>
         <pitch>
-          <step>E</step>
-          <octave>1</octave>
+          <step>F</step>
+          <octave>2</octave>
         </pitch>
-        <duration>2</duration>
-        <type>eighth</type>
+        <duration>1</duration>
+        <type>16th</type>
         <notations>
           <technical>
-            <string>4</string>
-            <fret>0</fret>
+            <string>2</string>
+            <fret>3</fret>
           </technical>
         </notations>
       </note>
       <note>
         <rest/>
-        <duration>2</duration>
-        <type>eighth</type>
+        <duration>1</duration>
+        <type>16th</type>
+      </note>
+      <note>
+        <pitch>
+          <step>C</step>
+          <alter>1</alter>
+          <octave>2</octave>
+        </pitch>
+        <duration>4</duration>
+        <type>quarter</type>
+        <notations>
+          <technical>
+            <string>3</string>
+            <fret>4</fret>
+          </technical>
+        </notations>
+      </note>
+      <note>
+        <pitch>
+          <step>C</step>
+          <alter>1</alter>
+          <octave>2</octave>
+        </pitch>
+        <duration>1</duration>
+        <type>16th</type>
+        <notations>
+          <technical>
+            <string>3</string>
+            <fret>4</fret>
+          </technical>
+        </notations>
+      </note>
+      <note>
+        <rest/>
+        <duration>1</duration>
+        <type>16th</type>
+      </note>
+      <note>
+        <pitch>
+          <step>C</step>
+          <alter>1</alter>
+          <octave>2</octave>
+        </pitch>
+        <duration>1</duration>
+        <type>16th</type>
+        <notations>
+          <technical>
+            <string>3</string>
+            <fret>4</fret>
+          </technical>
+        </notations>
+      </note>
+      <note>
+        <rest/>
+        <duration>1</duration>
+        <type>16th</type>
       </note>
     </measure>
     <measure number="45">
       <note>
+        <pitch>
+          <step>C</step>
+          <octave>2</octave>
+        </pitch>
+        <duration>4</duration>
+        <type>quarter</type>
+        <notations>
+          <technical>
+            <string>3</string>
+            <fret>3</fret>
+          </technical>
+        </notations>
+      </note>
+      <note>
         <rest/>
-        <duration>16</duration>
-        <type>whole</type>
+        <duration>2</duration>
+        <type>eighth</type>
+      </note>
+      <note>
+        <pitch>
+          <step>C</step>
+          <octave>2</octave>
+        </pitch>
+        <duration>1</duration>
+        <type>16th</type>
+        <notations>
+          <technical>
+            <string>3</string>
+            <fret>3</fret>
+          </technical>
+        </notations>
+      </note>
+      <note>
+        <rest/>
+        <duration>1</duration>
+        <type>16th</type>
+      </note>
+      <note>
+        <pitch>
+          <step>C</step>
+          <octave>2</octave>
+        </pitch>
+        <duration>1</duration>
+        <type>16th</type>
+        <notations>
+          <technical>
+            <string>3</string>
+            <fret>3</fret>
+          </technical>
+        </notations>
+      </note>
+      <note>
+        <rest/>
+        <duration>1</duration>
+        <type>16th</type>
+      </note>
+      <note>
+        <pitch>
+          <step>C</step>
+          <octave>2</octave>
+        </pitch>
+        <duration>2</duration>
+        <type>eighth</type>
+        <notations>
+          <technical>
+            <string>3</string>
+            <fret>3</fret>
+          </technical>
+        </notations>
+      </note>
+      <note>
+        <pitch>
+          <step>A</step>
+          <alter>1</alter>
+          <octave>1</octave>
+        </pitch>
+        <duration>1</duration>
+        <type>16th</type>
+        <notations>
+          <technical>
+            <string>3</string>
+            <fret>1</fret>
+          </technical>
+        </notations>
+      </note>
+      <note>
+        <rest/>
+        <duration>1</duration>
+        <type>16th</type>
+      </note>
+      <note>
+        <pitch>
+          <step>D</step>
+          <alter>1</alter>
+          <octave>2</octave>
+        </pitch>
+        <duration>2</duration>
+        <type>eighth</type>
+        <notations>
+          <technical>
+            <string>2</string>
+            <fret>1</fret>
+          </technical>
+        </notations>
       </note>
     </measure>
     <measure number="46">
       <note>
         <pitch>
-          <step>E</step>
-          <octave>1</octave>
+          <step>F</step>
+          <octave>2</octave>
         </pitch>
-        <duration>1</duration>
-        <type>16th</type>
+        <duration>4</duration>
+        <type>quarter</type>
         <notations>
           <technical>
-            <string>4</string>
-            <fret>0</fret>
+            <string>2</string>
+            <fret>3</fret>
           </technical>
         </notations>
-      </note>
-      <note>
-        <rest/>
-        <duration>3</duration>
-        <type>eighth</type>
-        <dot/>
       </note>
       <note>
         <pitch>
           <step>F</step>
-          <alter>1</alter>
-          <octave>1</octave>
+          <octave>2</octave>
         </pitch>
-        <duration>2</duration>
-        <type>eighth</type>
+        <duration>1</duration>
+        <type>16th</type>
         <notations>
           <technical>
-            <string>4</string>
-            <fret>2</fret>
+            <string>2</string>
+            <fret>3</fret>
           </technical>
         </notations>
       </note>
       <note>
         <rest/>
-        <duration>2</duration>
-        <type>eighth</type>
+        <duration>1</duration>
+        <type>16th</type>
       </note>
       <note>
         <pitch>
-          <step>B</step>
-          <octave>1</octave>
+          <step>F</step>
+          <octave>2</octave>
         </pitch>
-        <duration>3</duration>
-        <type>eighth</type>
-        <dot/>
+        <duration>1</duration>
+        <type>16th</type>
+        <notations>
+          <technical>
+            <string>2</string>
+            <fret>3</fret>
+          </technical>
+        </notations>
+      </note>
+      <note>
+        <rest/>
+        <duration>1</duration>
+        <type>16th</type>
+      </note>
+      <note>
+        <pitch>
+          <step>C</step>
+          <alter>1</alter>
+          <octave>2</octave>
+        </pitch>
+        <duration>4</duration>
+        <type>quarter</type>
         <notations>
           <technical>
             <string>3</string>
-            <fret>2</fret>
+            <fret>4</fret>
+          </technical>
+        </notations>
+      </note>
+      <note>
+        <pitch>
+          <step>C</step>
+          <alter>1</alter>
+          <octave>2</octave>
+        </pitch>
+        <duration>1</duration>
+        <type>16th</type>
+        <notations>
+          <technical>
+            <string>3</string>
+            <fret>4</fret>
           </technical>
         </notations>
       </note>
@@ -2642,97 +2811,205 @@
       </note>
       <note>
         <pitch>
-          <step>E</step>
-          <octave>1</octave>
+          <step>C</step>
+          <alter>1</alter>
+          <octave>2</octave>
         </pitch>
         <duration>1</duration>
         <type>16th</type>
         <notations>
           <technical>
-            <string>4</string>
-            <fret>0</fret>
+            <string>3</string>
+            <fret>4</fret>
           </technical>
         </notations>
       </note>
       <note>
         <rest/>
-        <duration>3</duration>
-        <type>eighth</type>
-        <dot/>
+        <duration>1</duration>
+        <type>16th</type>
       </note>
     </measure>
     <measure number="47">
       <note>
-        <rest/>
+        <pitch>
+          <step>C</step>
+          <octave>2</octave>
+        </pitch>
         <duration>4</duration>
         <type>quarter</type>
-      </note>
-      <note>
-        <pitch>
-          <step>E</step>
-          <octave>1</octave>
-        </pitch>
-        <duration>2</duration>
-        <type>eighth</type>
         <notations>
           <technical>
-            <string>4</string>
-            <fret>0</fret>
+            <string>3</string>
+            <fret>3</fret>
           </technical>
         </notations>
       </note>
       <note>
-        <rest/>
-        <duration>8</duration>
-        <type>half</type>
-      </note>
-      <note>
-        <rest/>
-        <duration>2</duration>
-        <type>eighth</type>
-      </note>
-    </measure>
-    <measure number="48">
-      <note>
-        <rest/>
-        <duration>8</duration>
-        <type>half</type>
-      </note>
-      <note>
         <pitch>
-          <step>E</step>
-          <octave>1</octave>
-        </pitch>
-        <duration>1</duration>
-        <type>16th</type>
-        <notations>
-          <technical>
-            <string>4</string>
-            <fret>0</fret>
-          </technical>
-        </notations>
-      </note>
-      <note>
-        <rest/>
-        <duration>4</duration>
-        <type>quarter</type>
-      </note>
-      <note>
-        <rest/>
-        <duration>1</duration>
-        <type>16th</type>
-      </note>
-      <note>
-        <pitch>
-          <step>A</step>
-          <octave>1</octave>
+          <step>C</step>
+          <octave>2</octave>
         </pitch>
         <duration>1</duration>
         <type>16th</type>
         <notations>
           <technical>
             <string>3</string>
-            <fret>0</fret>
+            <fret>3</fret>
+          </technical>
+        </notations>
+      </note>
+      <note>
+        <rest/>
+        <duration>3</duration>
+        <type>eighth</type>
+        <dot/>
+      </note>
+      <note>
+        <pitch>
+          <step>C</step>
+          <octave>2</octave>
+        </pitch>
+        <duration>4</duration>
+        <type>quarter</type>
+        <notations>
+          <technical>
+            <string>3</string>
+            <fret>3</fret>
+          </technical>
+        </notations>
+      </note>
+      <note>
+        <pitch>
+          <step>C</step>
+          <octave>2</octave>
+        </pitch>
+        <duration>2</duration>
+        <type>eighth</type>
+        <notations>
+          <technical>
+            <string>3</string>
+            <fret>3</fret>
+          </technical>
+        </notations>
+      </note>
+      <note>
+        <pitch>
+          <step>C</step>
+          <octave>2</octave>
+        </pitch>
+        <duration>1</duration>
+        <type>16th</type>
+        <notations>
+          <technical>
+            <string>3</string>
+            <fret>3</fret>
+          </technical>
+        </notations>
+      </note>
+      <note>
+        <rest/>
+        <duration>1</duration>
+        <type>16th</type>
+      </note>
+    </measure>
+    <measure number="48">
+      <note>
+        <pitch>
+          <step>F</step>
+          <octave>1</octave>
+        </pitch>
+        <duration>4</duration>
+        <type>quarter</type>
+        <notations>
+          <technical>
+            <string>4</string>
+            <fret>1</fret>
+          </technical>
+        </notations>
+      </note>
+      <note>
+        <rest/>
+        <duration>2</duration>
+        <type>eighth</type>
+      </note>
+      <note>
+        <pitch>
+          <step>F</step>
+          <octave>2</octave>
+        </pitch>
+        <duration>2</duration>
+        <type>eighth</type>
+        <notations>
+          <technical>
+            <string>2</string>
+            <fret>3</fret>
+          </technical>
+        </notations>
+      </note>
+      <note>
+        <pitch>
+          <step>F</step>
+          <octave>2</octave>
+        </pitch>
+        <duration>1</duration>
+        <type>16th</type>
+        <notations>
+          <technical>
+            <string>2</string>
+            <fret>3</fret>
+          </technical>
+        </notations>
+      </note>
+      <note>
+        <rest/>
+        <duration>1</duration>
+        <type>16th</type>
+      </note>
+      <note>
+        <pitch>
+          <step>F</step>
+          <octave>2</octave>
+        </pitch>
+        <duration>2</duration>
+        <type>eighth</type>
+        <notations>
+          <technical>
+            <string>2</string>
+            <fret>3</fret>
+          </technical>
+        </notations>
+      </note>
+      <note>
+        <pitch>
+          <step>F</step>
+          <octave>2</octave>
+        </pitch>
+        <duration>1</duration>
+        <type>16th</type>
+        <notations>
+          <technical>
+            <string>2</string>
+            <fret>3</fret>
+          </technical>
+        </notations>
+      </note>
+      <note>
+        <rest/>
+        <duration>1</duration>
+        <type>16th</type>
+      </note>
+      <note>
+        <pitch>
+          <step>C</step>
+          <octave>2</octave>
+        </pitch>
+        <duration>1</duration>
+        <type>16th</type>
+        <notations>
+          <technical>
+            <string>3</string>
+            <fret>3</fret>
           </technical>
         </notations>
       </note>
@@ -2745,7 +3022,156 @@
     <measure number="49">
       <note>
         <pitch>
-          <step>E</step>
+          <step>A</step>
+          <alter>1</alter>
+          <octave>1</octave>
+        </pitch>
+        <duration>4</duration>
+        <type>quarter</type>
+        <notations>
+          <technical>
+            <string>3</string>
+            <fret>1</fret>
+          </technical>
+        </notations>
+      </note>
+      <note>
+        <rest/>
+        <duration>2</duration>
+        <type>eighth</type>
+      </note>
+      <note>
+        <pitch>
+          <step>A</step>
+          <alter>1</alter>
+          <octave>1</octave>
+        </pitch>
+        <duration>2</duration>
+        <type>eighth</type>
+        <notations>
+          <technical>
+            <string>3</string>
+            <fret>1</fret>
+          </technical>
+        </notations>
+      </note>
+      <note>
+        <rest/>
+        <duration>2</duration>
+        <type>eighth</type>
+      </note>
+      <note>
+        <pitch>
+          <step>A</step>
+          <alter>1</alter>
+          <octave>1</octave>
+        </pitch>
+        <duration>2</duration>
+        <type>eighth</type>
+        <notations>
+          <technical>
+            <string>3</string>
+            <fret>1</fret>
+          </technical>
+        </notations>
+      </note>
+      <note>
+        <rest/>
+        <duration>2</duration>
+        <type>eighth</type>
+      </note>
+      <note>
+        <pitch>
+          <step>A</step>
+          <alter>1</alter>
+          <octave>1</octave>
+        </pitch>
+        <duration>2</duration>
+        <type>eighth</type>
+        <notations>
+          <technical>
+            <string>3</string>
+            <fret>1</fret>
+          </technical>
+        </notations>
+      </note>
+    </measure>
+    <measure number="50">
+      <note>
+        <pitch>
+          <step>C</step>
+          <octave>2</octave>
+        </pitch>
+        <duration>4</duration>
+        <type>quarter</type>
+        <notations>
+          <technical>
+            <string>3</string>
+            <fret>3</fret>
+          </technical>
+        </notations>
+      </note>
+      <note>
+        <rest/>
+        <duration>2</duration>
+        <type>eighth</type>
+      </note>
+      <note>
+        <pitch>
+          <step>C</step>
+          <octave>2</octave>
+        </pitch>
+        <duration>2</duration>
+        <type>eighth</type>
+        <notations>
+          <technical>
+            <string>3</string>
+            <fret>3</fret>
+          </technical>
+        </notations>
+      </note>
+      <note>
+        <rest/>
+        <duration>2</duration>
+        <type>eighth</type>
+      </note>
+      <note>
+        <pitch>
+          <step>C</step>
+          <octave>2</octave>
+        </pitch>
+        <duration>2</duration>
+        <type>eighth</type>
+        <notations>
+          <technical>
+            <string>3</string>
+            <fret>3</fret>
+          </technical>
+        </notations>
+      </note>
+      <note>
+        <pitch>
+          <step>C</step>
+          <octave>2</octave>
+        </pitch>
+        <duration>1</duration>
+        <type>16th</type>
+        <notations>
+          <technical>
+            <string>3</string>
+            <fret>3</fret>
+          </technical>
+        </notations>
+      </note>
+      <note>
+        <rest/>
+        <duration>1</duration>
+        <type>16th</type>
+      </note>
+      <note>
+        <pitch>
+          <step>D</step>
+          <alter>1</alter>
           <octave>2</octave>
         </pitch>
         <duration>1</duration>
@@ -2753,7 +3179,63 @@
         <notations>
           <technical>
             <string>2</string>
-            <fret>2</fret>
+            <fret>1</fret>
+          </technical>
+        </notations>
+      </note>
+      <note>
+        <rest/>
+        <duration>1</duration>
+        <type>16th</type>
+      </note>
+    </measure>
+    <measure number="51">
+      <note>
+        <pitch>
+          <step>F</step>
+          <octave>2</octave>
+        </pitch>
+        <duration>4</duration>
+        <type>quarter</type>
+        <notations>
+          <technical>
+            <string>2</string>
+            <fret>3</fret>
+          </technical>
+        </notations>
+      </note>
+      <note>
+        <pitch>
+          <step>D</step>
+          <alter>1</alter>
+          <octave>2</octave>
+        </pitch>
+        <duration>3</duration>
+        <type>eighth</type>
+        <dot/>
+        <notations>
+          <technical>
+            <string>2</string>
+            <fret>1</fret>
+          </technical>
+        </notations>
+      </note>
+      <note>
+        <rest/>
+        <duration>1</duration>
+        <type>16th</type>
+      </note>
+      <note>
+        <pitch>
+          <step>C</step>
+          <octave>2</octave>
+        </pitch>
+        <duration>1</duration>
+        <type>16th</type>
+        <notations>
+          <technical>
+            <string>3</string>
+            <fret>3</fret>
           </technical>
         </notations>
       </note>
@@ -2765,15 +3247,16 @@
       </note>
       <note>
         <pitch>
-          <step>A</step>
+          <step>G</step>
+          <alter>1</alter>
           <octave>1</octave>
         </pitch>
         <duration>1</duration>
         <type>16th</type>
         <notations>
           <technical>
-            <string>3</string>
-            <fret>0</fret>
+            <string>4</string>
+            <fret>4</fret>
           </technical>
         </notations>
       </note>
@@ -2784,121 +3267,24 @@
       </note>
       <note>
         <pitch>
-          <step>E</step>
+          <step>A</step>
+          <alter>1</alter>
           <octave>1</octave>
         </pitch>
         <duration>2</duration>
         <type>eighth</type>
         <notations>
           <technical>
-            <string>4</string>
-            <fret>0</fret>
-          </technical>
-        </notations>
-      </note>
-      <note>
-        <rest/>
-        <duration>8</duration>
-        <type>half</type>
-      </note>
-    </measure>
-    <measure number="50">
-      <note>
-        <rest/>
-        <duration>16</duration>
-        <type>whole</type>
-      </note>
-    </measure>
-    <measure number="51">
-      <note>
-        <rest/>
-        <duration>8</duration>
-        <type>half</type>
-      </note>
-      <note>
-        <pitch>
-          <step>E</step>
-          <octave>1</octave>
-        </pitch>
-        <duration>1</duration>
-        <type>16th</type>
-        <notations>
-          <technical>
-            <string>4</string>
-            <fret>0</fret>
-          </technical>
-        </notations>
-      </note>
-      <note>
-        <rest/>
-        <duration>3</duration>
-        <type>eighth</type>
-        <dot/>
-      </note>
-      <note>
-        <pitch>
-          <step>A</step>
-          <octave>1</octave>
-        </pitch>
-        <duration>1</duration>
-        <type>16th</type>
-        <notations>
-          <technical>
             <string>3</string>
-            <fret>0</fret>
+            <fret>1</fret>
           </technical>
         </notations>
-      </note>
-      <note>
-        <rest/>
-        <duration>3</duration>
-        <type>eighth</type>
-        <dot/>
       </note>
     </measure>
     <measure number="52">
       <note>
         <pitch>
-          <step>E</step>
-          <octave>1</octave>
-        </pitch>
-        <duration>3</duration>
-        <type>eighth</type>
-        <dot/>
-        <notations>
-          <technical>
-            <string>4</string>
-            <fret>0</fret>
-          </technical>
-        </notations>
-      </note>
-      <note>
-        <rest/>
-        <duration>4</duration>
-        <type>quarter</type>
-      </note>
-      <note>
-        <rest/>
-        <duration>1</duration>
-        <type>16th</type>
-      </note>
-      <note>
-        <pitch>
-          <step>E</step>
-          <octave>1</octave>
-        </pitch>
-        <duration>2</duration>
-        <type>eighth</type>
-        <notations>
-          <technical>
-            <string>4</string>
-            <fret>0</fret>
-          </technical>
-        </notations>
-      </note>
-      <note>
-        <pitch>
-          <step>E</step>
+          <step>F</step>
           <octave>1</octave>
         </pitch>
         <duration>4</duration>
@@ -2906,7 +3292,7 @@
         <notations>
           <technical>
             <string>4</string>
-            <fret>0</fret>
+            <fret>1</fret>
           </technical>
         </notations>
       </note>
@@ -2915,45 +3301,50 @@
         <duration>2</duration>
         <type>eighth</type>
       </note>
-    </measure>
-    <measure number="53">
       <note>
         <pitch>
-          <step>E</step>
+          <step>F</step>
           <octave>1</octave>
         </pitch>
-        <duration>3</duration>
+        <duration>2</duration>
         <type>eighth</type>
-        <dot/>
         <notations>
           <technical>
             <string>4</string>
-            <fret>0</fret>
+            <fret>1</fret>
           </technical>
         </notations>
       </note>
       <note>
         <rest/>
-        <duration>4</duration>
-        <type>quarter</type>
-      </note>
-      <note>
-        <rest/>
-        <duration>1</duration>
-        <type>16th</type>
+        <duration>2</duration>
+        <type>eighth</type>
       </note>
       <note>
         <pitch>
-          <step>E</step>
-          <octave>1</octave>
+          <step>F</step>
+          <octave>2</octave>
         </pitch>
-        <duration>3</duration>
+        <duration>2</duration>
         <type>eighth</type>
-        <dot/>
         <notations>
           <technical>
-            <string>4</string>
-            <fret>0</fret>
+            <string>2</string>
+            <fret>3</fret>
+          </technical>
+        </notations>
+      </note>
+      <note>
+        <pitch>
+          <step>F</step>
+          <octave>2</octave>
+        </pitch>
+        <duration>1</duration>
+        <type>16th</type>
+        <notations>
+          <technical>
+            <string>2</string>
+            <fret>3</fret>
           </technical>
         </notations>
       </note>
@@ -2968,13 +3359,80 @@
           <alter>1</alter>
           <octave>1</octave>
         </pitch>
+        <duration>2</duration>
+        <type>eighth</type>
+        <notations>
+          <technical>
+            <string>4</string>
+            <fret>4</fret>
+          </technical>
+        </notations>
+      </note>
+    </measure>
+    <measure number="53">
+      <note>
+        <pitch>
+          <step>A</step>
+          <alter>1</alter>
+          <octave>1</octave>
+        </pitch>
+        <duration>4</duration>
+        <type>quarter</type>
+        <notations>
+          <technical>
+            <string>3</string>
+            <fret>1</fret>
+          </technical>
+        </notations>
+      </note>
+      <note>
+        <rest/>
+        <duration>2</duration>
+        <type>eighth</type>
+      </note>
+      <note>
+        <pitch>
+          <step>A</step>
+          <alter>1</alter>
+          <octave>1</octave>
+        </pitch>
+        <duration>4</duration>
+        <type>quarter</type>
+        <notations>
+          <technical>
+            <string>3</string>
+            <fret>1</fret>
+          </technical>
+        </notations>
+      </note>
+      <note>
+        <pitch>
+          <step>A</step>
+          <alter>1</alter>
+          <octave>1</octave>
+        </pitch>
+        <duration>2</duration>
+        <type>eighth</type>
+        <notations>
+          <technical>
+            <string>3</string>
+            <fret>1</fret>
+          </technical>
+        </notations>
+      </note>
+      <note>
+        <pitch>
+          <step>A</step>
+          <alter>1</alter>
+          <octave>1</octave>
+        </pitch>
         <duration>3</duration>
         <type>eighth</type>
         <dot/>
         <notations>
           <technical>
-            <string>4</string>
-            <fret>4</fret>
+            <string>3</string>
+            <fret>1</fret>
           </technical>
         </notations>
       </note>
@@ -2987,56 +3445,34 @@
     <measure number="54">
       <note>
         <pitch>
-          <step>G</step>
-          <octave>1</octave>
+          <step>C</step>
+          <octave>2</octave>
         </pitch>
-        <duration>2</duration>
-        <type>eighth</type>
+        <duration>4</duration>
+        <type>quarter</type>
         <notations>
           <technical>
-            <string>4</string>
+            <string>3</string>
             <fret>3</fret>
           </technical>
         </notations>
       </note>
       <note>
         <rest/>
-        <duration>6</duration>
-        <type>quarter</type>
-        <dot/>
-      </note>
-      <note>
-        <pitch>
-          <step>G</step>
-          <alter>1</alter>
-          <octave>1</octave>
-        </pitch>
-        <duration>3</duration>
+        <duration>2</duration>
         <type>eighth</type>
-        <dot/>
-        <notations>
-          <technical>
-            <string>4</string>
-            <fret>4</fret>
-          </technical>
-        </notations>
-      </note>
-      <note>
-        <rest/>
-        <duration>1</duration>
-        <type>16th</type>
       </note>
       <note>
         <pitch>
-          <step>A</step>
-          <octave>1</octave>
+          <step>C</step>
+          <octave>2</octave>
         </pitch>
         <duration>2</duration>
         <type>eighth</type>
         <notations>
           <technical>
             <string>3</string>
-            <fret>0</fret>
+            <fret>3</fret>
           </technical>
         </notations>
       </note>
@@ -3045,152 +3481,38 @@
         <duration>2</duration>
         <type>eighth</type>
       </note>
-    </measure>
-    <measure number="55">
-      <note>
-        <rest/>
-        <duration>4</duration>
-        <type>quarter</type>
-      </note>
       <note>
         <pitch>
-          <step>A</step>
-          <octave>1</octave>
-        </pitch>
-        <duration>4</duration>
-        <type>quarter</type>
-        <notations>
-          <technical>
-            <string>3</string>
-            <fret>0</fret>
-          </technical>
-        </notations>
-      </note>
-      <note>
-        <rest/>
-        <duration>4</duration>
-        <type>quarter</type>
-      </note>
-      <note>
-        <pitch>
-          <step>A</step>
-          <octave>1</octave>
-        </pitch>
-        <duration>1</duration>
-        <type>16th</type>
-        <notations>
-          <technical>
-            <string>3</string>
-            <fret>0</fret>
-          </technical>
-        </notations>
-      </note>
-      <note>
-        <rest/>
-        <duration>1</duration>
-        <type>16th</type>
-      </note>
-      <note>
-        <pitch>
-          <step>A</step>
-          <alter>1</alter>
-          <octave>1</octave>
-        </pitch>
-        <duration>1</duration>
-        <type>16th</type>
-        <notations>
-          <technical>
-            <string>3</string>
-            <fret>1</fret>
-          </technical>
-        </notations>
-      </note>
-      <note>
-        <rest/>
-        <duration>1</duration>
-        <type>16th</type>
-      </note>
-    </measure>
-    <measure number="56">
-      <note>
-        <pitch>
-          <step>B</step>
-          <octave>1</octave>
-        </pitch>
-        <duration>3</duration>
-        <type>eighth</type>
-        <dot/>
-        <notations>
-          <technical>
-            <string>3</string>
-            <fret>2</fret>
-          </technical>
-        </notations>
-      </note>
-      <note>
-        <rest/>
-        <duration>4</duration>
-        <type>quarter</type>
-      </note>
-      <note>
-        <rest/>
-        <duration>1</duration>
-        <type>16th</type>
-      </note>
-      <note>
-        <pitch>
-          <step>B</step>
-          <octave>1</octave>
-        </pitch>
-        <duration>4</duration>
-        <type>quarter</type>
-        <notations>
-          <technical>
-            <string>3</string>
-            <fret>2</fret>
-          </technical>
-        </notations>
-      </note>
-      <note>
-        <pitch>
-          <step>B</step>
-          <octave>1</octave>
+          <step>C</step>
+          <octave>2</octave>
         </pitch>
         <duration>2</duration>
         <type>eighth</type>
         <notations>
           <technical>
             <string>3</string>
-            <fret>2</fret>
+            <fret>3</fret>
           </technical>
         </notations>
       </note>
       <note>
-        <rest/>
-        <duration>2</duration>
-        <type>eighth</type>
-      </note>
-    </measure>
-    <measure number="57">
-      <note>
         <pitch>
-          <step>B</step>
-          <octave>1</octave>
+          <step>C</step>
+          <octave>2</octave>
         </pitch>
         <duration>1</duration>
         <type>16th</type>
         <notations>
           <technical>
             <string>3</string>
-            <fret>2</fret>
+            <fret>3</fret>
           </technical>
         </notations>
       </note>
       <note>
         <rest/>
-        <duration>3</duration>
-        <type>eighth</type>
-        <dot/>
+        <duration>1</duration>
+        <type>16th</type>
       </note>
       <note>
         <pitch>
@@ -3208,17 +3530,14 @@
       </note>
       <note>
         <rest/>
-        <duration>8</duration>
-        <type>half</type>
-      </note>
-      <note>
-        <rest/>
         <duration>1</duration>
         <type>16th</type>
       </note>
+    </measure>
+    <measure number="55">
       <note>
         <pitch>
-          <step>E</step>
+          <step>F</step>
           <octave>1</octave>
         </pitch>
         <duration>2</duration>
@@ -3226,12 +3545,59 @@
         <notations>
           <technical>
             <string>4</string>
-            <fret>0</fret>
+            <fret>1</fret>
           </technical>
         </notations>
       </note>
+      <note>
+        <rest/>
+        <duration>12</duration>
+        <type>half</type>
+        <dot/>
+      </note>
+      <note>
+        <rest/>
+        <duration>2</duration>
+        <type>eighth</type>
+      </note>
     </measure>
-    <measure number="58">
+    <measure number="56">
+      <note>
+        <pitch>
+          <step>F</step>
+          <octave>1</octave>
+        </pitch>
+        <duration>3</duration>
+        <type>eighth</type>
+        <dot/>
+        <notations>
+          <technical>
+            <string>4</string>
+            <fret>1</fret>
+          </technical>
+        </notations>
+      </note>
+      <note>
+        <rest/>
+        <duration>3</duration>
+        <type>eighth</type>
+        <dot/>
+      </note>
+      <note>
+        <pitch>
+          <step>F</step>
+          <octave>1</octave>
+        </pitch>
+        <duration>3</duration>
+        <type>eighth</type>
+        <dot/>
+        <notations>
+          <technical>
+            <string>4</string>
+            <fret>1</fret>
+          </technical>
+        </notations>
+      </note>
       <note>
         <rest/>
         <duration>6</duration>
@@ -3239,170 +3605,147 @@
         <dot/>
       </note>
       <note>
-        <pitch>
-          <step>D</step>
-          <octave>2</octave>
-        </pitch>
-        <duration>1</duration>
-        <type>16th</type>
-        <notations>
-          <technical>
-            <string>3</string>
-            <fret>5</fret>
-          </technical>
-        </notations>
-      </note>
-      <note>
         <rest/>
         <duration>1</duration>
         <type>16th</type>
-      </note>
-      <note>
-        <pitch>
-          <step>E</step>
-          <octave>1</octave>
-        </pitch>
-        <duration>2</duration>
-        <type>eighth</type>
-        <notations>
-          <technical>
-            <string>4</string>
-            <fret>0</fret>
-          </technical>
-        </notations>
-      </note>
-      <note>
-        <rest/>
-        <duration>2</duration>
-        <type>eighth</type>
-      </note>
-      <note>
-        <pitch>
-          <step>E</step>
-          <octave>2</octave>
-        </pitch>
-        <duration>2</duration>
-        <type>eighth</type>
-        <notations>
-          <technical>
-            <string>3</string>
-            <fret>7</fret>
-          </technical>
-        </notations>
-      </note>
-      <note>
-        <rest/>
-        <duration>2</duration>
-        <type>eighth</type>
       </note>
     </measure>
-    <measure number="59">
+    <measure number="57">
       <note>
         <pitch>
-          <step>B</step>
-          <octave>1</octave>
+          <step>C</step>
+          <octave>2</octave>
         </pitch>
-        <duration>1</duration>
-        <type>16th</type>
+        <duration>4</duration>
+        <type>quarter</type>
         <notations>
           <technical>
-            <string>4</string>
-            <fret>7</fret>
-          </technical>
-        </notations>
-      </note>
-      <note>
-        <rest/>
-        <duration>3</duration>
-        <type>eighth</type>
-        <dot/>
-      </note>
-      <note>
-        <pitch>
-          <step>E</step>
-          <octave>1</octave>
-        </pitch>
-        <duration>1</duration>
-        <type>16th</type>
-        <notations>
-          <technical>
-            <string>4</string>
-            <fret>0</fret>
-          </technical>
-        </notations>
-      </note>
-      <note>
-        <rest/>
-        <duration>1</duration>
-        <type>16th</type>
-      </note>
-      <note>
-        <pitch>
-          <step>E</step>
-          <octave>1</octave>
-        </pitch>
-        <duration>1</duration>
-        <type>16th</type>
-        <notations>
-          <technical>
-            <string>4</string>
-            <fret>0</fret>
-          </technical>
-        </notations>
-      </note>
-      <note>
-        <rest/>
-        <duration>1</duration>
-        <type>16th</type>
-      </note>
-      <note>
-        <pitch>
-          <step>E</step>
-          <octave>1</octave>
-        </pitch>
-        <duration>1</duration>
-        <type>16th</type>
-        <notations>
-          <technical>
-            <string>4</string>
-            <fret>0</fret>
-          </technical>
-        </notations>
-      </note>
-      <note>
-        <rest/>
-        <duration>3</duration>
-        <type>eighth</type>
-        <dot/>
-      </note>
-      <note>
-        <pitch>
-          <step>G</step>
-          <octave>1</octave>
-        </pitch>
-        <duration>2</duration>
-        <type>eighth</type>
-        <notations>
-          <technical>
-            <string>4</string>
+            <string>3</string>
             <fret>3</fret>
           </technical>
         </notations>
       </note>
       <note>
+        <rest/>
+        <duration>2</duration>
+        <type>eighth</type>
+      </note>
+      <note>
         <pitch>
-          <step>G</step>
-          <alter>1</alter>
-          <octave>1</octave>
+          <step>C</step>
+          <octave>2</octave>
         </pitch>
+        <duration>3</duration>
+        <type>eighth</type>
+        <dot/>
+        <notations>
+          <technical>
+            <string>3</string>
+            <fret>3</fret>
+          </technical>
+        </notations>
+      </note>
+      <note>
+        <rest/>
+        <duration>6</duration>
+        <type>quarter</type>
+        <dot/>
+      </note>
+      <note>
+        <rest/>
         <duration>1</duration>
         <type>16th</type>
+      </note>
+    </measure>
+    <measure number="58">
+      <note>
+        <pitch>
+          <step>C</step>
+          <octave>2</octave>
+        </pitch>
+        <duration>4</duration>
+        <type>quarter</type>
+        <notations>
+          <technical>
+            <string>3</string>
+            <fret>3</fret>
+          </technical>
+        </notations>
+      </note>
+      <note>
+        <rest/>
+        <duration>2</duration>
+        <type>eighth</type>
+      </note>
+      <note>
+        <pitch>
+          <step>C</step>
+          <octave>2</octave>
+        </pitch>
+        <duration>3</duration>
+        <type>eighth</type>
+        <dot/>
+        <notations>
+          <technical>
+            <string>3</string>
+            <fret>3</fret>
+          </technical>
+        </notations>
+      </note>
+      <note>
+        <rest/>
+        <duration>6</duration>
+        <type>quarter</type>
+        <dot/>
+      </note>
+      <note>
+        <rest/>
+        <duration>1</duration>
+        <type>16th</type>
+      </note>
+    </measure>
+    <measure number="59">
+      <note>
+        <pitch>
+          <step>F</step>
+          <octave>1</octave>
+        </pitch>
+        <duration>3</duration>
+        <type>eighth</type>
+        <dot/>
         <notations>
           <technical>
             <string>4</string>
-            <fret>4</fret>
+            <fret>1</fret>
           </technical>
         </notations>
+      </note>
+      <note>
+        <rest/>
+        <duration>3</duration>
+        <type>eighth</type>
+        <dot/>
+      </note>
+      <note>
+        <pitch>
+          <step>F</step>
+          <octave>1</octave>
+        </pitch>
+        <duration>3</duration>
+        <type>eighth</type>
+        <dot/>
+        <notations>
+          <technical>
+            <string>4</string>
+            <fret>1</fret>
+          </technical>
+        </notations>
+      </note>
+      <note>
+        <rest/>
+        <duration>6</duration>
+        <type>quarter</type>
+        <dot/>
       </note>
       <note>
         <rest/>
@@ -3413,48 +3756,590 @@
     <measure number="60">
       <note>
         <pitch>
-          <step>A</step>
+          <step>F</step>
           <octave>1</octave>
         </pitch>
-        <duration>4</duration>
-        <type>quarter</type>
+        <duration>3</duration>
+        <type>eighth</type>
+        <dot/>
         <notations>
           <technical>
-            <string>3</string>
-            <fret>0</fret>
+            <string>4</string>
+            <fret>1</fret>
           </technical>
         </notations>
       </note>
       <note>
         <rest/>
-        <duration>4</duration>
-        <type>quarter</type>
+        <duration>3</duration>
+        <type>eighth</type>
+        <dot/>
       </note>
       <note>
         <pitch>
-          <step>A</step>
+          <step>F</step>
           <octave>1</octave>
         </pitch>
-        <duration>4</duration>
-        <type>quarter</type>
+        <duration>2</duration>
+        <type>eighth</type>
         <notations>
           <technical>
-            <string>3</string>
-            <fret>0</fret>
+            <string>4</string>
+            <fret>1</fret>
           </technical>
         </notations>
       </note>
       <note>
         <rest/>
-        <duration>4</duration>
-        <type>quarter</type>
+        <duration>8</duration>
+        <type>half</type>
       </note>
     </measure>
     <measure number="61">
       <note>
-        <rest/>
+        <pitch>
+          <step>A</step>
+          <alter>1</alter>
+          <octave>1</octave>
+        </pitch>
         <duration>4</duration>
         <type>quarter</type>
+        <notations>
+          <technical>
+            <string>3</string>
+            <fret>1</fret>
+          </technical>
+        </notations>
+      </note>
+      <note>
+        <rest/>
+        <duration>2</duration>
+        <type>eighth</type>
+      </note>
+      <note>
+        <pitch>
+          <step>A</step>
+          <alter>1</alter>
+          <octave>1</octave>
+        </pitch>
+        <duration>3</duration>
+        <type>eighth</type>
+        <dot/>
+        <notations>
+          <technical>
+            <string>3</string>
+            <fret>1</fret>
+          </technical>
+        </notations>
+      </note>
+      <note>
+        <rest/>
+        <duration>6</duration>
+        <type>quarter</type>
+        <dot/>
+      </note>
+      <note>
+        <rest/>
+        <duration>1</duration>
+        <type>16th</type>
+      </note>
+    </measure>
+    <measure number="62">
+      <note>
+        <pitch>
+          <step>C</step>
+          <octave>2</octave>
+        </pitch>
+        <duration>2</duration>
+        <type>eighth</type>
+        <notations>
+          <technical>
+            <string>3</string>
+            <fret>3</fret>
+          </technical>
+        </notations>
+      </note>
+      <note>
+        <rest/>
+        <duration>12</duration>
+        <type>half</type>
+        <dot/>
+      </note>
+      <note>
+        <rest/>
+        <duration>2</duration>
+        <type>eighth</type>
+      </note>
+    </measure>
+    <measure number="63">
+      <note>
+        <pitch>
+          <step>C</step>
+          <octave>2</octave>
+        </pitch>
+        <duration>12</duration>
+        <type>half</type>
+        <dot/>
+        <notations>
+          <technical>
+            <string>3</string>
+            <fret>3</fret>
+          </technical>
+        </notations>
+      </note>
+      <note>
+        <pitch>
+          <step>D</step>
+          <octave>2</octave>
+        </pitch>
+        <duration>1</duration>
+        <type>16th</type>
+        <notations>
+          <technical>
+            <string>2</string>
+            <fret>0</fret>
+          </technical>
+        </notations>
+      </note>
+      <note>
+        <rest/>
+        <duration>1</duration>
+        <type>16th</type>
+      </note>
+      <note>
+        <pitch>
+          <step>B</step>
+          <octave>1</octave>
+        </pitch>
+        <duration>1</duration>
+        <type>16th</type>
+        <notations>
+          <technical>
+            <string>3</string>
+            <fret>2</fret>
+          </technical>
+        </notations>
+      </note>
+      <note>
+        <rest/>
+        <duration>1</duration>
+        <type>16th</type>
+      </note>
+    </measure>
+    <measure number="64">
+      <note>
+        <pitch>
+          <step>F</step>
+          <octave>1</octave>
+        </pitch>
+        <duration>4</duration>
+        <type>quarter</type>
+        <notations>
+          <technical>
+            <string>4</string>
+            <fret>1</fret>
+          </technical>
+        </notations>
+      </note>
+      <note>
+        <rest/>
+        <duration>2</duration>
+        <type>eighth</type>
+      </note>
+      <note>
+        <pitch>
+          <step>F</step>
+          <octave>1</octave>
+        </pitch>
+        <duration>2</duration>
+        <type>eighth</type>
+        <notations>
+          <technical>
+            <string>4</string>
+            <fret>1</fret>
+          </technical>
+        </notations>
+      </note>
+      <note>
+        <rest/>
+        <duration>2</duration>
+        <type>eighth</type>
+      </note>
+      <note>
+        <pitch>
+          <step>F</step>
+          <octave>1</octave>
+        </pitch>
+        <duration>2</duration>
+        <type>eighth</type>
+        <notations>
+          <technical>
+            <string>4</string>
+            <fret>1</fret>
+          </technical>
+        </notations>
+      </note>
+      <note>
+        <rest/>
+        <duration>2</duration>
+        <type>eighth</type>
+      </note>
+      <note>
+        <pitch>
+          <step>G</step>
+          <alter>1</alter>
+          <octave>1</octave>
+        </pitch>
+        <duration>2</duration>
+        <type>eighth</type>
+        <notations>
+          <technical>
+            <string>4</string>
+            <fret>4</fret>
+          </technical>
+        </notations>
+      </note>
+    </measure>
+    <measure number="65">
+      <note>
+        <pitch>
+          <step>A</step>
+          <alter>1</alter>
+          <octave>1</octave>
+        </pitch>
+        <duration>4</duration>
+        <type>quarter</type>
+        <notations>
+          <technical>
+            <string>3</string>
+            <fret>1</fret>
+          </technical>
+        </notations>
+      </note>
+      <note>
+        <rest/>
+        <duration>2</duration>
+        <type>eighth</type>
+      </note>
+      <note>
+        <pitch>
+          <step>A</step>
+          <alter>1</alter>
+          <octave>1</octave>
+        </pitch>
+        <duration>3</duration>
+        <type>eighth</type>
+        <dot/>
+        <notations>
+          <technical>
+            <string>3</string>
+            <fret>1</fret>
+          </technical>
+        </notations>
+      </note>
+      <note>
+        <rest/>
+        <duration>1</duration>
+        <type>16th</type>
+      </note>
+      <note>
+        <pitch>
+          <step>A</step>
+          <alter>1</alter>
+          <octave>1</octave>
+        </pitch>
+        <duration>4</duration>
+        <type>quarter</type>
+        <notations>
+          <technical>
+            <string>3</string>
+            <fret>1</fret>
+          </technical>
+        </notations>
+      </note>
+      <note>
+        <pitch>
+          <step>C</step>
+          <alter>1</alter>
+          <octave>2</octave>
+        </pitch>
+        <duration>2</duration>
+        <type>eighth</type>
+        <notations>
+          <technical>
+            <string>3</string>
+            <fret>4</fret>
+          </technical>
+        </notations>
+      </note>
+    </measure>
+    <measure number="66">
+      <note>
+        <pitch>
+          <step>C</step>
+          <octave>2</octave>
+        </pitch>
+        <duration>4</duration>
+        <type>quarter</type>
+        <notations>
+          <technical>
+            <string>3</string>
+            <fret>3</fret>
+          </technical>
+        </notations>
+      </note>
+      <note>
+        <rest/>
+        <duration>2</duration>
+        <type>eighth</type>
+      </note>
+      <note>
+        <pitch>
+          <step>C</step>
+          <octave>2</octave>
+        </pitch>
+        <duration>2</duration>
+        <type>eighth</type>
+        <notations>
+          <technical>
+            <string>3</string>
+            <fret>3</fret>
+          </technical>
+        </notations>
+      </note>
+      <note>
+        <rest/>
+        <duration>2</duration>
+        <type>eighth</type>
+      </note>
+      <note>
+        <pitch>
+          <step>C</step>
+          <octave>2</octave>
+        </pitch>
+        <duration>2</duration>
+        <type>eighth</type>
+        <notations>
+          <technical>
+            <string>3</string>
+            <fret>3</fret>
+          </technical>
+        </notations>
+      </note>
+      <note>
+        <rest/>
+        <duration>2</duration>
+        <type>eighth</type>
+      </note>
+      <note>
+        <pitch>
+          <step>D</step>
+          <alter>1</alter>
+          <octave>2</octave>
+        </pitch>
+        <duration>1</duration>
+        <type>16th</type>
+        <notations>
+          <technical>
+            <string>2</string>
+            <fret>1</fret>
+          </technical>
+        </notations>
+      </note>
+      <note>
+        <rest/>
+        <duration>1</duration>
+        <type>16th</type>
+      </note>
+    </measure>
+    <measure number="67">
+      <note>
+        <pitch>
+          <step>F</step>
+          <octave>1</octave>
+        </pitch>
+        <duration>4</duration>
+        <type>quarter</type>
+        <notations>
+          <technical>
+            <string>4</string>
+            <fret>1</fret>
+          </technical>
+        </notations>
+      </note>
+      <note>
+        <rest/>
+        <duration>2</duration>
+        <type>eighth</type>
+      </note>
+      <note>
+        <pitch>
+          <step>F</step>
+          <octave>1</octave>
+        </pitch>
+        <duration>2</duration>
+        <type>eighth</type>
+        <notations>
+          <technical>
+            <string>4</string>
+            <fret>1</fret>
+          </technical>
+        </notations>
+      </note>
+      <note>
+        <rest/>
+        <duration>2</duration>
+        <type>eighth</type>
+      </note>
+      <note>
+        <pitch>
+          <step>F</step>
+          <octave>1</octave>
+        </pitch>
+        <duration>1</duration>
+        <type>16th</type>
+        <notations>
+          <technical>
+            <string>4</string>
+            <fret>1</fret>
+          </technical>
+        </notations>
+      </note>
+      <note>
+        <rest/>
+        <duration>1</duration>
+        <type>16th</type>
+      </note>
+      <note>
+        <pitch>
+          <step>D</step>
+          <alter>1</alter>
+          <octave>2</octave>
+        </pitch>
+        <duration>1</duration>
+        <type>16th</type>
+        <notations>
+          <technical>
+            <string>2</string>
+            <fret>1</fret>
+          </technical>
+        </notations>
+      </note>
+      <note>
+        <rest/>
+        <duration>1</duration>
+        <type>16th</type>
+      </note>
+      <note>
+        <pitch>
+          <step>C</step>
+          <octave>2</octave>
+        </pitch>
+        <duration>2</duration>
+        <type>eighth</type>
+        <notations>
+          <technical>
+            <string>3</string>
+            <fret>3</fret>
+          </technical>
+        </notations>
+      </note>
+    </measure>
+    <measure number="68">
+      <note>
+        <pitch>
+          <step>F</step>
+          <octave>1</octave>
+        </pitch>
+        <duration>4</duration>
+        <type>quarter</type>
+        <notations>
+          <technical>
+            <string>4</string>
+            <fret>1</fret>
+          </technical>
+        </notations>
+      </note>
+      <note>
+        <rest/>
+        <duration>2</duration>
+        <type>eighth</type>
+      </note>
+      <note>
+        <pitch>
+          <step>F</step>
+          <octave>1</octave>
+        </pitch>
+        <duration>3</duration>
+        <type>eighth</type>
+        <dot/>
+        <notations>
+          <technical>
+            <string>4</string>
+            <fret>1</fret>
+          </technical>
+        </notations>
+      </note>
+      <note>
+        <rest/>
+        <duration>1</duration>
+        <type>16th</type>
+      </note>
+      <note>
+        <pitch>
+          <step>F</step>
+          <octave>1</octave>
+        </pitch>
+        <duration>2</duration>
+        <type>eighth</type>
+        <notations>
+          <technical>
+            <string>4</string>
+            <fret>1</fret>
+          </technical>
+        </notations>
+      </note>
+      <note>
+        <rest/>
+        <duration>2</duration>
+        <type>eighth</type>
+      </note>
+      <note>
+        <pitch>
+          <step>G</step>
+          <alter>1</alter>
+          <octave>1</octave>
+        </pitch>
+        <duration>2</duration>
+        <type>eighth</type>
+        <notations>
+          <technical>
+            <string>4</string>
+            <fret>4</fret>
+          </technical>
+        </notations>
+      </note>
+    </measure>
+    <measure number="69">
+      <note>
+        <pitch>
+          <step>A</step>
+          <alter>1</alter>
+          <octave>1</octave>
+        </pitch>
+        <duration>4</duration>
+        <type>quarter</type>
+        <notations>
+          <technical>
+            <string>3</string>
+            <fret>1</fret>
+          </technical>
+        </notations>
+      </note>
+      <note>
+        <rest/>
+        <duration>2</duration>
+        <type>eighth</type>
       </note>
       <note>
         <pitch>
@@ -3473,445 +4358,55 @@
       </note>
       <note>
         <rest/>
-        <duration>8</duration>
-        <type>half</type>
-      </note>
-      <note>
-        <pitch>
-          <step>B</step>
-          <octave>1</octave>
-        </pitch>
-        <duration>2</duration>
-        <type>eighth</type>
-        <notations>
-          <technical>
-            <string>3</string>
-            <fret>2</fret>
-          </technical>
-        </notations>
-      </note>
-    </measure>
-    <measure number="62">
-      <note>
-        <rest/>
-        <duration>4</duration>
-        <type>quarter</type>
-      </note>
-      <note>
-        <pitch>
-          <step>B</step>
-          <octave>1</octave>
-        </pitch>
-        <duration>2</duration>
-        <type>eighth</type>
-        <notations>
-          <technical>
-            <string>3</string>
-            <fret>2</fret>
-          </technical>
-        </notations>
-      </note>
-      <note>
-        <rest/>
-        <duration>6</duration>
-        <type>quarter</type>
-        <dot/>
-      </note>
-      <note>
-        <pitch>
-          <step>E</step>
-          <octave>1</octave>
-        </pitch>
-        <duration>4</duration>
-        <type>quarter</type>
-        <notations>
-          <technical>
-            <string>4</string>
-            <fret>0</fret>
-          </technical>
-        </notations>
-      </note>
-    </measure>
-    <measure number="63">
-      <note>
-        <rest/>
-        <duration>4</duration>
-        <type>quarter</type>
-      </note>
-      <note>
-        <pitch>
-          <step>E</step>
-          <octave>1</octave>
-        </pitch>
-        <duration>3</duration>
-        <type>eighth</type>
-        <dot/>
-        <notations>
-          <technical>
-            <string>4</string>
-            <fret>0</fret>
-          </technical>
-        </notations>
-      </note>
-      <note>
-        <rest/>
-        <duration>1</duration>
-        <type>16th</type>
-      </note>
-      <note>
-        <pitch>
-          <step>E</step>
-          <octave>1</octave>
-        </pitch>
-        <duration>2</duration>
-        <type>eighth</type>
-        <notations>
-          <technical>
-            <string>4</string>
-            <fret>0</fret>
-          </technical>
-        </notations>
-      </note>
-      <note>
-        <rest/>
         <duration>2</duration>
         <type>eighth</type>
       </note>
       <note>
         <pitch>
-          <step>E</step>
-          <octave>1</octave>
-        </pitch>
-        <duration>2</duration>
-        <type>eighth</type>
-        <notations>
-          <technical>
-            <string>4</string>
-            <fret>0</fret>
-          </technical>
-        </notations>
-      </note>
-      <note>
-        <rest/>
-        <duration>2</duration>
-        <type>eighth</type>
-      </note>
-    </measure>
-    <measure number="64">
-      <note>
-        <pitch>
-          <step>D</step>
-          <octave>2</octave>
-        </pitch>
-        <duration>4</duration>
-        <type>quarter</type>
-        <notations>
-          <technical>
-            <string>3</string>
-            <fret>5</fret>
-          </technical>
-        </notations>
-      </note>
-      <note>
-        <rest/>
-        <duration>4</duration>
-        <type>quarter</type>
-      </note>
-      <note>
-        <pitch>
-          <step>G</step>
-          <octave>1</octave>
-        </pitch>
-        <duration>4</duration>
-        <type>quarter</type>
-        <notations>
-          <technical>
-            <string>4</string>
-            <fret>3</fret>
-          </technical>
-        </notations>
-      </note>
-      <note>
-        <rest/>
-        <duration>2</duration>
-        <type>eighth</type>
-      </note>
-      <note>
-        <pitch>
-          <step>G</step>
-          <octave>1</octave>
-        </pitch>
-        <duration>2</duration>
-        <type>eighth</type>
-        <notations>
-          <technical>
-            <string>4</string>
-            <fret>3</fret>
-          </technical>
-        </notations>
-      </note>
-    </measure>
-    <measure number="65">
-      <note>
-        <pitch>
-          <step>G</step>
+          <step>A</step>
           <alter>1</alter>
           <octave>1</octave>
         </pitch>
-        <duration>3</duration>
-        <type>eighth</type>
-        <dot/>
+        <duration>4</duration>
+        <type>quarter</type>
         <notations>
           <technical>
-            <string>4</string>
+            <string>3</string>
+            <fret>1</fret>
+          </technical>
+        </notations>
+      </note>
+      <note>
+        <pitch>
+          <step>C</step>
+          <alter>1</alter>
+          <octave>2</octave>
+        </pitch>
+        <duration>2</duration>
+        <type>eighth</type>
+        <notations>
+          <technical>
+            <string>3</string>
             <fret>4</fret>
           </technical>
         </notations>
-      </note>
-      <note>
-        <rest/>
-        <duration>1</duration>
-        <type>16th</type>
-      </note>
-      <note>
-        <pitch>
-          <step>C</step>
-          <octave>2</octave>
-        </pitch>
-        <duration>2</duration>
-        <type>eighth</type>
-        <notations>
-          <technical>
-            <string>3</string>
-            <fret>3</fret>
-          </technical>
-        </notations>
-      </note>
-      <note>
-        <rest/>
-        <duration>6</duration>
-        <type>quarter</type>
-        <dot/>
-      </note>
-      <note>
-        <pitch>
-          <step>C</step>
-          <octave>2</octave>
-        </pitch>
-        <duration>4</duration>
-        <type>quarter</type>
-        <notations>
-          <technical>
-            <string>3</string>
-            <fret>3</fret>
-          </technical>
-        </notations>
-      </note>
-    </measure>
-    <measure number="66">
-      <note>
-        <rest/>
-        <duration>8</duration>
-        <type>half</type>
-      </note>
-      <note>
-        <pitch>
-          <step>D</step>
-          <octave>2</octave>
-        </pitch>
-        <duration>3</duration>
-        <type>eighth</type>
-        <dot/>
-        <notations>
-          <technical>
-            <string>2</string>
-            <fret>0</fret>
-          </technical>
-        </notations>
-      </note>
-      <note>
-        <rest/>
-        <duration>1</duration>
-        <type>16th</type>
-      </note>
-      <note>
-        <pitch>
-          <step>C</step>
-          <octave>2</octave>
-        </pitch>
-        <duration>2</duration>
-        <type>eighth</type>
-        <notations>
-          <technical>
-            <string>3</string>
-            <fret>3</fret>
-          </technical>
-        </notations>
-      </note>
-      <note>
-        <rest/>
-        <duration>2</duration>
-        <type>eighth</type>
-      </note>
-    </measure>
-    <measure number="67">
-      <note>
-        <pitch>
-          <step>C</step>
-          <octave>2</octave>
-        </pitch>
-        <duration>4</duration>
-        <type>quarter</type>
-        <notations>
-          <technical>
-            <string>3</string>
-            <fret>3</fret>
-          </technical>
-        </notations>
-      </note>
-      <note>
-        <rest/>
-        <duration>8</duration>
-        <type>half</type>
-      </note>
-      <note>
-        <pitch>
-          <step>B</step>
-          <octave>1</octave>
-        </pitch>
-        <duration>4</duration>
-        <type>quarter</type>
-        <notations>
-          <technical>
-            <string>3</string>
-            <fret>2</fret>
-          </technical>
-        </notations>
-      </note>
-    </measure>
-    <measure number="68">
-      <note>
-        <pitch>
-          <step>A</step>
-          <octave>1</octave>
-        </pitch>
-        <duration>6</duration>
-        <tie type="start"/>
-        <type>quarter</type>
-        <dot/>
-        <notations>
-          <technical>
-            <string>3</string>
-            <fret>0</fret>
-          </technical>
-          <tied type="start"/>
-        </notations>
-      </note>
-      <note>
-        <pitch>
-          <step>A</step>
-          <octave>1</octave>
-        </pitch>
-        <duration>1</duration>
-        <tie type="stop"/>
-        <type>16th</type>
-        <notations>
-          <technical>
-            <string>3</string>
-            <fret>0</fret>
-          </technical>
-          <tied type="stop"/>
-        </notations>
-      </note>
-      <note>
-        <rest/>
-        <duration>8</duration>
-        <type>half</type>
-      </note>
-      <note>
-        <rest/>
-        <duration>1</duration>
-        <type>16th</type>
-      </note>
-    </measure>
-    <measure number="69">
-      <note>
-        <rest/>
-        <duration>16</duration>
-        <type>whole</type>
       </note>
     </measure>
     <measure number="70">
       <note>
         <pitch>
-          <step>B</step>
-          <octave>1</octave>
+          <step>C</step>
+          <octave>2</octave>
         </pitch>
         <duration>2</duration>
         <type>eighth</type>
         <notations>
           <technical>
             <string>3</string>
-            <fret>2</fret>
+            <fret>3</fret>
           </technical>
         </notations>
       </note>
-      <note>
-        <rest/>
-        <duration>8</duration>
-        <type>half</type>
-      </note>
-      <note>
-        <pitch>
-          <step>E</step>
-          <octave>1</octave>
-        </pitch>
-        <duration>3</duration>
-        <type>eighth</type>
-        <dot/>
-        <notations>
-          <technical>
-            <string>4</string>
-            <fret>0</fret>
-          </technical>
-        </notations>
-      </note>
-      <note>
-        <rest/>
-        <duration>3</duration>
-        <type>eighth</type>
-        <dot/>
-      </note>
-    </measure>
-    <measure number="71">
-      <note>
-        <rest/>
-        <duration>16</duration>
-        <type>whole</type>
-      </note>
-    </measure>
-    <measure number="72">
-      <note>
-        <rest/>
-        <duration>16</duration>
-        <type>whole</type>
-      </note>
-    </measure>
-    <measure number="73">
-      <note>
-        <rest/>
-        <duration>16</duration>
-        <type>whole</type>
-      </note>
-    </measure>
-    <measure number="74">
-      <note>
-        <rest/>
-        <duration>16</duration>
-        <type>whole</type>
-      </note>
-    </measure>
-    <measure number="75">
       <note>
         <rest/>
         <duration>12</duration>
@@ -3919,9 +4414,15 @@
         <dot/>
       </note>
       <note>
+        <rest/>
+        <duration>2</duration>
+        <type>eighth</type>
+      </note>
+    </measure>
+    <measure number="71">
+      <note>
         <pitch>
-          <step>G</step>
-          <alter>1</alter>
+          <step>F</step>
           <octave>1</octave>
         </pitch>
         <duration>4</duration>
@@ -3929,16 +4430,81 @@
         <notations>
           <technical>
             <string>4</string>
+            <fret>1</fret>
+          </technical>
+        </notations>
+      </note>
+      <note>
+        <rest/>
+        <duration>2</duration>
+        <type>eighth</type>
+      </note>
+      <note>
+        <pitch>
+          <step>C</step>
+          <alter>1</alter>
+          <octave>2</octave>
+        </pitch>
+        <duration>6</duration>
+        <type>quarter</type>
+        <dot/>
+        <notations>
+          <technical>
+            <string>3</string>
             <fret>4</fret>
           </technical>
         </notations>
       </note>
-    </measure>
-    <measure number="76">
+      <note>
+        <rest/>
+        <duration>2</duration>
+        <type>eighth</type>
+      </note>
       <note>
         <pitch>
           <step>A</step>
+          <alter>1</alter>
           <octave>1</octave>
+        </pitch>
+        <duration>1</duration>
+        <type>16th</type>
+        <notations>
+          <technical>
+            <string>3</string>
+            <fret>1</fret>
+          </technical>
+        </notations>
+      </note>
+      <note>
+        <rest/>
+        <duration>1</duration>
+        <type>16th</type>
+      </note>
+    </measure>
+    <measure number="72">
+      <note>
+        <pitch>
+          <step>C</step>
+          <octave>2</octave>
+        </pitch>
+        <duration>4</duration>
+        <type>quarter</type>
+        <notations>
+          <technical>
+            <string>3</string>
+            <fret>3</fret>
+          </technical>
+        </notations>
+      </note>
+      <note>
+        <rest/>
+        <duration>2</duration>
+        <type>eighth</type>
+      </note>
+      <note>
+        <pitch>
+          <step>C</step>
+          <octave>2</octave>
         </pitch>
         <duration>3</duration>
         <type>eighth</type>
@@ -3946,14 +4512,9 @@
         <notations>
           <technical>
             <string>3</string>
-            <fret>0</fret>
+            <fret>3</fret>
           </technical>
         </notations>
-      </note>
-      <note>
-        <rest/>
-        <duration>4</duration>
-        <type>quarter</type>
       </note>
       <note>
         <rest/>
@@ -3962,15 +4523,15 @@
       </note>
       <note>
         <pitch>
-          <step>A</step>
-          <octave>1</octave>
+          <step>C</step>
+          <octave>2</octave>
         </pitch>
         <duration>2</duration>
         <type>eighth</type>
         <notations>
           <technical>
             <string>3</string>
-            <fret>0</fret>
+            <fret>3</fret>
           </technical>
         </notations>
       </note>
@@ -3981,74 +4542,359 @@
       </note>
       <note>
         <pitch>
-          <step>B</step>
+          <step>D</step>
+          <alter>1</alter>
+          <octave>2</octave>
+        </pitch>
+        <duration>1</duration>
+        <type>16th</type>
+        <notations>
+          <technical>
+            <string>2</string>
+            <fret>1</fret>
+          </technical>
+        </notations>
+      </note>
+      <note>
+        <rest/>
+        <duration>1</duration>
+        <type>16th</type>
+      </note>
+    </measure>
+    <measure number="73">
+      <note>
+        <pitch>
+          <step>F</step>
           <octave>1</octave>
         </pitch>
         <duration>4</duration>
         <type>quarter</type>
         <notations>
           <technical>
+            <string>4</string>
+            <fret>1</fret>
+          </technical>
+        </notations>
+      </note>
+      <note>
+        <rest/>
+        <duration>2</duration>
+        <type>eighth</type>
+      </note>
+      <note>
+        <pitch>
+          <step>C</step>
+          <alter>1</alter>
+          <octave>2</octave>
+        </pitch>
+        <duration>6</duration>
+        <type>quarter</type>
+        <dot/>
+        <notations>
+          <technical>
             <string>3</string>
-            <fret>2</fret>
+            <fret>4</fret>
+          </technical>
+        </notations>
+      </note>
+      <note>
+        <rest/>
+        <duration>2</duration>
+        <type>eighth</type>
+      </note>
+      <note>
+        <pitch>
+          <step>A</step>
+          <alter>1</alter>
+          <octave>1</octave>
+        </pitch>
+        <duration>1</duration>
+        <type>16th</type>
+        <notations>
+          <technical>
+            <string>3</string>
+            <fret>1</fret>
+          </technical>
+        </notations>
+      </note>
+      <note>
+        <rest/>
+        <duration>1</duration>
+        <type>16th</type>
+      </note>
+    </measure>
+    <measure number="74">
+      <note>
+        <pitch>
+          <step>C</step>
+          <octave>2</octave>
+        </pitch>
+        <duration>4</duration>
+        <type>quarter</type>
+        <notations>
+          <technical>
+            <string>3</string>
+            <fret>3</fret>
+          </technical>
+        </notations>
+      </note>
+      <note>
+        <rest/>
+        <duration>2</duration>
+        <type>eighth</type>
+      </note>
+      <note>
+        <pitch>
+          <step>C</step>
+          <octave>2</octave>
+        </pitch>
+        <duration>2</duration>
+        <type>eighth</type>
+        <notations>
+          <technical>
+            <string>3</string>
+            <fret>3</fret>
+          </technical>
+        </notations>
+      </note>
+      <note>
+        <rest/>
+        <duration>2</duration>
+        <type>eighth</type>
+      </note>
+      <note>
+        <pitch>
+          <step>C</step>
+          <octave>2</octave>
+        </pitch>
+        <duration>2</duration>
+        <type>eighth</type>
+        <notations>
+          <technical>
+            <string>3</string>
+            <fret>3</fret>
+          </technical>
+        </notations>
+      </note>
+      <note>
+        <pitch>
+          <step>C</step>
+          <octave>2</octave>
+        </pitch>
+        <duration>1</duration>
+        <type>16th</type>
+        <notations>
+          <technical>
+            <string>3</string>
+            <fret>3</fret>
+          </technical>
+        </notations>
+      </note>
+      <note>
+        <rest/>
+        <duration>1</duration>
+        <type>16th</type>
+      </note>
+      <note>
+        <pitch>
+          <step>D</step>
+          <alter>1</alter>
+          <octave>2</octave>
+        </pitch>
+        <duration>2</duration>
+        <type>eighth</type>
+        <notations>
+          <technical>
+            <string>2</string>
+            <fret>1</fret>
+          </technical>
+        </notations>
+      </note>
+    </measure>
+    <measure number="75">
+      <note>
+        <pitch>
+          <step>F</step>
+          <octave>1</octave>
+        </pitch>
+        <duration>4</duration>
+        <type>quarter</type>
+        <notations>
+          <technical>
+            <string>4</string>
+            <fret>1</fret>
+          </technical>
+        </notations>
+      </note>
+      <note>
+        <rest/>
+        <duration>2</duration>
+        <type>eighth</type>
+      </note>
+      <note>
+        <pitch>
+          <step>C</step>
+          <alter>1</alter>
+          <octave>2</octave>
+        </pitch>
+        <duration>6</duration>
+        <type>quarter</type>
+        <dot/>
+        <notations>
+          <technical>
+            <string>3</string>
+            <fret>4</fret>
+          </technical>
+        </notations>
+      </note>
+      <note>
+        <rest/>
+        <duration>2</duration>
+        <type>eighth</type>
+      </note>
+      <note>
+        <pitch>
+          <step>C</step>
+          <alter>1</alter>
+          <octave>2</octave>
+        </pitch>
+        <duration>1</duration>
+        <type>16th</type>
+        <notations>
+          <technical>
+            <string>3</string>
+            <fret>4</fret>
+          </technical>
+        </notations>
+      </note>
+      <note>
+        <rest/>
+        <duration>1</duration>
+        <type>16th</type>
+      </note>
+    </measure>
+    <measure number="76">
+      <note>
+        <pitch>
+          <step>C</step>
+          <octave>2</octave>
+        </pitch>
+        <duration>4</duration>
+        <type>quarter</type>
+        <notations>
+          <technical>
+            <string>3</string>
+            <fret>3</fret>
+          </technical>
+        </notations>
+      </note>
+      <note>
+        <rest/>
+        <duration>2</duration>
+        <type>eighth</type>
+      </note>
+      <note>
+        <pitch>
+          <step>C</step>
+          <octave>2</octave>
+        </pitch>
+        <duration>2</duration>
+        <type>eighth</type>
+        <notations>
+          <technical>
+            <string>3</string>
+            <fret>3</fret>
+          </technical>
+        </notations>
+      </note>
+      <note>
+        <rest/>
+        <duration>2</duration>
+        <type>eighth</type>
+      </note>
+      <note>
+        <pitch>
+          <step>C</step>
+          <octave>2</octave>
+        </pitch>
+        <duration>4</duration>
+        <type>quarter</type>
+        <notations>
+          <technical>
+            <string>3</string>
+            <fret>3</fret>
+          </technical>
+        </notations>
+      </note>
+      <note>
+        <pitch>
+          <step>D</step>
+          <alter>1</alter>
+          <octave>2</octave>
+        </pitch>
+        <duration>2</duration>
+        <type>eighth</type>
+        <notations>
+          <technical>
+            <string>2</string>
+            <fret>1</fret>
           </technical>
         </notations>
       </note>
     </measure>
     <measure number="77">
       <note>
+        <pitch>
+          <step>F</step>
+          <octave>1</octave>
+        </pitch>
+        <duration>4</duration>
+        <type>quarter</type>
+        <notations>
+          <technical>
+            <string>4</string>
+            <fret>1</fret>
+          </technical>
+        </notations>
+      </note>
+      <note>
         <rest/>
         <duration>2</duration>
         <type>eighth</type>
       </note>
       <note>
         <pitch>
-          <step>B</step>
-          <octave>1</octave>
+          <step>C</step>
+          <alter>1</alter>
+          <octave>2</octave>
+        </pitch>
+        <duration>6</duration>
+        <type>quarter</type>
+        <dot/>
+        <notations>
+          <technical>
+            <string>3</string>
+            <fret>4</fret>
+          </technical>
+        </notations>
+      </note>
+      <note>
+        <rest/>
+        <duration>2</duration>
+        <type>eighth</type>
+      </note>
+      <note>
+        <pitch>
+          <step>C</step>
+          <alter>1</alter>
+          <octave>2</octave>
         </pitch>
         <duration>1</duration>
         <type>16th</type>
         <notations>
           <technical>
             <string>3</string>
-            <fret>2</fret>
-          </technical>
-        </notations>
-      </note>
-      <note>
-        <rest/>
-        <duration>1</duration>
-        <type>16th</type>
-      </note>
-      <note>
-        <pitch>
-          <step>E</step>
-          <octave>1</octave>
-        </pitch>
-        <duration>8</duration>
-        <type>half</type>
-        <notations>
-          <technical>
-            <string>4</string>
-            <fret>0</fret>
-          </technical>
-        </notations>
-      </note>
-      <note>
-        <rest/>
-        <duration>2</duration>
-        <type>eighth</type>
-      </note>
-      <note>
-        <pitch>
-          <step>G</step>
-          <octave>1</octave>
-        </pitch>
-        <duration>1</duration>
-        <type>16th</type>
-        <notations>
-          <technical>
-            <string>4</string>
-            <fret>3</fret>
+            <fret>4</fret>
           </technical>
         </notations>
       </note>
@@ -4062,306 +4908,11 @@
       <note>
         <pitch>
           <step>A</step>
-          <octave>1</octave>
-        </pitch>
-        <duration>4</duration>
-        <type>quarter</type>
-        <notations>
-          <technical>
-            <string>3</string>
-            <fret>0</fret>
-          </technical>
-        </notations>
-      </note>
-      <note>
-        <rest/>
-        <duration>4</duration>
-        <type>quarter</type>
-      </note>
-      <note>
-        <pitch>
-          <step>A</step>
-          <octave>1</octave>
-        </pitch>
-        <duration>2</duration>
-        <type>eighth</type>
-        <notations>
-          <technical>
-            <string>3</string>
-            <fret>0</fret>
-          </technical>
-        </notations>
-      </note>
-      <note>
-        <rest/>
-        <duration>2</duration>
-        <type>eighth</type>
-      </note>
-      <note>
-        <pitch>
-          <step>F</step>
-          <alter>1</alter>
-          <octave>1</octave>
-        </pitch>
-        <duration>4</duration>
-        <type>quarter</type>
-        <notations>
-          <technical>
-            <string>4</string>
-            <fret>2</fret>
-          </technical>
-        </notations>
-      </note>
-    </measure>
-    <measure number="79">
-      <note>
-        <rest/>
-        <duration>8</duration>
-        <type>half</type>
-      </note>
-      <note>
-        <pitch>
-          <step>F</step>
           <alter>1</alter>
           <octave>1</octave>
         </pitch>
         <duration>2</duration>
         <type>eighth</type>
-        <notations>
-          <technical>
-            <string>4</string>
-            <fret>2</fret>
-          </technical>
-        </notations>
-      </note>
-      <note>
-        <rest/>
-        <duration>2</duration>
-        <type>eighth</type>
-      </note>
-      <note>
-        <pitch>
-          <step>A</step>
-          <octave>1</octave>
-        </pitch>
-        <duration>1</duration>
-        <type>16th</type>
-        <notations>
-          <technical>
-            <string>3</string>
-            <fret>0</fret>
-          </technical>
-        </notations>
-      </note>
-      <note>
-        <rest/>
-        <duration>3</duration>
-        <type>eighth</type>
-        <dot/>
-      </note>
-    </measure>
-    <measure number="80">
-      <note>
-        <pitch>
-          <step>B</step>
-          <octave>1</octave>
-        </pitch>
-        <duration>4</duration>
-        <tie type="start"/>
-        <type>quarter</type>
-        <notations>
-          <technical>
-            <string>3</string>
-            <fret>2</fret>
-          </technical>
-          <tied type="start"/>
-        </notations>
-      </note>
-      <note>
-        <pitch>
-          <step>B</step>
-          <octave>1</octave>
-        </pitch>
-        <duration>1</duration>
-        <tie type="stop"/>
-        <type>16th</type>
-        <notations>
-          <technical>
-            <string>3</string>
-            <fret>2</fret>
-          </technical>
-          <tied type="stop"/>
-        </notations>
-      </note>
-      <note>
-        <rest/>
-        <duration>3</duration>
-        <type>eighth</type>
-        <dot/>
-      </note>
-      <note>
-        <pitch>
-          <step>B</step>
-          <octave>1</octave>
-        </pitch>
-        <duration>6</duration>
-        <type>quarter</type>
-        <dot/>
-        <notations>
-          <technical>
-            <string>3</string>
-            <fret>2</fret>
-          </technical>
-        </notations>
-      </note>
-      <note>
-        <rest/>
-        <duration>2</duration>
-        <type>eighth</type>
-      </note>
-    </measure>
-    <measure number="81">
-      <note>
-        <rest/>
-        <duration>6</duration>
-        <type>quarter</type>
-        <dot/>
-      </note>
-      <note>
-        <pitch>
-          <step>E</step>
-          <octave>1</octave>
-        </pitch>
-        <duration>3</duration>
-        <type>eighth</type>
-        <dot/>
-        <notations>
-          <technical>
-            <string>4</string>
-            <fret>0</fret>
-          </technical>
-        </notations>
-      </note>
-      <note>
-        <rest/>
-        <duration>3</duration>
-        <type>eighth</type>
-        <dot/>
-      </note>
-      <note>
-        <pitch>
-          <step>E</step>
-          <octave>1</octave>
-        </pitch>
-        <duration>1</duration>
-        <type>16th</type>
-        <notations>
-          <technical>
-            <string>4</string>
-            <fret>0</fret>
-          </technical>
-        </notations>
-      </note>
-      <note>
-        <rest/>
-        <duration>3</duration>
-        <type>eighth</type>
-        <dot/>
-      </note>
-    </measure>
-    <measure number="82">
-      <note>
-        <pitch>
-          <step>G</step>
-          <octave>1</octave>
-        </pitch>
-        <duration>3</duration>
-        <type>eighth</type>
-        <dot/>
-        <notations>
-          <technical>
-            <string>4</string>
-            <fret>3</fret>
-          </technical>
-        </notations>
-      </note>
-      <note>
-        <rest/>
-        <duration>4</duration>
-        <type>quarter</type>
-      </note>
-      <note>
-        <rest/>
-        <duration>1</duration>
-        <type>16th</type>
-      </note>
-      <note>
-        <pitch>
-          <step>A</step>
-          <octave>1</octave>
-        </pitch>
-        <duration>4</duration>
-        <type>quarter</type>
-        <notations>
-          <technical>
-            <string>3</string>
-            <fret>0</fret>
-          </technical>
-        </notations>
-      </note>
-      <note>
-        <rest/>
-        <duration>4</duration>
-        <type>quarter</type>
-      </note>
-    </measure>
-    <measure number="83">
-      <note>
-        <pitch>
-          <step>A</step>
-          <octave>1</octave>
-        </pitch>
-        <duration>1</duration>
-        <type>16th</type>
-        <notations>
-          <technical>
-            <string>3</string>
-            <fret>0</fret>
-          </technical>
-        </notations>
-      </note>
-      <note>
-        <rest/>
-        <duration>1</duration>
-        <type>16th</type>
-      </note>
-      <note>
-        <pitch>
-          <step>A</step>
-          <octave>1</octave>
-        </pitch>
-        <duration>1</duration>
-        <type>16th</type>
-        <notations>
-          <technical>
-            <string>3</string>
-            <fret>0</fret>
-          </technical>
-        </notations>
-      </note>
-      <note>
-        <rest/>
-        <duration>1</duration>
-        <type>16th</type>
-      </note>
-      <note>
-        <pitch>
-          <step>A</step>
-          <alter>1</alter>
-          <octave>1</octave>
-        </pitch>
-        <duration>1</duration>
-        <type>16th</type>
         <notations>
           <technical>
             <string>3</string>
@@ -4371,9 +4922,31 @@
       </note>
       <note>
         <rest/>
-        <duration>6</duration>
-        <type>quarter</type>
+        <duration>12</duration>
+        <type>half</type>
         <dot/>
+      </note>
+      <note>
+        <rest/>
+        <duration>2</duration>
+        <type>eighth</type>
+      </note>
+    </measure>
+    <measure number="79">
+      <note>
+        <pitch>
+          <step>F</step>
+          <octave>1</octave>
+        </pitch>
+        <duration>3</duration>
+        <type>eighth</type>
+        <dot/>
+        <notations>
+          <technical>
+            <string>4</string>
+            <fret>1</fret>
+          </technical>
+        </notations>
       </note>
       <note>
         <rest/>
@@ -4382,75 +4955,59 @@
       </note>
       <note>
         <pitch>
-          <step>D</step>
-          <octave>2</octave>
-        </pitch>
-        <duration>2</duration>
-        <type>eighth</type>
-        <notations>
-          <technical>
-            <string>2</string>
-            <fret>0</fret>
-          </technical>
-        </notations>
-      </note>
-      <note>
-        <pitch>
-          <step>E</step>
-          <octave>1</octave>
-        </pitch>
-        <duration>2</duration>
-        <type>eighth</type>
-        <notations>
-          <technical>
-            <string>4</string>
-            <fret>0</fret>
-          </technical>
-        </notations>
-      </note>
-    </measure>
-    <measure number="84">
-      <note>
-        <rest/>
-        <duration>8</duration>
-        <type>half</type>
-      </note>
-      <note>
-        <pitch>
-          <step>F</step>
+          <step>G</step>
           <alter>1</alter>
           <octave>1</octave>
         </pitch>
+        <duration>1</duration>
+        <type>16th</type>
+        <notations>
+          <technical>
+            <string>4</string>
+            <fret>4</fret>
+          </technical>
+        </notations>
+      </note>
+      <note>
+        <rest/>
+        <duration>1</duration>
+        <type>16th</type>
+      </note>
+      <note>
+        <pitch>
+          <step>B</step>
+          <octave>1</octave>
+        </pitch>
         <duration>2</duration>
         <type>eighth</type>
         <notations>
           <technical>
-            <string>4</string>
+            <string>3</string>
             <fret>2</fret>
           </technical>
         </notations>
       </note>
       <note>
         <pitch>
-          <step>G</step>
+          <step>A</step>
+          <alter>1</alter>
           <octave>1</octave>
         </pitch>
-        <duration>2</duration>
+        <duration>3</duration>
         <type>eighth</type>
+        <dot/>
         <notations>
           <technical>
-            <string>4</string>
-            <fret>3</fret>
+            <string>3</string>
+            <fret>1</fret>
           </technical>
         </notations>
       </note>
       <note>
         <rest/>
-        <duration>4</duration>
-        <type>quarter</type>
+        <duration>1</duration>
+        <type>16th</type>
       </note>
-    </measure>
-    <measure number="85">
       <note>
         <pitch>
           <step>G</step>
@@ -4468,133 +5025,23 @@
       </note>
       <note>
         <pitch>
-          <step>A</step>
-          <octave>1</octave>
-        </pitch>
-        <duration>4</duration>
-        <type>quarter</type>
-        <notations>
-          <technical>
-            <string>3</string>
-            <fret>0</fret>
-          </technical>
-        </notations>
-      </note>
-      <note>
-        <rest/>
-        <duration>6</duration>
-        <type>quarter</type>
-        <dot/>
-      </note>
-      <note>
-        <pitch>
-          <step>A</step>
+          <step>G</step>
           <octave>1</octave>
         </pitch>
         <duration>2</duration>
         <type>eighth</type>
-        <notations>
-          <technical>
-            <string>3</string>
-            <fret>0</fret>
-          </technical>
-        </notations>
-      </note>
-      <note>
-        <pitch>
-          <step>B</step>
-          <octave>1</octave>
-        </pitch>
-        <duration>2</duration>
-        <type>eighth</type>
-        <notations>
-          <technical>
-            <string>3</string>
-            <fret>2</fret>
-          </technical>
-        </notations>
-      </note>
-    </measure>
-    <measure number="86">
-      <note>
-        <rest/>
-        <duration>4</duration>
-        <type>quarter</type>
-      </note>
-      <note>
-        <pitch>
-          <step>B</step>
-          <octave>1</octave>
-        </pitch>
-        <duration>2</duration>
-        <type>eighth</type>
-        <notations>
-          <technical>
-            <string>3</string>
-            <fret>2</fret>
-          </technical>
-        </notations>
-      </note>
-      <note>
-        <pitch>
-          <step>D</step>
-          <octave>2</octave>
-        </pitch>
-        <duration>1</duration>
-        <type>16th</type>
-        <notations>
-          <technical>
-            <string>2</string>
-            <fret>0</fret>
-          </technical>
-        </notations>
-      </note>
-      <note>
-        <rest/>
-        <duration>1</duration>
-        <type>16th</type>
-      </note>
-      <note>
-        <pitch>
-          <step>D</step>
-          <octave>2</octave>
-        </pitch>
-        <duration>2</duration>
-        <type>eighth</type>
-        <notations>
-          <technical>
-            <string>3</string>
-            <fret>5</fret>
-          </technical>
-        </notations>
-      </note>
-      <note>
-        <pitch>
-          <step>E</step>
-          <octave>1</octave>
-        </pitch>
-        <duration>3</duration>
-        <type>eighth</type>
-        <dot/>
         <notations>
           <technical>
             <string>4</string>
-            <fret>0</fret>
+            <fret>3</fret>
           </technical>
         </notations>
       </note>
-      <note>
-        <rest/>
-        <duration>3</duration>
-        <type>eighth</type>
-        <dot/>
-      </note>
     </measure>
-    <measure number="87">
+    <measure number="80">
       <note>
         <pitch>
           <step>F</step>
-          <alter>1</alter>
           <octave>1</octave>
         </pitch>
         <duration>2</duration>
@@ -4602,7 +5049,7 @@
         <notations>
           <technical>
             <string>4</string>
-            <fret>2</fret>
+            <fret>1</fret>
           </technical>
         </notations>
       </note>
@@ -4614,46 +5061,6 @@
       <note>
         <pitch>
           <step>G</step>
-          <octave>1</octave>
-        </pitch>
-        <duration>4</duration>
-        <type>quarter</type>
-        <notations>
-          <technical>
-            <string>4</string>
-            <fret>3</fret>
-          </technical>
-        </notations>
-      </note>
-      <note>
-        <rest/>
-        <duration>4</duration>
-        <type>quarter</type>
-      </note>
-      <note>
-        <pitch>
-          <step>A</step>
-          <octave>1</octave>
-        </pitch>
-        <duration>4</duration>
-        <type>quarter</type>
-        <notations>
-          <technical>
-            <string>3</string>
-            <fret>0</fret>
-          </technical>
-        </notations>
-      </note>
-    </measure>
-    <measure number="88">
-      <note>
-        <rest/>
-        <duration>8</duration>
-        <type>half</type>
-      </note>
-      <note>
-        <pitch>
-          <step>A</step>
           <alter>1</alter>
           <octave>1</octave>
         </pitch>
@@ -4661,15 +5068,10 @@
         <type>16th</type>
         <notations>
           <technical>
-            <string>3</string>
-            <fret>1</fret>
+            <string>4</string>
+            <fret>4</fret>
           </technical>
         </notations>
-      </note>
-      <note>
-        <rest/>
-        <duration>4</duration>
-        <type>quarter</type>
       </note>
       <note>
         <rest/>
@@ -4689,36 +5091,14 @@
             <fret>2</fret>
           </technical>
         </notations>
-      </note>
-    </measure>
-    <measure number="89">
-      <note>
-        <pitch>
-          <step>D</step>
-          <octave>2</octave>
-        </pitch>
-        <duration>1</duration>
-        <type>16th</type>
-        <notations>
-          <technical>
-            <string>2</string>
-            <fret>0</fret>
-          </technical>
-        </notations>
-      </note>
-      <note>
-        <rest/>
-        <duration>3</duration>
-        <type>eighth</type>
-        <dot/>
       </note>
       <note>
         <pitch>
           <step>C</step>
           <octave>2</octave>
         </pitch>
-        <duration>8</duration>
-        <type>half</type>
+        <duration>2</duration>
+        <type>eighth</type>
         <notations>
           <technical>
             <string>3</string>
@@ -4731,29 +5111,9 @@
         <duration>4</duration>
         <type>quarter</type>
       </note>
-    </measure>
-    <measure number="90">
-      <note>
-        <rest/>
-        <duration>16</duration>
-        <type>whole</type>
-      </note>
-    </measure>
-    <measure number="91">
-      <note>
-        <rest/>
-        <duration>12</duration>
-        <type>half</type>
-        <dot/>
-      </note>
-      <note>
-        <rest/>
-        <duration>2</duration>
-        <type>eighth</type>
-      </note>
       <note>
         <pitch>
-          <step>E</step>
+          <step>F</step>
           <octave>1</octave>
         </pitch>
         <duration>2</duration>
@@ -4761,299 +5121,16 @@
         <notations>
           <technical>
             <string>4</string>
-            <fret>0</fret>
-          </technical>
-        </notations>
-      </note>
-    </measure>
-    <measure number="92">
-      <note>
-        <rest/>
-        <duration>6</duration>
-        <type>quarter</type>
-        <dot/>
-      </note>
-      <note>
-        <pitch>
-          <step>E</step>
-          <octave>1</octave>
-        </pitch>
-        <duration>1</duration>
-        <type>16th</type>
-        <notations>
-          <technical>
-            <string>4</string>
-            <fret>0</fret>
-          </technical>
-        </notations>
-      </note>
-      <note>
-        <rest/>
-        <duration>1</duration>
-        <type>16th</type>
-      </note>
-      <note>
-        <pitch>
-          <step>G</step>
-          <octave>1</octave>
-        </pitch>
-        <duration>2</duration>
-        <type>eighth</type>
-        <notations>
-          <technical>
-            <string>4</string>
-            <fret>3</fret>
-          </technical>
-        </notations>
-      </note>
-      <note>
-        <pitch>
-          <step>G</step>
-          <octave>1</octave>
-        </pitch>
-        <duration>2</duration>
-        <type>eighth</type>
-        <notations>
-          <technical>
-            <string>4</string>
-            <fret>3</fret>
-          </technical>
-        </notations>
-      </note>
-      <note>
-        <rest/>
-        <duration>4</duration>
-        <type>quarter</type>
-      </note>
-    </measure>
-    <measure number="93">
-      <note>
-        <rest/>
-        <duration>2</duration>
-        <type>eighth</type>
-      </note>
-      <note>
-        <pitch>
-          <step>A</step>
-          <octave>1</octave>
-        </pitch>
-        <duration>4</duration>
-        <type>quarter</type>
-        <notations>
-          <technical>
-            <string>3</string>
-            <fret>0</fret>
-          </technical>
-        </notations>
-      </note>
-      <note>
-        <rest/>
-        <duration>4</duration>
-        <type>quarter</type>
-      </note>
-      <note>
-        <pitch>
-          <step>A</step>
-          <octave>1</octave>
-        </pitch>
-        <duration>1</duration>
-        <type>16th</type>
-        <notations>
-          <technical>
-            <string>3</string>
-            <fret>0</fret>
-          </technical>
-        </notations>
-      </note>
-      <note>
-        <rest/>
-        <duration>1</duration>
-        <type>16th</type>
-      </note>
-      <note>
-        <pitch>
-          <step>A</step>
-          <alter>1</alter>
-          <octave>1</octave>
-        </pitch>
-        <duration>2</duration>
-        <type>eighth</type>
-        <notations>
-          <technical>
-            <string>3</string>
             <fret>1</fret>
           </technical>
         </notations>
       </note>
-      <note>
-        <pitch>
-          <step>B</step>
-          <octave>1</octave>
-        </pitch>
-        <duration>2</duration>
-        <type>eighth</type>
-        <notations>
-          <technical>
-            <string>3</string>
-            <fret>2</fret>
-          </technical>
-        </notations>
-      </note>
     </measure>
-    <measure number="94">
+    <measure number="81">
       <note>
         <rest/>
-        <duration>4</duration>
-        <type>quarter</type>
-      </note>
-      <note>
-        <pitch>
-          <step>B</step>
-          <octave>1</octave>
-        </pitch>
-        <duration>3</duration>
-        <type>eighth</type>
-        <dot/>
-        <notations>
-          <technical>
-            <string>3</string>
-            <fret>2</fret>
-          </technical>
-        </notations>
-      </note>
-      <note>
-        <rest/>
-        <duration>1</duration>
-        <type>16th</type>
-      </note>
-      <note>
-        <pitch>
-          <step>E</step>
-          <octave>1</octave>
-        </pitch>
-        <duration>4</duration>
-        <type>quarter</type>
-        <notations>
-          <technical>
-            <string>4</string>
-            <fret>0</fret>
-          </technical>
-        </notations>
-      </note>
-      <note>
-        <rest/>
-        <duration>4</duration>
-        <type>quarter</type>
-      </note>
-    </measure>
-    <measure number="95">
-      <note>
-        <pitch>
-          <step>E</step>
-          <octave>1</octave>
-        </pitch>
-        <duration>1</duration>
-        <type>16th</type>
-        <notations>
-          <technical>
-            <string>4</string>
-            <fret>0</fret>
-          </technical>
-        </notations>
-      </note>
-      <note>
-        <rest/>
-        <duration>1</duration>
-        <type>16th</type>
-      </note>
-      <note>
-        <pitch>
-          <step>G</step>
-          <octave>1</octave>
-        </pitch>
-        <duration>4</duration>
-        <type>quarter</type>
-        <notations>
-          <technical>
-            <string>4</string>
-            <fret>3</fret>
-          </technical>
-        </notations>
-      </note>
-      <note>
-        <rest/>
-        <duration>6</duration>
-        <type>quarter</type>
-        <dot/>
-      </note>
-      <note>
-        <pitch>
-          <step>A</step>
-          <octave>1</octave>
-        </pitch>
-        <duration>4</duration>
-        <type>quarter</type>
-        <notations>
-          <technical>
-            <string>3</string>
-            <fret>0</fret>
-          </technical>
-        </notations>
-      </note>
-    </measure>
-    <measure number="96">
-      <note>
-        <rest/>
-        <duration>8</duration>
-        <type>half</type>
-      </note>
-      <note>
-        <rest/>
-        <duration>2</duration>
-        <type>eighth</type>
-      </note>
-      <note>
-        <pitch>
-          <step>B</step>
-          <octave>1</octave>
-        </pitch>
-        <duration>6</duration>
-        <type>quarter</type>
-        <dot/>
-        <notations>
-          <technical>
-            <string>3</string>
-            <fret>2</fret>
-          </technical>
-        </notations>
-      </note>
-    </measure>
-    <measure number="97">
-      <note>
-        <rest/>
-        <duration>12</duration>
-        <type>half</type>
-        <dot/>
-      </note>
-      <note>
-        <pitch>
-          <step>E</step>
-          <octave>1</octave>
-        </pitch>
-        <duration>3</duration>
-        <type>eighth</type>
-        <dot/>
-        <notations>
-          <technical>
-            <string>4</string>
-            <fret>0</fret>
-          </technical>
-        </notations>
-      </note>
-      <note>
-        <rest/>
-        <duration>1</duration>
-        <type>16th</type>
+        <duration>16</duration>
+        <type>whole</type>
       </note>
     </measure>
   </part>
