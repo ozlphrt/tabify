@@ -1,0 +1,26 @@
+# Python
+.venv/
+__pycache__/
+*.py[cod]
+*$py.class
+.pytest_cache/
+.pytest_tmp/
+
+# Node / Frontend
+frontend/node_modules/
+frontend/dist/
+
+# Runtime data
+backend/data/jobs/
+backend/data/bin/
+*.wav
+*.mp3
+*.m4a
+*.ogg
+*.flac
+
+# OS / IDE
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/

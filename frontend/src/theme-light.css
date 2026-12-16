@@ -1,0 +1,411 @@
+/* =====================================================================
+   Tabify: Brushed Silverface Studio Hardware Theme (Light Mode)
+   Ported from Fretomize theme-light.css and scoped strictly under
+   html[data-theme="light"] so Dark Mode stays 100% untouched.
+   Richer honey-walnut end cheeks, deeper brushed pewter faceplates,
+   aged oat-parchment backlit LCDs, and speckled archival bass paper.
+   ===================================================================== */
+
+html[data-theme="light"] {
+  color-scheme: light;
+  --hw-bg: #bfb9ad;
+  --hw-surface: #cfc9bd;
+  --hw-inset: #c6bfb2;
+  --hw-border: #968f82;
+  --hw-border-strong: #767064;
+  --hw-text: #15181d;
+  --hw-muted: #454a54;
+
+  --paper-bg: #c6bfb2;
+  --paper-header: #d3cdc1;
+  --paper-border: #968f82;
+  --paper-ink: #15181d;
+  --paper-muted: #454a54;
+  --paper-wire: #787164;
+  --paper-barline: #8f8779;
+
+  --accent: #e07614;
+  --accent-hover: #c25b06;
+  --amber: #c25b06;
+  --orange-label: #ab4b00;
+  --red-lamp: #dc3018;
+  --lcd-bg: #dfd7c6;
+  --lcd-fg: #7a3300;
+  --brass: #b56112;
+  --ok-green: #096934;
+  --danger-red: #b51e13;
+
+  --paper-grain: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='220' height='220'%3E%3Cfilter id='n'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='0.82' numOctaves='4' stitchTiles='stitch'/%3E%3CfeColorMatrix type='saturate' values='0'/%3E%3C/filter%3E%3Crect width='220' height='220' filter='url(%23n)' opacity='0.095'/%3E%3C/svg%3E");
+  --paper-speckles-a: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='260' height='240'%3E%3Cpolygon points='18,22 20,21 21,23 19,24' fill='%233e2f1d' opacity='0.34'/%3E%3Cpolygon points='74,14 77,15 76,17 73,16' fill='%235b4429' opacity='0.28'/%3E%3Cpolygon points='132,39 135,38 134,41 131,40' fill='%233e2f1d' opacity='0.32'/%3E%3Cpolygon points='204,27 207,28 205,31 203,29' fill='%234b3923' opacity='0.30'/%3E%3Cpolygon points='46,79 49,78 50,81 47,82 45,80' fill='%233e2f1d' opacity='0.35'/%3E%3Cpolygon points='112,96 115,95 114,98 111,97' fill='%235b4429' opacity='0.26'/%3E%3Cpolygon points='176,68 179,69 178,72 175,70' fill='%233e2f1d' opacity='0.33'/%3E%3Cpolygon points='238,91 241,90 240,93 237,92' fill='%234b3923' opacity='0.29'/%3E%3Cpolygon points='28,144 31,143 30,146 27,145' fill='%235b4429' opacity='0.27'/%3E%3Cpolygon points='92,163 95,161 96,164 93,165' fill='%233e2f1d' opacity='0.36'/%3E%3Cpolygon points='158,138 161,139 160,141 157,140' fill='%234b3923' opacity='0.24'/%3E%3Cpolygon points='221,172 224,171 223,174 220,173' fill='%233e2f1d' opacity='0.31'/%3E%3Cpolygon points='58,208 61,207 60,210 57,209' fill='%234b3923' opacity='0.32'/%3E%3Cpolygon points='144,218 147,216 148,219 145,220' fill='%235b4429' opacity='0.26'/%3E%3Cpolygon points='198,203 201,204 200,206 197,205' fill='%233e2f1d' opacity='0.34'/%3E%3Cpath d='M86 52 Q90 49 93 53' stroke='%235a452b' stroke-width='0.65' fill='none' opacity='0.25'/%3E%3Cpath d='M164 112 Q168 115 173 111' stroke='%23f8f2e4' stroke-width='0.7' fill='none' opacity='0.28'/%3E%3Cpath d='M36 184 Q41 180 44 185' stroke='%235a452b' stroke-width='0.6' fill='none' opacity='0.22'/%3E%3Cpath d='M212 128 Q216 124 219 129' stroke='%23f8f2e4' stroke-width='0.65' fill='none' opacity='0.24'/%3E%3Cpath d='M119 186 C122 184 126 186 124 190 C121 192 117 189 119 186 Z' fill='%234b3923' opacity='0.10'/%3E%3Cpath d='M188 46 C192 45 194 49 191 51 C187 52 185 48 188 46 Z' fill='%235b4429' opacity='0.09'/%3E%3C/svg%3E");
+  --paper-speckles-b: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='353' height='293'%3E%3Cpolygon points='34,41 37,40 36,43 33,42' fill='%233a2c1b' opacity='0.30'/%3E%3Cpolygon points='108,29 110,27 112,30 109,31' fill='%235b4429' opacity='0.25'/%3E%3Cpolygon points='189,54 192,55 190,58 188,56' fill='%233a2c1b' opacity='0.33'/%3E%3Cpolygon points='274,36 277,35 276,38 273,37' fill='%234b3923' opacity='0.28'/%3E%3Cpolygon points='326,77 329,78 328,81 325,79' fill='%233a2c1b' opacity='0.32'/%3E%3Cpolygon points='64,121 67,119 68,122 65,123' fill='%234b3923' opacity='0.31'/%3E%3Cpolygon points='152,148 155,147 154,150 151,149' fill='%233a2c1b' opacity='0.34'/%3E%3Cpolygon points='236,116 239,117 238,120 235,118' fill='%235b4429' opacity='0.27'/%3E%3Cpolygon points='308,164 311,162 312,165 309,166' fill='%233a2c1b' opacity='0.29'/%3E%3Cpolygon points='48,214 51,213 50,216 47,215' fill='%235b4429' opacity='0.25'/%3E%3Cpolygon points='136,248 139,247 138,250 135,249' fill='%233a2c1b' opacity='0.35'/%3E%3Cpolygon points='219,206 222,205 221,208 218,207' fill='%234b3923' opacity='0.28'/%3E%3Cpolygon points='294,251 297,252 296,255 293,253' fill='%233a2c1b' opacity='0.31'/%3E%3Cpolygon points='84,274 87,273 86,276 83,275' fill='%234b3923' opacity='0.26'/%3E%3Cpath d='M124 88 Q129 91 133 87' stroke='%235a452b' stroke-width='0.6' fill='none' opacity='0.24'/%3E%3Cpath d='M256 188 Q261 184 265 189' stroke='%235a452b' stroke-width='0.65' fill='none' opacity='0.22'/%3E%3Cpath d='M78 164 Q82 167 86 162' stroke='%23f8f2e4' stroke-width='0.65' fill='none' opacity='0.26'/%3E%3Cpath d='M288 104 Q292 108 296 103' stroke='%23f8f2e4' stroke-width='0.6' fill='none' opacity='0.24'/%3E%3Cpath d='M174 266 C178 264 181 268 178 271 C174 272 172 268 174 266 Z' fill='%235b4429' opacity='0.08'/%3E%3C/svg%3E");
+}
+
+/* Honey walnut end cheeks & brushed pewter chassis */
+html[data-theme="light"] body {
+  color: var(--hw-text);
+  background:
+    repeating-linear-gradient(90deg, rgba(80, 50, 22, 0.11) 0 2px, transparent 2px 7px),
+    repeating-linear-gradient(94deg, rgba(255, 255, 255, 0.09) 0 1px, transparent 1px 11px),
+    linear-gradient(90deg, #94704c, #b39570 18%, #a07f5a 42%, #b89c78 68%, #8d6945);
+  background-color: #a38562;
+}
+
+html[data-theme="light"] .app-workspace {
+  background: linear-gradient(180deg, #c8c2b6 0%, #bab3a6 100%);
+  box-shadow:
+    0 0 0 1px #767064,
+    0 0 32px rgba(32, 22, 12, 0.34),
+    inset 0 1px 0 rgba(255, 255, 255, 0.42);
+}
+
+html[data-theme="light"] .studio-sidebar {
+  background: linear-gradient(180deg, #c8c2b6 0%, #bab3a6 100%);
+  border-right-color: #968f82;
+}
+
+html[data-theme="light"] .sidebar-brand {
+  border-bottom-color: #968f82;
+}
+
+html[data-theme="light"] .brand-mark {
+  box-shadow:
+    0 0 10px rgba(220, 48, 24, 0.55),
+    0 0 0 2px #968f82,
+    0 0 0 3px #635d52;
+}
+
+/* Brushed pewter panels & machined screws */
+html[data-theme="light"] .rack-section,
+html[data-theme="light"] .progress-card,
+html[data-theme="light"] .empty-sheet-card,
+html[data-theme="light"] .live-scroll-tab {
+  color: var(--hw-text);
+  background: linear-gradient(180deg, #d7d1c5 0%, #cbc5b8 55%, #c0b9ab 100%);
+  border-color: #968f82;
+  box-shadow:
+    inset 0 0 0 3px #c8c1b4,
+    inset 0 0 0 4px #aaa395,
+    inset 0 1px 0 rgba(255, 255, 255, 0.45),
+    0 4px 10px rgba(22, 18, 14, 0.16);
+}
+
+html[data-theme="light"] .rack-section::before,
+html[data-theme="light"] .rack-section::after {
+  background:
+    linear-gradient(45deg, transparent 44%, rgba(45, 42, 36, 0.62) 44% 56%, transparent 56%),
+    linear-gradient(-45deg, transparent 44%, rgba(45, 42, 36, 0.62) 44% 56%, transparent 56%),
+    radial-gradient(circle at 35% 30%, #e0dcd3, #969084 70%);
+  box-shadow: 0 0 0 1px rgba(68, 64, 56, 0.6);
+}
+
+html[data-theme="light"] .sheet-header,
+html[data-theme="light"] .transport-deck {
+  background: linear-gradient(180deg, #d7d1c5 0%, #cbc5b8 55%, #c0b9ab 100%);
+  border-color: #968f82;
+  box-shadow: inset 0 1px 0 rgba(255, 255, 255, 0.48);
+}
+
+html[data-theme="light"] .sheet-meta {
+  color: #454a54;
+}
+
+/* Segmented wells */
+html[data-theme="light"] .rack-tabs,
+html[data-theme="light"] .hw-segmented,
+html[data-theme="light"] .skill-bar,
+html[data-theme="light"] .paper-mode-switch {
+  background: #b3aca0;
+  border-color: #787266;
+  box-shadow: inset 0 2px 4px rgba(0, 0, 0, 0.2), 0 0 0 1px #c4bdb0;
+}
+
+/* Molded silver hardware keys */
+html[data-theme="light"] .sidebar-toggle-btn,
+html[data-theme="light"] .sheet-util-btn,
+html[data-theme="light"] .hw-toggle-btn,
+html[data-theme="light"] .rack-tabs button,
+html[data-theme="light"] .hw-segmented button,
+html[data-theme="light"] .skill-tab,
+html[data-theme="light"] .paper-mode-switch button {
+  background: linear-gradient(180deg, #ded9ce, #c2bbb0);
+  color: #15181d;
+  border: 1px solid #787266;
+  box-shadow:
+    inset 0 1px 0 rgba(255, 255, 255, 0.62),
+    0 1px 0 rgba(0, 0, 0, 0.24);
+}
+
+html[data-theme="light"] .sidebar-toggle-btn:hover,
+html[data-theme="light"] .sheet-util-btn:hover,
+html[data-theme="light"] .hw-toggle-btn:hover,
+html[data-theme="light"] .rack-tabs button:hover,
+html[data-theme="light"] .hw-segmented button:hover:not(:disabled),
+html[data-theme="light"] .skill-tab:hover,
+html[data-theme="light"] .paper-mode-switch button:hover {
+  background: linear-gradient(180deg, #e7e2d8, #ccc5ba);
+  color: #0b0d10;
+}
+
+/* Illuminated amber lens keys */
+html[data-theme="light"] .sheet-util-btn.is-active,
+html[data-theme="light"] .hw-toggle-btn.is-active,
+html[data-theme="light"] .rack-tabs button.is-active,
+html[data-theme="light"] .hw-segmented button.is-active,
+html[data-theme="light"] .skill-tab.is-selected,
+html[data-theme="light"] .paper-mode-switch button.is-active,
+html[data-theme="light"] .hw-primary-btn,
+html[data-theme="light"] .transport-play-btn {
+  background: radial-gradient(circle at 50% 30%, #ffeeb8 0%, #f8b43d 52%, #de700e 100%);
+  color: #260f00;
+  border-color: #854000;
+  box-shadow:
+    0 0 10px rgba(220, 118, 16, 0.36),
+    inset 0 1px 1px rgba(255, 255, 255, 0.65),
+    0 2px 0 rgba(120, 56, 0, 0.45);
+}
+
+html[data-theme="light"] .skill-tab.is-selected .skill-tab-name {
+  color: #260f00;
+}
+
+html[data-theme="light"] .skill-tab.is-selected .skill-tab-meta {
+  color: #5a3100;
+}
+
+html[data-theme="light"] .library-menu-count {
+  background: rgba(0, 0, 0, 0.12);
+  color: #15181d;
+}
+
+/* Oat-parchment backlit LCDs & inputs */
+html[data-theme="light"] .rack-field select,
+html[data-theme="light"] .rack-field input,
+html[data-theme="light"] .rack-url-form input,
+html[data-theme="light"] .transport-time,
+html[data-theme="light"] .sheet-progress-bar-num,
+html[data-theme="light"] .progress-log,
+html[data-theme="light"] .paper-ascii,
+html[data-theme="light"] .live-note-card {
+  background: linear-gradient(180deg, #d8d0bf 0%, #e3dccd 100%);
+  color: #7a3300;
+  border-color: #8b8375;
+  text-shadow: none;
+  box-shadow:
+    inset 0 2px 5px rgba(72, 44, 12, 0.16),
+    inset 0 0 0 1px #bfb096,
+    0 1px 0 rgba(255, 255, 255, 0.48);
+}
+
+html[data-theme="light"] .rack-field select option {
+  background: #dfd7c6;
+  color: #6b2e00;
+}
+
+html[data-theme="light"] .paper-ascii {
+  color: #15181d;
+  background: #dbd5c8;
+}
+
+html[data-theme="light"] .time-dim,
+html[data-theme="light"] .live-note-label {
+  color: #6e4219;
+}
+
+html[data-theme="light"] .live-note-big {
+  color: #7a3300;
+  text-shadow: none;
+}
+
+html[data-theme="light"] .rack-dropzone {
+  background: #d8d2c6;
+  border-color: #7d7568;
+  color: #454a54;
+}
+
+html[data-theme="light"] .rack-dropzone strong {
+  color: #15181d;
+}
+
+/* Status, confidence, and health pills */
+html[data-theme="light"] .sheet-conf-pill.conf-high,
+html[data-theme="light"] .health-pill.is-ok,
+html[data-theme="light"] .stage-step.is-done {
+  background: rgba(9, 105, 52, 0.14);
+  border-color: rgba(9, 105, 52, 0.38);
+  color: #07582b;
+}
+
+html[data-theme="light"] .sheet-conf-pill.conf-medium,
+html[data-theme="light"] .health-pill.is-warn {
+  background: rgba(194, 91, 6, 0.14);
+  border-color: rgba(194, 91, 6, 0.42);
+  color: #7d3900;
+}
+
+html[data-theme="light"] .sheet-conf-pill.conf-low,
+html[data-theme="light"] .health-pill.is-error,
+html[data-theme="light"] .hw-error,
+html[data-theme="light"] .mini-cancel-btn {
+  background: rgba(181, 30, 19, 0.12);
+  border-color: rgba(181, 30, 19, 0.38);
+  color: #8f160d;
+}
+
+html[data-theme="light"] .health-pill.is-queued,
+html[data-theme="light"] .stage-step {
+  background: #dbd5c8;
+  border-color: #91897c;
+  color: #282c33;
+}
+
+html[data-theme="light"] .blocking-job-link {
+  color: #873b00;
+}
+
+html[data-theme="light"] .metric-detail {
+  color: #30353d;
+}
+
+html[data-theme="light"] .progress-track {
+  background: #b0a99d;
+}
+
+/* Pull-down menus (Export & Library) */
+html[data-theme="light"] .export-dropdown,
+html[data-theme="light"] .library-dropdown {
+  background: linear-gradient(180deg, #dbd5c9, #cfc8bc);
+  border-color: #8c8578;
+  box-shadow:
+    inset 0 0 0 2px #c2bbb0,
+    0 10px 26px rgba(20, 16, 12, 0.28);
+}
+
+html[data-theme="light"] .export-dropdown-item,
+html[data-theme="light"] .library-dropdown-item {
+  color: #15181d;
+}
+
+html[data-theme="light"] .export-dropdown-item:hover,
+html[data-theme="light"] .library-dropdown-item:hover {
+  background: rgba(210, 114, 14, 0.16);
+}
+
+html[data-theme="light"] .library-dropdown-item.is-active {
+  background: linear-gradient(90deg, rgba(225, 130, 24, 0.26), rgba(225, 130, 24, 0.08));
+}
+
+html[data-theme="light"] .library-dropdown-item.is-error .library-dropdown-meta {
+  color: #8f160d;
+}
+
+/* Sticky tab sheet toolbar, archival dusty/speckled paper & engraved parchment staves */
+html[data-theme="light"] .stage-main,
+html[data-theme="light"] .paper-sheet-top {
+  background-color: var(--paper-bg);
+  background-image:
+    var(--paper-grain),
+    var(--paper-speckles-a),
+    var(--paper-speckles-b);
+  background-size: 220px 220px, 260px 240px, 353px 293px;
+  border-bottom-color: #9e9687;
+}
+
+html[data-theme="light"] .tab-row {
+  background: #e6e0d4;
+  background-image: none;
+  border-color: #7d7567;
+  box-shadow:
+    inset 0 1px 0 rgba(255, 255, 255, 0.78),
+    0 4px 12px rgba(24, 18, 12, 0.22),
+    0 1px 3px rgba(24, 18, 12, 0.16);
+}
+
+html[data-theme="light"] .tab-string-labels {
+  background: #d5cec0;
+  border-right-color: #7d7567;
+}
+
+html[data-theme="light"] .measure-spacer,
+html[data-theme="light"] .tab-measure-header {
+  background: #d5cec0;
+  border-bottom-color: #9e9687;
+}
+
+html[data-theme="light"] .tab-string-name {
+  color: #15181d;
+}
+
+html[data-theme="light"] .measure-num {
+  color: #5e3814;
+}
+
+html[data-theme="light"] .beat-tick {
+  background: #8f8778;
+}
+
+html[data-theme="light"] .tab-measure:nth-child(even) {
+  background: rgba(0, 0, 0, 0.036);
+}
+
+html[data-theme="light"] .tab-measure.is-playing-measure {
+  background: rgba(224, 118, 20, 0.16);
+  box-shadow: inset 0 0 0 1px rgba(194, 91, 6, 0.6);
+}
+
+html[data-theme="light"] .tab-measure.is-playing-measure .measure-num {
+  color: #873b00;
+}
+
+html[data-theme="light"] .measure-progress-fill {
+  background: rgba(224, 118, 20, 0.26);
+}
+
+html[data-theme="light"] .measure-playhead,
+html[data-theme="light"] .measure-playhead::before {
+  background: #c25b06;
+  box-shadow: 0 0 6px rgba(194, 91, 6, 0.6);
+}
+
+html[data-theme="light"] .tab-note-pill {
+  background: linear-gradient(180deg, #faf7f0, #e6dfd2);
+  border-color: #5e574c;
+  color: #121418;
+  text-shadow: none;
+  box-shadow:
+    inset 0 1px 0 rgba(255, 255, 255, 0.85),
+    0 1px 2px rgba(22, 18, 12, 0.28);
+}
+
+html[data-theme="light"] .tab-note-pill:hover {
+  background: linear-gradient(180deg, #f5f1e7, #e2dbcd);
+  border-color: #464139;
+}
+
+html[data-theme="light"] .tab-note-pill.is-active {
+  background: linear-gradient(#ffe3a8, #f59b28 58%, #d6680c);
+  border-color: #854000;
+  color: #260f00;
+  box-shadow: 0 0 10px rgba(220, 118, 16, 0.58);
+}
+
+/* Fretboard neck drawer in light hardware mode (rosewood fingerboard preserved naturally) */
+html[data-theme="light"] .neck-strip {
+  background: #cbc5b8;
+  border-top-color: #968f82;
+  filter: none;
+}
+
+html[data-theme="light"] .neck-title,
+html[data-theme="light"] .neck-string-label,
+html[data-theme="light"] .neck-fret-num {
+  color: #454a54;
+}
+
+html[data-theme="light"] .neck-readout {
+  color: #873b00;
+}
+
+html[data-theme="light"] .neck-fret-num.is-marker,
+html[data-theme="light"] .neck-fret-num.nut-num {
+  color: #15181d;
+}
