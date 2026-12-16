@@ -1692,6 +1692,93 @@ body {
   box-shadow: 0 0 10px rgba(255, 150, 30, 0.65), inset 0 1px 0 rgba(255, 255, 255, 0.6), 0 2px 0 #7a3a00;
 }
 
+.hw-toggle-btn:disabled {
+  opacity: 0.42;
+  cursor: not-allowed;
+}
+
+/* Tactile Analog Hardware Slide Toggle Switches */
+.hw-toggle-pair {
+  display: inline-flex;
+  align-items: center;
+  gap: 6px;
+}
+
+.hw-toggle-lbl {
+  background: none;
+  border: none;
+  padding: 2px 3px;
+  font-family: var(--font-mono);
+  font-size: 0.72rem;
+  font-weight: 600;
+  color: var(--hw-muted);
+  cursor: pointer;
+  letter-spacing: 0.02em;
+  transition: color 0.12s ease;
+}
+
+.hw-toggle-lbl:hover {
+  color: var(--hw-text);
+}
+
+.hw-toggle-lbl.is-selected {
+  color: var(--amber);
+  font-weight: 800;
+}
+
+.slide-sw {
+  position: relative;
+  width: 44px;
+  height: 22px;
+  padding: 0;
+  border-radius: 5px;
+  background: linear-gradient(180deg, #0b0b0b, #191919);
+  border: 1px solid #000;
+  box-shadow: inset 0 2px 5px #000, 0 0 0 1px #444;
+  cursor: pointer;
+  display: inline-flex;
+  align-items: center;
+  flex-shrink: 0;
+  transition: background 0.16s ease, box-shadow 0.16s ease, border-color 0.16s ease;
+}
+
+.slide-sw.is-right {
+  background: linear-gradient(180deg, #271605, #170d03);
+  box-shadow:
+    inset 0 2px 5px rgba(0, 0, 0, 0.85),
+    inset 0 0 8px rgba(255, 166, 58, 0.32),
+    0 0 0 1px #5c4324;
+}
+
+.slide-thumb {
+  position: absolute;
+  left: 2px;
+  top: 2px;
+  bottom: 2px;
+  width: 20px;
+  border-radius: 3px;
+  background: linear-gradient(180deg, #626262, #383838);
+  border: 1px solid #111;
+  box-shadow: inset 0 1px 0 rgba(255, 255, 255, 0.32), 0 1px 3px rgba(0, 0, 0, 0.8);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 2px;
+  transition: left 0.16s ease;
+}
+
+.slide-sw.is-right .slide-thumb {
+  left: calc(100% - 22px);
+}
+
+.slide-thumb i {
+  display: block;
+  width: 1px;
+  height: 9px;
+  background: rgba(0, 0, 0, 0.65);
+  box-shadow: 1px 0 0 rgba(255, 255, 255, 0.14);
+}
+
 /* ============================================================
    Empty State & Live Monitor on Main Stage
    ============================================================ */

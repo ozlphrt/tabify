@@ -1,7 +1,7 @@
 import React, { useEffect, useMemo, useRef, useState } from "react";
-import { Code2, LayoutGrid } from "lucide-react";
 import { SkillArrangement, SkillLevel, TabNote } from "../api/client";
 import { formatAsciiTab } from "../utils/asciiTab";
+import { HardwareToggle } from "./HardwareToggle";
 import { SkillSwitcher } from "./SkillSwitcher";
 
 interface TabViewerProps {
@@ -288,22 +288,14 @@ export const TabViewer: React.FC<TabViewerProps> = ({
             >
               Neck
             </button>
-            <div className="paper-mode-switch" role="group" aria-label="Tablature view mode">
-              <button
-                type="button"
-                className={viewMode === "interactive" ? "is-active" : ""}
-                onClick={() => setViewMode("interactive")}
-              >
-                <LayoutGrid size={13} /> Sheet
-              </button>
-              <button
-                type="button"
-                className={viewMode === "ascii" ? "is-active" : ""}
-                onClick={() => setViewMode("ascii")}
-              >
-                <Code2 size={13} /> ASCII
-              </button>
-            </div>
+            <HardwareToggle
+              leftLabel="Sheet"
+              rightLabel="ASCII"
+              checked={viewMode === "ascii"}
+              onChange={(isAscii) => setViewMode(isAscii ? "ascii" : "interactive")}
+              ariaLabel="Toggle between Sheet and ASCII tab view"
+              title="Switch between engraved Sheet and plain ASCII tablature"
+            />
           </div>
         </div>
       </div>

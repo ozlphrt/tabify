@@ -2,6 +2,7 @@ import React, { useEffect, useRef, useState } from "react";
 import { Pause, Play, Sparkles, Speaker, Volume2 } from "lucide-react";
 import { getAudioUrl, TabNote } from "../api/client";
 import { BassTone, TabSynthScheduler } from "../audio/bassSynth";
+import { HardwareToggle } from "./HardwareToggle";
 
 type PlaybackMode = "original" | "bass" | "no_bass" | "synth";
 
@@ -481,22 +482,14 @@ export const AudioBar: React.FC<AudioBarProps> = ({
         )}
 
         {(mode === "synth" || (showOverlayToggle && synthOverlay)) && (
-          <div className="hw-segmented" role="group" aria-label="Sampled bass tone">
-            <button
-              type="button"
-              className={bassTone === "finger" ? "is-active" : ""}
-              onClick={() => onBassToneChange("finger")}
-            >
-              Finger
-            </button>
-            <button
-              type="button"
-              className={bassTone === "pick" ? "is-active" : ""}
-              onClick={() => onBassToneChange("pick")}
-            >
-              Pick
-            </button>
-          </div>
+          <HardwareToggle
+            leftLabel="Finger"
+            rightLabel="Pick"
+            checked={bassTone === "pick"}
+            onChange={(isPick) => onBassToneChange(isPick ? "pick" : "finger")}
+            ariaLabel="Toggle between Finger and Pick bass tone"
+            title="Switch sampled bass articulation between warm Finger and bright Pick"
+          />
         )}
 
         <button
@@ -513,22 +506,14 @@ export const AudioBar: React.FC<AudioBarProps> = ({
           <Speaker size={12} /> Speaker EQ
         </button>
 
-        <div className="hw-segmented" role="group" aria-label="Playback speed">
-          <button
-            type="button"
-            className={playbackRate === 0.75 ? "is-active" : ""}
-            onClick={() => setPlaybackRate(0.75)}
-          >
-            0.75×
-          </button>
-          <button
-            type="button"
-            className={playbackRate === 1.0 ? "is-active" : ""}
-            onClick={() => setPlaybackRate(1.0)}
-          >
-            1.0×
-          </button>
-        </div>
+        <HardwareToggle
+          leftLabel="0.75×"
+          rightLabel="1.0×"
+          checked={playbackRate === 1.0}
+          onChange={(isFull) => setPlaybackRate(isFull ? 1.0 : 0.75)}
+          ariaLabel="Toggle playback speed between 0.75x and 1.0x"
+          title="Switch between slow practice tempo (0.75×) and full speed (1.0×)"
+        />
       </div>
     </div>
   );

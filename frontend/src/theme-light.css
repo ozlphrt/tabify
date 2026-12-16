@@ -409,3 +409,47 @@ html[data-theme="light"] .neck-fret-num.is-marker,
 html[data-theme="light"] .neck-fret-num.nut-num {
   color: #15181d;
 }
+
+/* Light Studio Hardware Slide Toggle Switches */
+html[data-theme="light"] .hw-toggle-lbl {
+  color: #545963;
+}
+
+html[data-theme="light"] .hw-toggle-lbl:hover {
+  color: #15181d;
+}
+
+html[data-theme="light"] .hw-toggle-lbl.is-selected {
+  color: #873b00;
+  font-weight: 800;
+}
+
+html[data-theme="light"] .slide-sw {
+  background: linear-gradient(180deg, #b5afa4, #c9c3b8);
+  border-color: #7d766a;
+  box-shadow:
+    inset 0 2px 4px rgba(0, 0, 0, 0.22),
+    0 0 0 1px #cbc5b8;
+}
+
+html[data-theme="light"] .slide-sw.is-right {
+  background: linear-gradient(180deg, #e5c48e, #d8b57d);
+  border-color: #a85f10;
+  box-shadow:
+    inset 0 2px 4px rgba(120, 60, 0, 0.2),
+    inset 0 0 6px rgba(245, 155, 48, 0.32),
+    0 0 0 1px #bfa074;
+}
+
+html[data-theme="light"] .slide-thumb {
+  background: linear-gradient(180deg, #f1eee7, #cdc7bc);
+  border-color: #787266;
+  box-shadow:
+    inset 0 1px 0 rgba(255, 255, 255, 0.85),
+    0 1px 3px rgba(0, 0, 0, 0.28);
+}
+
+html[data-theme="light"] .slide-thumb i {
+  background: rgba(0, 0, 0, 0.32);
+  box-shadow: 1px 0 0 rgba(255, 255, 255, 0.6);
+}
